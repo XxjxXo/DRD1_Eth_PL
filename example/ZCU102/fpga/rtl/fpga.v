@@ -36,28 +36,28 @@ module fpga (
      * Clock: 125MHz LVDS
      * Reset: Push button, active low
      */
-    input  wire       clk_125mhz_p,
-    input  wire       clk_125mhz_n,
+    //input  wire       clk_125mhz_p,
+    //input  wire       clk_125mhz_n,
     input  wire       reset,
 
     /*
      * GPIO
      */
-    input  wire       btnu,
-    input  wire       btnl,
-    input  wire       btnd,
-    input  wire       btnr,
-    input  wire       btnc,
-    input  wire [7:0] sw,
-    output wire [7:0] led,
+    //input  wire       btnu,
+    //input  wire       btnl,
+    //input  wire       btnd,
+    //input  wire       btnr,
+    //input  wire       btnc,
+    //input  wire [7:0] sw,
+    //output wire [7:0] led,
 
     /*
      * UART: 115200 bps, 8N1
      */
-    input  wire       uart_rxd,
-    output wire       uart_txd,
-    input  wire       uart_rts,
-    output wire       uart_cts,
+    //input  wire       uart_rxd,
+    //output wire       uart_txd,
+    //input  wire       uart_rts,
+    //output wire       uart_cts,
 
     /*
      * Ethernet: SFP+
@@ -66,24 +66,24 @@ module fpga (
     input  wire       sfp0_rx_n,
     output wire       sfp0_tx_p,
     output wire       sfp0_tx_n,
-    input  wire       sfp1_rx_p,
-    input  wire       sfp1_rx_n,
-    output wire       sfp1_tx_p,
-    output wire       sfp1_tx_n,
-    input  wire       sfp2_rx_p,
-    input  wire       sfp2_rx_n,
-    output wire       sfp2_tx_p,
-    output wire       sfp2_tx_n,
-    input  wire       sfp3_rx_p,
-    input  wire       sfp3_rx_n,
-    output wire       sfp3_tx_p,
-    output wire       sfp3_tx_n,
+//    input  wire       sfp1_rx_p,
+//    input  wire       sfp1_rx_n,
+//    output wire       sfp1_tx_p,
+//    output wire       sfp1_tx_n,
+//    input  wire       sfp2_rx_p,
+//    input  wire       sfp2_rx_n,
+//    output wire       sfp2_tx_p,
+//    output wire       sfp2_tx_n,
+//    input  wire       sfp3_rx_p,
+//    input  wire       sfp3_rx_n,
+//    output wire       sfp3_tx_p,
+//    output wire       sfp3_tx_n,
     input  wire       sfp_mgt_refclk_0_p,
-    input  wire       sfp_mgt_refclk_0_n,
-    output wire       sfp0_tx_disable_b,
-    output wire       sfp1_tx_disable_b,
-    output wire       sfp2_tx_disable_b,
-    output wire       sfp3_tx_disable_b
+    input  wire       sfp_mgt_refclk_0_n
+    //output wire       sfp0_tx_disable_b,
+    //output wire       sfp1_tx_disable_b,
+    //output wire       sfp2_tx_disable_b,
+    //output wire       sfp3_tx_disable_b
 );
 
 // Clock and reset
@@ -104,19 +104,12 @@ wire mmcm_rst = reset;
 wire mmcm_locked;
 wire mmcm_clkfb;
 
-IBUFGDS #(
-   .DIFF_TERM("FALSE"),
-   .IBUF_LOW_PWR("FALSE")   
-)
-clk_125mhz_ibufg_inst (
-   .O   (clk_125mhz_ibufg),
-   .I   (clk_125mhz_p),
-   .IB  (clk_125mhz_n) 
-);
+wire pl_clk0_0;
+design_1_wrapper( .pl_clk0_0(pl_clk0_0));
 
 BUFG
 clk_125mhz_bufg_in_inst (
-    .I(clk_125mhz_ibufg),
+    .I(pl_clk0_0),
     .O(clk_125mhz_bufg)
 );
 
@@ -209,12 +202,7 @@ debounce_switch #(
 debounce_switch_inst (
     .clk(clk_156mhz_int),
     .rst(rst_156mhz_int),
-    .in({btnu,
-        btnl,
-        btnd,
-        btnr,
-        btnc,
-        sw}),
+    .in(),
     .out({btnu_int,
         btnl_int,
         btnd_int,
@@ -232,15 +220,15 @@ sync_signal #(
 )
 sync_signal_inst (
     .clk(clk_156mhz_int),
-    .in({uart_rxd, uart_rts}),
+    .in(),
     .out({uart_rxd_int, uart_rts_int})
 );
 
 // XGMII 10G PHY
-assign sfp0_tx_disable_b = 1'b1;
-assign sfp1_tx_disable_b = 1'b1;
-assign sfp2_tx_disable_b = 1'b1;
-assign sfp3_tx_disable_b = 1'b1;
+//assign sfp0_tx_disable_b = 1'b1;
+//assign sfp1_tx_disable_b = 1'b1;
+//assign sfp2_tx_disable_b = 1'b1;
+//assign sfp3_tx_disable_b = 1'b1;
 
 wire        sfp0_tx_clk_int;
 wire        sfp0_tx_rst_int;
@@ -297,6 +285,9 @@ IBUFDS_GTE4 ibufds_gte4_sfp_mgt_refclk_0_inst (
 );
 
 eth_xcvr_phy_quad_wrapper
+#(
+    .COUNT(1)
+)
 sfp_phy_inst (
     .xcvr_ctrl_clk(clk_125mhz_int),
     .xcvr_ctrl_rst(rst_125mhz_int),
@@ -314,10 +305,10 @@ sfp_phy_inst (
     /*
      * Serial data
      */
-    .xcvr_txp({sfp3_tx_p, sfp2_tx_p, sfp1_tx_p, sfp0_tx_p}),
-    .xcvr_txn({sfp3_tx_n, sfp2_tx_n, sfp1_tx_n, sfp0_tx_n}),
-    .xcvr_rxp({sfp3_rx_p, sfp2_rx_p, sfp1_rx_p, sfp0_rx_p}),
-    .xcvr_rxn({sfp3_rx_n, sfp2_rx_n, sfp1_rx_n, sfp0_rx_n}),
+    .xcvr_txp(sfp0_tx_p),
+    .xcvr_txn(sfp0_tx_n),
+    .xcvr_rxp(sfp0_rx_p),
+    .xcvr_rxn(sfp0_rx_n),
 
     /*
      * PHY connections
@@ -407,15 +398,15 @@ core_inst (
     .btnd(btnd_int),
     .btnr(btnr_int),
     .btnc(btnc_int),
-    .sw(sw_int),
-    .led(led),
+    .sw(),
+    .led(),
     /*
      * UART: 115200 bps, 8N1
      */
     .uart_rxd(uart_rxd_int),
-    .uart_txd(uart_txd),
+    .uart_txd(),
     .uart_rts(uart_rts_int),
-    .uart_cts(uart_cts),
+    .uart_cts(),
     /*
      * Ethernet: SFP+
      */

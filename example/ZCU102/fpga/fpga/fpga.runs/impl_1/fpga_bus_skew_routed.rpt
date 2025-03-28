@@ -1,0 +1,442 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
+| Date              : Tue Feb 18 10:03:14 2025
+| Host              : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
+| Command           : report_bus_skew -warn_on_violation -file fpga_bus_skew_routed.rpt -pb fpga_bus_skew_routed.pb -rpx fpga_bus_skew_routed.rpx
+| Design            : fpga
+| Device            : xczu9eg-ffvc900
+| Speed File        : -1  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Bus Skew Report
+
+Table of Contents
+-----------------
+1. Bus Skew Report Summary
+2. Bus Skew Report Per Constraint
+
+1. Bus Skew Report Summary
+--------------------------
+
+Id  Position  From                            To                              Corner  Requirement(ns)  Actual(ns)  Slack(ns)
+--  --------  ------------------------------  ------------------------------  ------  ---------------  ----------  ---------
+1   21        [get_cells {{core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_reg_reg[*]} {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[*]}}]
+                                              [get_cells {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[*]}]
+                                                                              Slow              6.400       0.580      5.820
+2   23        [get_cells -quiet {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[*]}]
+                                              [get_cells {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[*]}]
+                                                                              Slow              6.400       0.696      5.704
+3   28        [get_cells {{core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_reg_reg[*]} {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[*]}}]
+                                              [get_cells {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[*]}]
+                                                                              Slow              6.400       0.473      5.927
+4   30        [get_cells -quiet {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[*]}]
+                                              [get_cells {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[*]}]
+                                                                              Slow              6.400       0.656      5.744
+
+
+2. Bus Skew Report Per Constraint
+---------------------------------
+
+Id: 1
+set_bus_skew -from [get_cells {{core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_reg_reg[*]} {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[*]}}] -to [get_cells {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[*]}] 6.400
+Requirement: 6.400ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_156mhz_int        sfp0_rx_clk_int       core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[0]/D
+                                                                            core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[8]/D
+                                                                                                            Slow         0.580      5.820
+
+
+Slack (MET) :             5.820ns  (requirement - actual skew)
+  Endpoint Source:        core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Endpoint Destination:   core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by sfp0_rx_clk_int)
+  Reference Source:       core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[8]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Destination:  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[8]/D
+                            (rising edge-triggered cell FDRE clocked by sfp0_rx_clk_int)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            6.400ns
+  Endpoint Relative Delay:    0.891ns
+  Reference Relative Delay:   0.072ns
+  Relative CRPR:              0.239ns
+  Actual Bus Skew:            0.580ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.580     1.837    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/CLK
+    SLICE_X84Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X84Y293        FDRE (Prop_GFF2_SLICEL_C_Q)
+                                                      0.099     1.936 r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[0]/Q
+                         net (fo=1, routed)           0.409     2.345    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg_n_0_[0]
+    SLICE_X84Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sfp0_rx_clk_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/RXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_srcclk_out[0]
+    BUFG_GT_X1Y69        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=621, routed)         1.202     1.427    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/gtwiz_userclk_rx_usrclk2_out[0]
+    SLICE_X84Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[0]/C
+                         clock pessimism              0.000     1.427    
+    SLICE_X84Y293        FDRE (Setup_DFF2_SLICEL_C_D)
+                                                      0.027     1.454    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[0]
+  -------------------------------------------------------------------
+                         data arrival                           2.345    
+                         clock arrival                          1.454    
+  -------------------------------------------------------------------
+                         relative delay                         0.891    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.388     1.613    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/CLK
+    SLICE_X83Y294        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[8]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X83Y294        FDRE (Prop_DFF_SLICEL_C_Q)
+                                                      0.070     1.683 r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg[8]/Q
+                         net (fo=1, routed)           0.104     1.787    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_reg_reg_n_0_[8]
+    SLICE_X83Y296        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sfp0_rx_clk_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/RXOUTCLK
+                         net (fo=3, routed)           0.117     0.117    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_srcclk_out[0]
+    BUFG_GT_X1Y69        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.256 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=621, routed)         1.404     1.660    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/gtwiz_userclk_rx_usrclk2_out[0]
+    SLICE_X83Y296        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[8]/C
+                         clock pessimism              0.000     1.660    
+    SLICE_X83Y296        FDRE (Hold_HFF2_SLICEL_C_D)
+                                                      0.055     1.715    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[8]
+  -------------------------------------------------------------------
+                         data arrival                           1.787    
+                         clock arrival                          1.715    
+  -------------------------------------------------------------------
+                         relative delay                         0.072    
+
+
+
+Id: 2
+set_bus_skew -from [get_cells -quiet {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[*]}] -to [get_cells {core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[*]}] 6.400
+Requirement: 6.400ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+sfp0_rx_clk_int       clk_156mhz_int        core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[0]/D
+                                                                            core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+                                                                                                            Slow         0.696      5.704
+
+
+Slack (MET) :             5.704ns  (requirement - actual skew)
+  Endpoint Source:        core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sfp0_rx_clk_int)
+  Endpoint Destination:   core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Source:       core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/C
+                            (rising edge-triggered cell FDRE clocked by sfp0_rx_clk_int)
+  Reference Destination:  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            6.400ns
+  Endpoint Relative Delay:    0.699ns
+  Reference Relative Delay:  -0.299ns
+  Relative CRPR:              0.302ns
+  Actual Bus Skew:            0.696ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sfp0_rx_clk_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/RXOUTCLK
+                         net (fo=3, routed)           0.117     0.117    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_srcclk_out[0]
+    BUFG_GT_X1Y69        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.256 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=621, routed)         1.395     1.651    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/gtwiz_userclk_rx_usrclk2_out[0]
+    SLICE_X82Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X82Y293        FDRE (Prop_DFF_SLICEM_C_Q)
+                                                      0.096     1.747 r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[0]/Q
+                         net (fo=1, routed)           0.592     2.339    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg_n_0_[0]
+    SLICE_X82Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.388     1.613    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/CLK
+    SLICE_X82Y293        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[0]/C
+                         clock pessimism              0.000     1.613    
+    SLICE_X82Y293        FDRE (Setup_EFF_SLICEM_C_D)
+                                                      0.027     1.640    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[0]
+  -------------------------------------------------------------------
+                         data arrival                           2.339    
+                         clock arrival                          1.640    
+  -------------------------------------------------------------------
+                         relative delay                         0.699    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sfp0_rx_clk_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/RXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_srcclk_out[0]
+    BUFG_GT_X1Y69        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gen_gtwiz_userclk_rx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=621, routed)         1.208     1.433    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/gtwiz_userclk_rx_usrclk2_out[0]
+    SLICE_X81Y296        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X81Y296        FDRE (Prop_AFF2_SLICEL_C_Q)
+                                                      0.072     1.505 r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/Q
+                         net (fo=1, routed)           0.083     1.588    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg_n_0_[9]
+    SLICE_X82Y296        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.575     1.832    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/CLK
+    SLICE_X82Y296        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/C
+                         clock pessimism              0.000     1.832    
+    SLICE_X82Y296        FDRE (Hold_EFF2_SLICEM_C_D)
+                                                      0.055     1.887    core_inst/eth_mac_10g_fifo_inst/rx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]
+  -------------------------------------------------------------------
+                         data arrival                           1.588    
+                         clock arrival                          1.887    
+  -------------------------------------------------------------------
+                         relative delay                        -0.299    
+
+
+
+Id: 3
+set_bus_skew -from [get_cells {{core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_reg_reg[*]} {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[*]}}] -to [get_cells {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[*]}] 6.400
+Requirement: 6.400ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_156mhz_int        clk_156mhz_int        core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[7]/D
+                                                                            core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[4]/D
+                                                                                                            Slow         0.473      5.927
+
+
+Slack (MET) :             5.927ns  (requirement - actual skew)
+  Endpoint Source:        core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Endpoint Destination:   core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Source:       core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Destination:  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            6.400ns
+  Endpoint Relative Delay:    0.501ns
+  Reference Relative Delay:   0.001ns
+  Relative CRPR:              0.027ns
+  Actual Bus Skew:            0.473ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.567     1.824    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X95Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X95Y276        FDRE (Prop_CFF_SLICEL_C_Q)
+                                                      0.097     1.921 r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[7]/Q
+                         net (fo=1, routed)           0.397     2.318    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_0[7]
+    SLICE_X95Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.367     1.592    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X95Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[7]/C
+                         clock pessimism              0.198     1.790    
+    SLICE_X95Y276        FDRE (Setup_GFF2_SLICEL_C_D)
+                                                      0.027     1.817    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[7]
+  -------------------------------------------------------------------
+                         data arrival                           2.318    
+                         clock arrival                          1.817    
+  -------------------------------------------------------------------
+                         relative delay                         0.501    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.363     1.588    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X95Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X95Y276        FDRE (Prop_BFF_SLICEL_C_Q)
+                                                      0.070     1.658 r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_reg[4]/Q
+                         net (fo=1, routed)           0.080     1.738    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_reg_0[4]
+    SLICE_X96Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.554     1.811    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X96Y276        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[4]/C
+                         clock pessimism             -0.128     1.683    
+    SLICE_X96Y276        FDRE (Hold_CFF2_SLICEM_C_D)
+                                                      0.054     1.737    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/rd_ptr_gray_sync1_reg_reg[4]
+  -------------------------------------------------------------------
+                         data arrival                           1.738    
+                         clock arrival                          1.737    
+  -------------------------------------------------------------------
+                         relative delay                         0.001    
+
+
+
+Id: 4
+set_bus_skew -from [get_cells -quiet {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[*]}] -to [get_cells {core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[*]}] 6.400
+Requirement: 6.400ns
+Endpoints: 10
+
+From Clock            To Clock              Endpoint Pin                    Reference Pin                   Corner  Actual(ns)  Slack(ns)
+--------------------  --------------------  ------------------------------  ------------------------------  ------  ----------  ---------
+clk_156mhz_int        clk_156mhz_int        core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[7]/D
+                                                                            core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+                                                                                                            Slow         0.656      5.744
+
+
+Slack (MET) :             5.744ns  (requirement - actual skew)
+  Endpoint Source:        core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[7]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Endpoint Destination:   core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Source:       core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/C
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Reference Destination:  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by clk_156mhz_int)
+  Path Type:              Bus Skew (Max at Slow Process Corner)
+  Requirement:            6.400ns
+  Endpoint Relative Delay:    0.763ns
+  Reference Relative Delay:   0.082ns
+  Relative CRPR:              0.025ns
+  Actual Bus Skew:            0.656ns  (Endpoint Relative Delay - Reference Relative Delay - Relative CRPR)
+
+Endpoint path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.549     1.806    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X94Y273        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[7]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X94Y273        FDRE (Prop_DFF2_SLICEL_C_Q)
+                                                      0.098     1.904 r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[7]/Q
+                         net (fo=1, routed)           0.593     2.497    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg[7]
+    SLICE_X96Y273        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.354     1.579    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X96Y273        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[7]/C
+                         clock pessimism              0.128     1.707    
+    SLICE_X96Y273        FDRE (Setup_GFF_SLICEM_C_D)
+                                                      0.027     1.734    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[7]
+  -------------------------------------------------------------------
+                         data arrival                           2.497    
+                         clock arrival                          1.734    
+  -------------------------------------------------------------------
+                         relative delay                         0.763    
+
+Reference path:
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.103     0.103    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.122     0.225 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.353     1.578    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X96Y272        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X96Y272        FDRE (Prop_HFF2_SLICEM_C_Q)
+                                                      0.071     1.649 r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg_reg[9]/Q
+                         net (fo=1, routed)           0.101     1.750    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_sync_commit_reg[9]
+    SLICE_X96Y273        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_156mhz_int rise edge)
+                                                      0.000     0.000 r  
+    GTHE4_CHANNEL_X1Y8   GTHE4_CHANNEL                0.000     0.000 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst/channel_inst/gthe4_channel_gen.gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST/TXOUTCLK
+                         net (fo=3, routed)           0.118     0.118    sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_srcclk_out[0]
+    BUFG_GT_X1Y63        BUFG_GT (Prop_BUFG_GT_I_O)
+                                                      0.139     0.257 r  sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gen_gtwiz_userclk_tx_main.bufg_gt_usrclk2_inst/O
+    X3Y5 (CLOCK_ROOT)    net (fo=4605, routed)        1.548     1.805    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/CLK
+    SLICE_X96Y273        FDRE                                         r  core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]/C
+                         clock pessimism             -0.190     1.615    
+    SLICE_X96Y273        FDRE (Hold_FFF_SLICEM_C_D)
+                                                      0.053     1.668    core_inst/eth_mac_10g_fifo_inst/tx_fifo/fifo_inst/wr_ptr_commit_sync_reg_reg[9]
+  -------------------------------------------------------------------
+                         data arrival                           1.750    
+                         clock arrival                          1.668    
+  -------------------------------------------------------------------
+                         relative delay                         0.082    
+
+
+

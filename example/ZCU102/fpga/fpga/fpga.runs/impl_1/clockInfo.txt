@@ -1,0 +1,75 @@
+-------------------------------------
+| Tool Version : Vivado v.2024.1
+| Date         : Tue Feb 18 10:02:26 2025
+| Host         : hyperk1.i3m.upv.es
+| Design       : design_1
+| Device       : xczu9eg-ffvc900-1-E-
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+
+***********************
+Running Pre-CRP Checker
+***********************
+Number of global clocks: 6
+	Number of BUFGCE: 1
+	Number of BUFGCE_HDIO: 0
+	Number of BUFG_CTRL: 0
+	Number of BUFGCE_DIV: 0
+	Number of BUFG_GT: 4
+	Number of BUFG_PS: 1
+	Number of BUFG_FABRIC: 0
+	Running suboptimal placement checker for 4 BUFG_GT clocks (and their loads)...
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+		No sub-optimality found
+	Running suboptimal placement checker for 5 clocks (and their loads) which do not have the CLOCK_LOW_FANOUT property but have a fanout less than 2000...
+Pre-CRP Checker took 0 secs
+
+********************************
+Clock Net Route Info (CRP Input)
+********************************
+Clock 1: sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_usrclk2_out[0]
+	Clock source type: BUFG_GT
+	Clock source region: X3Y5
+	Clock regions with locked loads: X3Y5 
+	initial rect ((2, 5), (3, 5))
+
+Clock 2: sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_usrclk2_out[0]
+	Clock source type: BUFG_GT
+	Clock source region: X3Y5
+	Clock regions with locked loads: X3Y5 
+	initial rect ((3, 5), (3, 5))
+
+Clock 3: clk_125mhz_int
+	Clock source type: BUFGCE
+	Clock source region: X3Y2
+	initial rect ((3, 2), (3, 5))
+
+Clock 4: nolabel_line108/design_1_i/zynq_ultra_ps_e_0/inst/pl_clk0
+	Clock source type: BUFG_PS
+	Clock source region: X1Y2
+	Clock regions with locked loads: X3Y2 
+	initial rect ((1, 2), (3, 2))
+
+Clock 5: sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_rx_user_clocking_internal.gen_single_instance.gtwiz_userclk_rx_inst/gtwiz_userclk_rx_usrclk_out[0]
+	Clock source type: BUFG_GT
+	Clock source region: X3Y5
+	Clock regions with locked loads: X3Y5 
+	initial rect ((3, 5), (3, 5))
+
+Clock 6: sfp_phy_inst/phy1.eth_xcvr_phy_1/xcvr.eth_xcvr_gt_full_inst/inst/gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst/gen_gtwizard_gthe4.gen_tx_user_clocking_internal.gen_single_instance.gtwiz_userclk_tx_inst/gtwiz_userclk_tx_usrclk_out[0]
+	Clock source type: BUFG_GT
+	Clock source region: X3Y5
+	Clock regions with locked loads: X3Y5 
+	initial rect ((3, 5), (3, 5))
+
+
+
+*****************
+User Constraints:
+*****************
+No user constraints found
+
+

@@ -1,6 +1,6 @@
 
 # FPGA settings
-FPGA_PART = xczu9eg-ffvb1156-2-e
+FPGA_PART = xczu9eg-ffvc900-1-e
 FPGA_TOP = fpga
 FPGA_ARCH = zynquplus
 
