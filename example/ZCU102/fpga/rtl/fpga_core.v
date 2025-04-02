@@ -38,8 +38,10 @@ module fpga_core
      * Synchronous reset
      */
     input  wire        clk,
+    input  wire        clk_db,
     input  wire        rst,
 
+    input  wire        debug_rst,
     /*
      * GPIO
      */
@@ -265,7 +267,9 @@ assign tx_ip_payload_axis_tlast = 0;
 assign tx_ip_payload_axis_tuser = 0;
 
 // Loop back UDP
+/*
 wire match_cond = rx_udp_dest_port == 1234;
+
 wire no_match = ~match_cond;
 
 reg match_cond_reg = 0;
@@ -314,6 +318,29 @@ assign rx_fifo_udp_payload_axis_tvalid = rx_udp_payload_axis_tvalid & match_cond
 assign rx_udp_payload_axis_tready = (rx_fifo_udp_payload_axis_tready & match_cond_reg) | no_match_reg;
 assign rx_fifo_udp_payload_axis_tlast = rx_udp_payload_axis_tlast;
 assign rx_fifo_udp_payload_axis_tuser = rx_udp_payload_axis_tuser;
+*/
+wire dp_dest_port = 1234;
+
+assign tx_udp_hdr_valid = 1'b1;                 //??????????????????????????????'
+assign tx_udp_ip_dscp = 0;
+assign tx_udp_ip_ecn = 0;
+assign tx_udp_ip_ttl = 64;
+assign tx_udp_ip_source_ip = local_ip;
+assign tx_udp_ip_dest_ip = gateway_ip;
+assign tx_udp_source_port = dp_dest_port;
+assign tx_udp_dest_port = dp_dest_port;
+assign tx_udp_length = 16'd8 + (tx_udp_payload_axis_tkeep);
+assign tx_udp_checksum = 0;
+
+assign tx_udp_payload_axis_tdata = tx_data_gen_axis_tdata;
+assign tx_udp_payload_axis_tkeep = tx_data_gen_axis_tkeep;
+assign tx_udp_payload_axis_tvalid = tx_data_gen_axis_tvalid;
+assign tx_fifo_udp_payload_axis_tready = tx_data_gen_axis_tready;
+assign tx_udp_payload_axis_tlast = tx_data_gen_axis_tlast;
+assign tx_udp_payload_axis_tuser = tx_data_gen_axis_tuser;
+
+
+
 
 // Place first payload byte onto LEDs
 reg valid_last = 0;
@@ -602,14 +629,14 @@ udp_payload_fifo (
     .rst(rst),
 
     // AXI input
-    .s_axis_tdata(rx_fifo_udp_payload_axis_tdata),
-    .s_axis_tkeep(rx_fifo_udp_payload_axis_tkeep),
-    .s_axis_tvalid(rx_fifo_udp_payload_axis_tvalid),
-    .s_axis_tready(rx_fifo_udp_payload_axis_tready),
-    .s_axis_tlast(rx_fifo_udp_payload_axis_tlast),
+    .s_axis_tdata(tx_data_gen_axis_tdata),
+    .s_axis_tkeep(tx_data_gen_axis_tkeep),
+    .s_axis_tvalid(tx_data_gen_axis_tvalid),
+    .s_axis_tready(tx_data_gen_axis_tready),
+    .s_axis_tlast(tx_data_gen_axis_tlast),
     .s_axis_tid(0),
     .s_axis_tdest(0),
-    .s_axis_tuser(rx_fifo_udp_payload_axis_tuser),
+    .s_axis_tuser(tx_data_gen_axis_tuser),
 
     // AXI output
     .m_axis_tdata(tx_fifo_udp_payload_axis_tdata),
@@ -626,7 +653,44 @@ udp_payload_fifo (
     .status_bad_frame(),
     .status_good_frame()
 );
+ 
+data_generator
+data_generator_inst (
+    .debug_rst(debug_rst),
+    .clk(clk),
+    .rst(rst),
+    .m_axis_tdata(tx_data_gen_axis_tdata),
+    .m_axis_tkeep(tx_data_gen_axis_tkeep),
+    .m_axis_tvalid(tx_data_gen_axis_tvalid),
+    .m_axis_tready(tx_data_gen_axis_tready),
+    .m_axis_tlast(tx_data_gen_axis_tlast),
+    .m_axis_tuser(tx_data_gen_axis_tuser)
+);
 
+wire [64-1:0] tx_data_gen_axis_tdata;
+wire [8-1:0]  tx_data_gen_axis_tkeep;
+wire          tx_data_gen_axis_tvalid;
+wire          tx_data_gen_axis_tready;
+wire          tx_data_gen_axis_tlast;
+wire [1-1:0]  tx_data_gen_axis_tuser;
+
+wire clk_db;
+//-------------------------------------------------------------------------------------DEBUG
+wire        debug_rst;
+(* MARK_DEBUG = "TRUE" *) wire [64-1:0] db_fifo_tdata_o;
+(* MARK_DEBUG = "TRUE" *) wire [8-1:0]  db_fifo_tkeep_o;
+(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tvalid_o;
+(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tready_i;
+(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tlast_o;
+(* MARK_DEBUG = "TRUE" *) wire [1-1:0]  db_fifo_tuser_o;
+
+assign db_fifo_tdata_o = tx_fifo_udp_payload_axis_tdata;
+assign db_fifo_tkeep_o = tx_fifo_udp_payload_axis_tkeep;
+assign db_fifo_tvalid_o = tx_fifo_udp_payload_axis_tvalid;
+assign db_fifo_tready_i = tx_fifo_udp_payload_axis_tready;
+assign db_fifo_tlast_o = tx_fifo_udp_payload_axis_tlast;
+assign db_fifo_tuser_o = tx_fifo_udp_payload_axis_tuser;
+ //------------------------------------------------------------------------------------------
 endmodule
 
 `resetall

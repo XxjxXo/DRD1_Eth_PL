@@ -2,7 +2,7 @@
 # part: xczu9eg-ffvc900-1-e
 
 # General configuration
-set_property BITSTREAM.GENERAL.COMPRESS true           [current_design]
+set_property BITSTREAM.GENERAL.COMPRESS true [current_design]
 
 # System clocks
 # 125 MHz from out4
@@ -76,10 +76,10 @@ set_property -dict {PACKAGE_PIN C13  IOSTANDARD LVCMOS33} [get_ports IIC_1_0_sda
 #set_input_delay 0 [get_ports {i2c1_sda i2c1_scl}]
 
 # SFP+ Interface
-set_property -dict {LOC K2  } [get_ports sfp0_rx_p] ;
-set_property -dict {LOC K1  } [get_ports sfp0_rx_n] ;
-set_property -dict {LOC J4  } [get_ports sfp0_tx_p] ;
-set_property -dict {LOC J3  } [get_ports sfp0_tx_n] ;
+set_property -dict {LOC K2} [get_ports sfp0_rx_p]
+set_property -dict {LOC K1} [get_ports sfp0_rx_n]
+set_property -dict {LOC J4} [get_ports sfp0_tx_p]
+set_property -dict {LOC J3} [get_ports sfp0_tx_n]
 
 #set_property -dict {LOC H2  } [get_ports sfp1_rx_p] ;
 #set_property -dict {LOC H1  } [get_ports sfp1_rx_n] ;
@@ -96,8 +96,8 @@ set_property -dict {LOC J3  } [get_ports sfp0_tx_n] ;
 #set_property -dict {LOC E4  } [get_ports sfp3_tx_p] ;
 #set_property -dict {LOC E3  } [get_ports sfp3_tx_n] ;
 
-set_property -dict {LOC L8  } [get_ports sfp_mgt_refclk_0_p] ;
-set_property -dict {LOC L7  } [get_ports sfp_mgt_refclk_0_n] ;
+set_property -dict {LOC L8} [get_ports sfp_mgt_refclk_0_p]
+set_property -dict {LOC L7} [get_ports sfp_mgt_refclk_0_n]
 
 #set_property -dict {LOC B10 } [get_ports sfp_mgt_refclk_1_p] ;# MGTREFCLK1P_230 from U20 CKOUT2 SI5328
 #set_property -dict {LOC B9  } [get_ports sfp_mgt_refclk_1_n] ;# MGTREFCLK1N_230 from U20 CKOUT2 SI5328
@@ -167,3 +167,9 @@ create_clock -period 6.400 -name sfp_mgt_refclk_0 [get_ports sfp_mgt_refclk_0_p]
 #set_property -dict {LOC AL2  IOSTANDARD DIFF_POD12_DCI } [get_ports {ddr4_dqs_c[1]}]    ;# U2.A7 DQSU_C
 #set_property -dict {LOC AL6  IOSTANDARD POD12_DCI      } [get_ports {ddr4_dm_dbi_n[0]}] ;# U2.E7 DML_B/DBIL_B
 #set_property -dict {LOC AN2  IOSTANDARD POD12_DCI      } [get_ports {ddr4_dm_dbi_n[1]}] ;# U2.E2 DMU_B/DBIU_B
+
+
+
+
+
+

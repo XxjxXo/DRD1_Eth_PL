@@ -2,10 +2,10 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-// Date        : Thu Feb 13 09:48:35 2025
+// Date        : Mon Mar 31 11:04:27 2025
 // Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
-// Command     : write_verilog -force -mode funcsim -rename_top eth_xcvr_gt_full -prefix
-//               eth_xcvr_gt_full_ eth_xcvr_gt_full_sim_netlist.v
+// Command     : write_verilog -force -mode funcsim
+//               /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/ip/eth_xcvr_gt_full/eth_xcvr_gt_full_sim_netlist.v
 // Design      : eth_xcvr_gt_full
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -366,7 +366,7 @@ module eth_xcvr_gt_full
   (* C_TX_USRCLK2_FREQUENCY = "156.250000" *) 
   (* C_TX_USRCLK_FREQUENCY = "312.500000" *) 
   (* C_USER_GTPOWERGOOD_DELAY_EN = "1" *) 
-  eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top inst
+  eth_xcvr_gt_full_gtwizard_top inst
        (.bgbypassb_in(1'b1),
         .bgmonitorenb_in(1'b1),
         .bgpdb_in(1'b1),
@@ -903,7 +903,7 @@ module eth_xcvr_gt_full
         .ubtxuart_out(NLW_inst_ubtxuart_out_UNCONNECTED[0]));
 endmodule
 
-module eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper
+module eth_xcvr_gt_full_gthe4_channel_wrapper
    (gthtxn_out,
     gthtxp_out,
     \gen_gtwizard_gthe4.gtpowergood_int ,
@@ -1101,7 +1101,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper
         .txsequence_in(txsequence_in));
 endmodule
 
-module eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper
+module eth_xcvr_gt_full_gthe4_common_wrapper
    (qpll0lock_out,
     qpll0outclk_out,
     qpll0outrefclk_out,
@@ -1139,7 +1139,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper
         .rst_in0(rst_in0));
 endmodule
 
-module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4
+module eth_xcvr_gt_full_gtwizard_gthe4
    (qpll0lock_out,
     qpll0outclk_out,
     qpll0outrefclk_out,
@@ -1290,7 +1290,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4
   wire [0:0]txprgdivresetdone_out;
   wire [6:0]txsequence_in;
 
-  eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst 
+  eth_xcvr_gt_full_gthe4_channel_wrapper \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst 
        (.RXRATE(\gen_gtwizard_gthe4.rxratemode_ch_int ),
         .\gen_gtwizard_gthe4.gtpowergood_int (\gen_gtwizard_gthe4.gtpowergood_int ),
         .\gen_gtwizard_gthe4.gtrxreset_ch_int (\gen_gtwizard_gthe4.gtrxreset_ch_int ),
@@ -1339,7 +1339,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4
         .txprgdivresetdone_out(txprgdivresetdone_out),
         .txresetdone_out(\gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst_n_12 ),
         .txsequence_in(txsequence_in));
-  eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper \gen_gtwizard_gthe4.gen_common.gen_common_container[26].gen_enabled_common.gthe4_common_wrapper_inst 
+  eth_xcvr_gt_full_gthe4_common_wrapper \gen_gtwizard_gthe4.gen_common.gen_common_container[26].gen_enabled_common.gthe4_common_wrapper_inst 
        (.\gthe4_common_gen.GTHE4_COMMON_PRIM_INST (\gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst_n_9 ),
         .gtrefclk00_in(gtrefclk00_in),
         .qpll0lock_out(qpll0lock_out),
@@ -1440,7 +1440,7 @@ endmodule
 (* C_TX_USER_CLOCKING_INSTANCE_CTRL = "0" *) (* C_TX_USER_CLOCKING_RATIO_FSRC_FUSRCLK = "1" *) (* C_TX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 = "2" *) 
 (* C_TX_USER_CLOCKING_SOURCE = "0" *) (* C_TX_USER_DATA_WIDTH = "64" *) (* C_TX_USRCLK2_FREQUENCY = "156.250000" *) 
 (* C_TX_USRCLK_FREQUENCY = "312.500000" *) (* C_USER_GTPOWERGOOD_DELAY_EN = "1" *) 
-module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top
+module eth_xcvr_gt_full_gtwizard_top
    (gtwiz_userclk_tx_reset_in,
     gtwiz_userclk_tx_active_in,
     gtwiz_userclk_tx_srcclk_out,
@@ -3045,7 +3045,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top
   assign ubtxuart_out[0] = \<const0> ;
   GND GND
        (.G(\<const0> ));
-  eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4 \gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst 
+  eth_xcvr_gt_full_gtwizard_gthe4 \gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst 
        (.gthrxn_in(gthrxn_in),
         .gthrxp_in(gthrxp_in),
         .gthtxn_out(gthtxn_out),
@@ -3089,6 +3089,7 @@ module eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top
         .txsequence_in(txsequence_in));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_bit_synchronizer" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer
    (\gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.rxresetdone_sync ,
     rxresetdone_out,
@@ -4413,6 +4414,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer_9
         .R(1'b0));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gthe4_channel" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel
    (gthtxn_out,
     gthtxp_out,
@@ -5727,6 +5729,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel
         .TXUSRCLK2(gtwiz_userclk_tx_usrclk2_out));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gthe4_common" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common
    (qpll0lock_out,
     qpll0outclk_out,
@@ -6042,6 +6045,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common
         .O(rst_in0));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood
    (out,
     RXRATE,
@@ -6252,6 +6256,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood
         .O(RXRATE));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gtwiz_reset" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset
    (\gen_gtwizard_gthe4.txprogdivreset_int ,
     gtwiz_reset_tx_done_out,
@@ -8112,6 +8117,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset
         .R(1'b0));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx
    (gtwiz_userclk_rx_usrclk2_out,
     gtwiz_userclk_rx_usrclk_out,
@@ -8194,6 +8200,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx
         .Q(\gen_gtwiz_userclk_rx_main.gtwiz_userclk_rx_active_sync ));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx
    (gtwiz_userclk_tx_usrclk2_out,
     gtwiz_userclk_tx_usrclk_out,
@@ -8276,6 +8283,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx
         .Q(\gen_gtwiz_userclk_tx_main.gtwiz_userclk_tx_active_sync ));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer
    (gtwiz_reset_rx_done_out,
     gtwiz_userclk_rx_usrclk2_out,
@@ -8421,6 +8429,7 @@ module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer_17
         .Q(rst_in_sync3));
 endmodule
 
+(* ORIG_REF_NAME = "gtwizard_ultrascale_v1_7_18_reset_synchronizer" *) 
 module eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_synchronizer
    (gtwiz_reset_all_sync,
     gtwiz_reset_clk_freerun_in,

@@ -135,6 +135,19 @@ module eth_mac_10g_fifo #
     input  wire                       cfg_rx_enable
 );
 
+
+//------------------------------------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire db_10gFIFO_tready_o;             
+(* MARK_DEBUG = "TRUE" *) wire db_10gFIFO_tready_i;
+assign db_10gFIFO_tready_o = tx_axis_tready;
+assign db_10gFIFO_tready_i = tx_fifo_axis_tready;
+
+(* MARK_DEBUG = "TRUE" *) wire [DATA_WIDTH-1:0] db_10gFIFO_data_i;             
+(* MARK_DEBUG = "TRUE" *) wire [DATA_WIDTH-1:0] db_10gFIFO_data_o;
+assign db_10gFIFO_data_i = tx_axis_tdata;
+assign db_10gFIFO_data_o = tx_fifo_axis_tdata;
+//-----------------------------------------------------------------------------------------
+
 parameter KEEP_WIDTH = DATA_WIDTH/8;
 
 wire [DATA_WIDTH-1:0]      tx_fifo_axis_tdata;

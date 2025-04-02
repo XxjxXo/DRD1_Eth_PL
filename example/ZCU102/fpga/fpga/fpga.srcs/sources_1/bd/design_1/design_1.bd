@@ -1,21 +1,76 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xC204B37792FC5245",
+      "boundary_crc": "0xB208112F32BE64CC",
       "device": "xczu9eg-ffvc900-1-e",
       "gen_directory": "../../../../fpga.gen/sources_1/bd/design_1",
       "name": "design_1",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2024.1"
+      "tool_version": "2024.1",
+      "validated": "true"
     },
     "design_tree": {
-      "zynq_ultra_ps_e_0": ""
+      "zynq_ultra_ps_e_0": "",
+      "vio_reset": ""
     },
     "ports": {
       "pl_clk0_0": {
         "type": "clk",
-        "direction": "O"
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_zynq_ultra_ps_e_0_0_pl_clk0",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "124998749",
+            "value_src": "user_prop"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "pl_clk1_0": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_zynq_ultra_ps_e_0_0_pl_clk1",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "299997009",
+            "value_src": "user_prop"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "probe_out0_0": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
       }
     },
     "components": {
@@ -314,8 +369,14 @@
           "PSU_MIO_25_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_26_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_26_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_26_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_26_PULLUPDOWN": {
             "value": "pullup"
@@ -323,8 +384,14 @@
           "PSU_MIO_26_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_27_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_27_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_27_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_27_PULLUPDOWN": {
             "value": "pullup"
@@ -332,8 +399,14 @@
           "PSU_MIO_27_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_28_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_28_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_28_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_28_PULLUPDOWN": {
             "value": "pullup"
@@ -341,8 +414,14 @@
           "PSU_MIO_28_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_29_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_29_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_29_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_29_PULLUPDOWN": {
             "value": "pullup"
@@ -362,8 +441,14 @@
           "PSU_MIO_2_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_30_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_30_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_30_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_30_PULLUPDOWN": {
             "value": "pullup"
@@ -371,8 +456,14 @@
           "PSU_MIO_30_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_31_DIRECTION": {
+            "value": "out"
+          },
           "PSU_MIO_31_DRIVE_STRENGTH": {
             "value": "12"
+          },
+          "PSU_MIO_31_INPUT_TYPE": {
+            "value": "cmos"
           },
           "PSU_MIO_31_PULLUPDOWN": {
             "value": "pullup"
@@ -380,11 +471,26 @@
           "PSU_MIO_31_SLEW": {
             "value": "fast"
           },
+          "PSU_MIO_32_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_32_DRIVE_STRENGTH": {
+            "value": "12"
+          },
           "PSU_MIO_32_INPUT_TYPE": {
             "value": "cmos"
           },
           "PSU_MIO_32_PULLUPDOWN": {
             "value": "pullup"
+          },
+          "PSU_MIO_32_SLEW": {
+            "value": "fast"
+          },
+          "PSU_MIO_33_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_33_DRIVE_STRENGTH": {
+            "value": "12"
           },
           "PSU_MIO_33_INPUT_TYPE": {
             "value": "cmos"
@@ -392,11 +498,29 @@
           "PSU_MIO_33_PULLUPDOWN": {
             "value": "pullup"
           },
+          "PSU_MIO_33_SLEW": {
+            "value": "fast"
+          },
+          "PSU_MIO_34_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_34_DRIVE_STRENGTH": {
+            "value": "12"
+          },
           "PSU_MIO_34_INPUT_TYPE": {
             "value": "cmos"
           },
           "PSU_MIO_34_PULLUPDOWN": {
             "value": "pullup"
+          },
+          "PSU_MIO_34_SLEW": {
+            "value": "fast"
+          },
+          "PSU_MIO_35_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_35_DRIVE_STRENGTH": {
+            "value": "12"
           },
           "PSU_MIO_35_INPUT_TYPE": {
             "value": "cmos"
@@ -404,17 +528,38 @@
           "PSU_MIO_35_PULLUPDOWN": {
             "value": "pullup"
           },
+          "PSU_MIO_35_SLEW": {
+            "value": "fast"
+          },
+          "PSU_MIO_36_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_36_DRIVE_STRENGTH": {
+            "value": "12"
+          },
           "PSU_MIO_36_INPUT_TYPE": {
             "value": "cmos"
           },
           "PSU_MIO_36_PULLUPDOWN": {
             "value": "pullup"
           },
+          "PSU_MIO_36_SLEW": {
+            "value": "fast"
+          },
+          "PSU_MIO_37_DIRECTION": {
+            "value": "in"
+          },
+          "PSU_MIO_37_DRIVE_STRENGTH": {
+            "value": "12"
+          },
           "PSU_MIO_37_INPUT_TYPE": {
             "value": "cmos"
           },
           "PSU_MIO_37_PULLUPDOWN": {
             "value": "pullup"
+          },
+          "PSU_MIO_37_SLEW": {
+            "value": "fast"
           },
           "PSU_MIO_38_INPUT_TYPE": {
             "value": "cmos"
@@ -1503,7 +1648,7 @@
             "value": "PSS_REF_CLK"
           },
           "PSU__CRL_APB__IOU_SWITCH_CTRL__ACT_FREQMHZ": {
-            "value": "266.664001"
+            "value": "239.997604"
           },
           "PSU__CRL_APB__IOU_SWITCH_CTRL__FREQMHZ": {
             "value": "267"
@@ -1569,7 +1714,13 @@
             "value": "IOPLL"
           },
           "PSU__CRL_APB__PL1_REF_CTRL__ACT_FREQMHZ": {
-            "value": "49.999500"
+            "value": "299.997009"
+          },
+          "PSU__CRL_APB__PL1_REF_CTRL__FREQMHZ": {
+            "value": "300"
+          },
+          "PSU__CRL_APB__PL1_REF_CTRL__SRCSEL": {
+            "value": "RPLL"
           },
           "PSU__CRL_APB__PL2_REF_CTRL__ACT_FREQMHZ": {
             "value": "119.998802"
@@ -1953,7 +2104,7 @@
             "value": "1"
           },
           "PSU__FPGA_PL1_ENABLE": {
-            "value": "0"
+            "value": "1"
           },
           "PSU__FPGA_PL2_ENABLE": {
             "value": "0"
@@ -2406,6 +2557,9 @@
             "value": "0"
           },
           "PSU__PL_CLK0_BUF": {
+            "value": "TRUE"
+          },
+          "PSU__PL_CLK1_BUF": {
             "value": "TRUE"
           },
           "PSU__PL__POWER__ON": {
@@ -2912,13 +3066,41 @@
             "value": "custom"
           }
         }
+      },
+      "vio_reset": {
+        "vlnv": "xilinx.com:ip:vio:3.0",
+        "ip_revision": "25",
+        "xci_name": "design_1_vio_0_0",
+        "xci_path": "ip/design_1_vio_0_0/design_1_vio_0_0.xci",
+        "inst_hier_path": "vio_reset",
+        "parameters": {
+          "C_NUM_PROBE_IN": {
+            "value": "0"
+          },
+          "C_PROBE_OUT0_INIT_VAL": {
+            "value": "0x1"
+          }
+        }
       }
     },
     "nets": {
+      "vio_0_probe_out0": {
+        "ports": [
+          "vio_reset/probe_out0",
+          "probe_out0_0"
+        ]
+      },
       "zynq_ultra_ps_e_0_pl_clk0": {
         "ports": [
           "zynq_ultra_ps_e_0/pl_clk0",
           "pl_clk0_0"
+        ]
+      },
+      "zynq_ultra_ps_e_0_pl_clk1": {
+        "ports": [
+          "zynq_ultra_ps_e_0/pl_clk1",
+          "pl_clk1_0",
+          "vio_reset/clk"
         ]
       }
     }

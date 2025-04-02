@@ -307,6 +307,14 @@ axis_xgmii_rx_inst (
 
 assign rx_start_packet[1] = 1'b0;
 
+//---------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire db_tready_eth_mac_10g_i;
+(* MARK_DEBUG = "TRUE" *) wire db_tready_eth_mac_10g_o;
+assign db_tready_eth_mac_10g_i = tx_axis_tready_int;
+assign db_tready_eth_mac_10g_o = tx_axis_tready;
+
+//--------------------------------------------------------------
+
 axis_xgmii_tx_32 #(
     .DATA_WIDTH(DATA_WIDTH),
     .KEEP_WIDTH(KEEP_WIDTH),

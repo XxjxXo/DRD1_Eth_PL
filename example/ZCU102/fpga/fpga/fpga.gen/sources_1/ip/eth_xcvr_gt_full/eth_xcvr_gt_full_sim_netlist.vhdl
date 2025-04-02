@@ -2,10 +2,10 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
--- Date        : Thu Feb 13 09:48:36 2025
+-- Date        : Mon Mar 31 11:04:27 2025
 -- Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
--- Command     : write_vhdl -force -mode funcsim -rename_top eth_xcvr_gt_full -prefix
---               eth_xcvr_gt_full_ eth_xcvr_gt_full_sim_netlist.vhdl
+-- Command     : write_vhdl -force -mode funcsim
+--               /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/ip/eth_xcvr_gt_full/eth_xcvr_gt_full_sim_netlist.vhdl
 -- Design      : eth_xcvr_gt_full
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -21,6 +21,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer is
     rxresetdone_out : in STD_LOGIC_VECTOR ( 0 to 0 );
     gtwiz_reset_clk_freerun_in : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer : entity is "gtwizard_ultrascale_v1_7_18_bit_synchronizer";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_bit_synchronizer is
@@ -1641,6 +1643,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel is
     lopt_6 : out STD_LOGIC;
     lopt_7 : out STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel : entity is "gtwizard_ultrascale_v1_7_18_gthe4_channel";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel is
@@ -3059,6 +3063,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common is
     gtrefclk00_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gthe4_common_gen.GTHE4_COMMON_PRIM_INST_0\ : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common : entity is "gtwizard_ultrascale_v1_7_18_gthe4_common";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common is
@@ -3458,6 +3464,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood is
     rxoutclkpcs_out : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gen_powergood_delay.intclk_rrst_n_r_reg[4]_0\ : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood : entity is "gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_delay_powergood is
@@ -3741,6 +3749,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx is
     lopt_1 : in STD_LOGIC;
     lopt_2 : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx : entity is "gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_rx is
@@ -3841,6 +3851,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx is
     lopt_1 : in STD_LOGIC;
     lopt_2 : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx : entity is "gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_userclk_tx is
@@ -3936,6 +3948,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer is
     gtwiz_userclk_rx_usrclk2_out : in STD_LOGIC_VECTOR ( 0 to 0 );
     rst_in_sync2_reg_0 : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer : entity is "gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_inv_synchronizer is
@@ -4134,6 +4148,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_synchronizer is
     gtwiz_reset_clk_freerun_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     gtwiz_reset_all_in : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_synchronizer : entity is "gtwizard_ultrascale_v1_7_18_reset_synchronizer";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_synchronizer;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_reset_synchronizer is
@@ -4997,7 +5013,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper is
+entity eth_xcvr_gt_full_gthe4_channel_wrapper is
   port (
     gthtxn_out : out STD_LOGIC_VECTOR ( 0 to 0 );
     gthtxp_out : out STD_LOGIC_VECTOR ( 0 to 0 );
@@ -5048,9 +5064,9 @@ entity eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper is
     lopt_6 : out STD_LOGIC;
     lopt_7 : out STD_LOGIC
   );
-end eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper;
+end eth_xcvr_gt_full_gthe4_channel_wrapper;
 
-architecture STRUCTURE of eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper is
+architecture STRUCTURE of eth_xcvr_gt_full_gthe4_channel_wrapper is
 begin
 channel_inst: entity work.eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_channel
      port map (
@@ -5108,7 +5124,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper is
+entity eth_xcvr_gt_full_gthe4_common_wrapper is
   port (
     qpll0lock_out : out STD_LOGIC_VECTOR ( 0 to 0 );
     qpll0outclk_out : out STD_LOGIC_VECTOR ( 0 to 0 );
@@ -5119,9 +5135,9 @@ entity eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper is
     gtrefclk00_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gthe4_common_gen.GTHE4_COMMON_PRIM_INST\ : in STD_LOGIC
   );
-end eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper;
+end eth_xcvr_gt_full_gthe4_common_wrapper;
 
-architecture STRUCTURE of eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper is
+architecture STRUCTURE of eth_xcvr_gt_full_gthe4_common_wrapper is
 begin
 common_inst: entity work.eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gthe4_common
      port map (
@@ -5169,6 +5185,8 @@ entity eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset is
     gtwiz_reset_rx_pll_and_datapath_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     \gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.txresetdone_sync\ : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset : entity is "gtwizard_ultrascale_v1_7_18_gtwiz_reset";
 end eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset;
 
 architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_ultrascale_v1_7_18_gtwiz_reset is
@@ -7562,7 +7580,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4 is
+entity eth_xcvr_gt_full_gtwizard_gthe4 is
   port (
     qpll0lock_out : out STD_LOGIC_VECTOR ( 0 to 0 );
     qpll0outclk_out : out STD_LOGIC_VECTOR ( 0 to 0 );
@@ -7606,9 +7624,9 @@ entity eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4 is
     gtwiz_reset_rx_datapath_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     gtwiz_reset_rx_pll_and_datapath_in : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
-end eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4;
+end eth_xcvr_gt_full_gtwizard_gthe4;
 
-architecture STRUCTURE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4 is
+architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_gthe4 is
   signal \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst_n_12\ : STD_LOGIC;
   signal \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst_n_3\ : STD_LOGIC;
   signal \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst_n_5\ : STD_LOGIC;
@@ -7659,7 +7677,7 @@ begin
   qpll0lock_out(0) <= \^qpll0lock_out\(0);
   qpll0outclk_out(0) <= \^qpll0outclk_out\(0);
   qpll0outrefclk_out(0) <= \^qpll0outrefclk_out\(0);
-\gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst\: entity work.eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_channel_wrapper
+\gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst\: entity work.eth_xcvr_gt_full_gthe4_channel_wrapper
      port map (
       RXRATE(0) => \gen_gtwizard_gthe4.rxratemode_ch_int\,
       \gen_gtwizard_gthe4.gtpowergood_int\ => \gen_gtwizard_gthe4.gtpowergood_int\,
@@ -7710,7 +7728,7 @@ begin
       txresetdone_out(0) => \gen_gtwizard_gthe4.gen_channel_container[26].gen_enabled_channel.gthe4_channel_wrapper_inst_n_12\,
       txsequence_in(6 downto 0) => txsequence_in(6 downto 0)
     );
-\gen_gtwizard_gthe4.gen_common.gen_common_container[26].gen_enabled_common.gthe4_common_wrapper_inst\: entity work.eth_xcvr_gt_full_eth_xcvr_gt_full_gthe4_common_wrapper
+\gen_gtwizard_gthe4.gen_common.gen_common_container[26].gen_enabled_common.gthe4_common_wrapper_inst\: entity work.eth_xcvr_gt_full_gthe4_common_wrapper
      port map (
       \gthe4_common_gen.GTHE4_COMMON_PRIM_INST\ => \gen_gtwizard_gthe4.gen_reset_controller_internal.gen_single_instance.gtwiz_reset_inst_n_9\,
       gtrefclk00_in(0) => gtrefclk00_in(0),
@@ -7797,7 +7815,7 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 library UNISIM;
 use UNISIM.VCOMPONENTS.ALL;
-entity eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top is
+entity eth_xcvr_gt_full_gtwizard_top is
   port (
     gtwiz_userclk_tx_reset_in : in STD_LOGIC_VECTOR ( 0 to 0 );
     gtwiz_userclk_tx_active_in : in STD_LOGIC_VECTOR ( 0 to 0 );
@@ -8335,192 +8353,192 @@ entity eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top is
     txsyncout_out : out STD_LOGIC_VECTOR ( 0 to 0 )
   );
   attribute C_CHANNEL_ENABLE : string;
-  attribute C_CHANNEL_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "192'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  attribute C_CHANNEL_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is "192'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000";
   attribute C_COMMON_SCALING_FACTOR : integer;
-  attribute C_COMMON_SCALING_FACTOR of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_COMMON_SCALING_FACTOR of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_CPLL_VCO_FREQUENCY : string;
-  attribute C_CPLL_VCO_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "2578.125000";
+  attribute C_CPLL_VCO_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "2578.125000";
   attribute C_ENABLE_COMMON_USRCLK : integer;
-  attribute C_ENABLE_COMMON_USRCLK of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_ENABLE_COMMON_USRCLK of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_FORCE_COMMONS : integer;
-  attribute C_FORCE_COMMONS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_FORCE_COMMONS of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_FREERUN_FREQUENCY : string;
-  attribute C_FREERUN_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "125.000000";
+  attribute C_FREERUN_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "125.000000";
   attribute C_GT_REV : integer;
-  attribute C_GT_REV of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 57;
+  attribute C_GT_REV of eth_xcvr_gt_full_gtwizard_top : entity is 57;
   attribute C_GT_TYPE : integer;
-  attribute C_GT_TYPE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 2;
+  attribute C_GT_TYPE of eth_xcvr_gt_full_gtwizard_top : entity is 2;
   attribute C_INCLUDE_CPLL_CAL : integer;
-  attribute C_INCLUDE_CPLL_CAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 2;
+  attribute C_INCLUDE_CPLL_CAL of eth_xcvr_gt_full_gtwizard_top : entity is 2;
   attribute C_LOCATE_COMMON : integer;
-  attribute C_LOCATE_COMMON of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_COMMON of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_IN_SYSTEM_IBERT_CORE : integer;
-  attribute C_LOCATE_IN_SYSTEM_IBERT_CORE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 2;
+  attribute C_LOCATE_IN_SYSTEM_IBERT_CORE of eth_xcvr_gt_full_gtwizard_top : entity is 2;
   attribute C_LOCATE_RESET_CONTROLLER : integer;
-  attribute C_LOCATE_RESET_CONTROLLER of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_RESET_CONTROLLER of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_RX_BUFFER_BYPASS_CONTROLLER : integer;
-  attribute C_LOCATE_RX_BUFFER_BYPASS_CONTROLLER of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_RX_BUFFER_BYPASS_CONTROLLER of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_RX_USER_CLOCKING : integer;
-  attribute C_LOCATE_RX_USER_CLOCKING of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_RX_USER_CLOCKING of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_TX_BUFFER_BYPASS_CONTROLLER : integer;
-  attribute C_LOCATE_TX_BUFFER_BYPASS_CONTROLLER of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_TX_BUFFER_BYPASS_CONTROLLER of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_TX_USER_CLOCKING : integer;
-  attribute C_LOCATE_TX_USER_CLOCKING of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_TX_USER_CLOCKING of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_LOCATE_USER_DATA_WIDTH_SIZING : integer;
-  attribute C_LOCATE_USER_DATA_WIDTH_SIZING of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_LOCATE_USER_DATA_WIDTH_SIZING of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_PCIE_CORECLK_FREQ : integer;
-  attribute C_PCIE_CORECLK_FREQ of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 250;
+  attribute C_PCIE_CORECLK_FREQ of eth_xcvr_gt_full_gtwizard_top : entity is 250;
   attribute C_PCIE_ENABLE : integer;
-  attribute C_PCIE_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_PCIE_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RESET_CONTROLLER_INSTANCE_CTRL : integer;
-  attribute C_RESET_CONTROLLER_INSTANCE_CTRL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RESET_CONTROLLER_INSTANCE_CTRL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RESET_SEQUENCE_INTERVAL : integer;
-  attribute C_RESET_SEQUENCE_INTERVAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RESET_SEQUENCE_INTERVAL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_BUFFBYPASS_MODE : integer;
-  attribute C_RX_BUFFBYPASS_MODE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_BUFFBYPASS_MODE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_BUFFER_BYPASS_INSTANCE_CTRL : integer;
-  attribute C_RX_BUFFER_BYPASS_INSTANCE_CTRL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_BUFFER_BYPASS_INSTANCE_CTRL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_BUFFER_MODE : integer;
-  attribute C_RX_BUFFER_MODE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_BUFFER_MODE of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_CB_DISP : string;
-  attribute C_RX_CB_DISP of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
+  attribute C_RX_CB_DISP of eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
   attribute C_RX_CB_K : string;
-  attribute C_RX_CB_K of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
+  attribute C_RX_CB_K of eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
   attribute C_RX_CB_LEN_SEQ : integer;
-  attribute C_RX_CB_LEN_SEQ of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_CB_LEN_SEQ of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_CB_MAX_LEVEL : integer;
-  attribute C_RX_CB_MAX_LEVEL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_CB_MAX_LEVEL of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_CB_NUM_SEQ : integer;
-  attribute C_RX_CB_NUM_SEQ of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_CB_NUM_SEQ of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_CB_VAL : string;
-  attribute C_RX_CB_VAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "80'b00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  attribute C_RX_CB_VAL of eth_xcvr_gt_full_gtwizard_top : entity is "80'b00000000000000000000000000000000000000000000000000000000000000000000000000000000";
   attribute C_RX_CC_DISP : string;
-  attribute C_RX_CC_DISP of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
+  attribute C_RX_CC_DISP of eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
   attribute C_RX_CC_ENABLE : integer;
-  attribute C_RX_CC_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_CC_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_CC_K : string;
-  attribute C_RX_CC_K of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
+  attribute C_RX_CC_K of eth_xcvr_gt_full_gtwizard_top : entity is "8'b00000000";
   attribute C_RX_CC_LEN_SEQ : integer;
-  attribute C_RX_CC_LEN_SEQ of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_CC_LEN_SEQ of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_CC_NUM_SEQ : integer;
-  attribute C_RX_CC_NUM_SEQ of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_CC_NUM_SEQ of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_CC_PERIODICITY : integer;
-  attribute C_RX_CC_PERIODICITY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 5000;
+  attribute C_RX_CC_PERIODICITY of eth_xcvr_gt_full_gtwizard_top : entity is 5000;
   attribute C_RX_CC_VAL : string;
-  attribute C_RX_CC_VAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "80'b00000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  attribute C_RX_CC_VAL of eth_xcvr_gt_full_gtwizard_top : entity is "80'b00000000000000000000000000000000000000000000000000000000000000000000000000000000";
   attribute C_RX_COMMA_M_ENABLE : integer;
-  attribute C_RX_COMMA_M_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_COMMA_M_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_COMMA_M_VAL : string;
-  attribute C_RX_COMMA_M_VAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "10'b1010000011";
+  attribute C_RX_COMMA_M_VAL of eth_xcvr_gt_full_gtwizard_top : entity is "10'b1010000011";
   attribute C_RX_COMMA_P_ENABLE : integer;
-  attribute C_RX_COMMA_P_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_COMMA_P_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_COMMA_P_VAL : string;
-  attribute C_RX_COMMA_P_VAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "10'b0101111100";
+  attribute C_RX_COMMA_P_VAL of eth_xcvr_gt_full_gtwizard_top : entity is "10'b0101111100";
   attribute C_RX_DATA_DECODING : integer;
-  attribute C_RX_DATA_DECODING of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 4;
+  attribute C_RX_DATA_DECODING of eth_xcvr_gt_full_gtwizard_top : entity is 4;
   attribute C_RX_ENABLE : integer;
-  attribute C_RX_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_INT_DATA_WIDTH : integer;
-  attribute C_RX_INT_DATA_WIDTH of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 32;
+  attribute C_RX_INT_DATA_WIDTH of eth_xcvr_gt_full_gtwizard_top : entity is 32;
   attribute C_RX_LINE_RATE : string;
-  attribute C_RX_LINE_RATE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "10.312500";
+  attribute C_RX_LINE_RATE of eth_xcvr_gt_full_gtwizard_top : entity is "10.312500";
   attribute C_RX_MASTER_CHANNEL_IDX : integer;
-  attribute C_RX_MASTER_CHANNEL_IDX of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 104;
+  attribute C_RX_MASTER_CHANNEL_IDX of eth_xcvr_gt_full_gtwizard_top : entity is 104;
   attribute C_RX_OUTCLK_BUFG_GT_DIV : integer;
-  attribute C_RX_OUTCLK_BUFG_GT_DIV of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_OUTCLK_BUFG_GT_DIV of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_OUTCLK_FREQUENCY : string;
-  attribute C_RX_OUTCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
+  attribute C_RX_OUTCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
   attribute C_RX_OUTCLK_SOURCE : integer;
-  attribute C_RX_OUTCLK_SOURCE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 4;
+  attribute C_RX_OUTCLK_SOURCE of eth_xcvr_gt_full_gtwizard_top : entity is 4;
   attribute C_RX_PLL_TYPE : integer;
-  attribute C_RX_PLL_TYPE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_PLL_TYPE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_RECCLK_OUTPUT : string;
-  attribute C_RX_RECCLK_OUTPUT of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "192'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000";
+  attribute C_RX_RECCLK_OUTPUT of eth_xcvr_gt_full_gtwizard_top : entity is "192'b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000";
   attribute C_RX_REFCLK_FREQUENCY : string;
-  attribute C_RX_REFCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
+  attribute C_RX_REFCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
   attribute C_RX_SLIDE_MODE : integer;
-  attribute C_RX_SLIDE_MODE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_SLIDE_MODE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_USER_CLOCKING_CONTENTS : integer;
-  attribute C_RX_USER_CLOCKING_CONTENTS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_USER_CLOCKING_CONTENTS of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_USER_CLOCKING_INSTANCE_CTRL : integer;
-  attribute C_RX_USER_CLOCKING_INSTANCE_CTRL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_USER_CLOCKING_INSTANCE_CTRL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_USER_CLOCKING_RATIO_FSRC_FUSRCLK : integer;
-  attribute C_RX_USER_CLOCKING_RATIO_FSRC_FUSRCLK of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_RX_USER_CLOCKING_RATIO_FSRC_FUSRCLK of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_RX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 : integer;
-  attribute C_RX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 2;
+  attribute C_RX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 of eth_xcvr_gt_full_gtwizard_top : entity is 2;
   attribute C_RX_USER_CLOCKING_SOURCE : integer;
-  attribute C_RX_USER_CLOCKING_SOURCE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_RX_USER_CLOCKING_SOURCE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_RX_USER_DATA_WIDTH : integer;
-  attribute C_RX_USER_DATA_WIDTH of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 64;
+  attribute C_RX_USER_DATA_WIDTH of eth_xcvr_gt_full_gtwizard_top : entity is 64;
   attribute C_RX_USRCLK2_FREQUENCY : string;
-  attribute C_RX_USRCLK2_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
+  attribute C_RX_USRCLK2_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
   attribute C_RX_USRCLK_FREQUENCY : string;
-  attribute C_RX_USRCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
+  attribute C_RX_USRCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
   attribute C_SECONDARY_QPLL_ENABLE : integer;
-  attribute C_SECONDARY_QPLL_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_SECONDARY_QPLL_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_SECONDARY_QPLL_REFCLK_FREQUENCY : string;
-  attribute C_SECONDARY_QPLL_REFCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "257.812500";
+  attribute C_SECONDARY_QPLL_REFCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "257.812500";
   attribute C_SIM_CPLL_CAL_BYPASS : integer;
-  attribute C_SIM_CPLL_CAL_BYPASS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_SIM_CPLL_CAL_BYPASS of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TOTAL_NUM_CHANNELS : integer;
-  attribute C_TOTAL_NUM_CHANNELS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TOTAL_NUM_CHANNELS of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TOTAL_NUM_COMMONS : integer;
-  attribute C_TOTAL_NUM_COMMONS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TOTAL_NUM_COMMONS of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TOTAL_NUM_COMMONS_EXAMPLE : integer;
-  attribute C_TOTAL_NUM_COMMONS_EXAMPLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TOTAL_NUM_COMMONS_EXAMPLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TXPROGDIV_FREQ_ENABLE : integer;
-  attribute C_TXPROGDIV_FREQ_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TXPROGDIV_FREQ_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TXPROGDIV_FREQ_SOURCE : integer;
-  attribute C_TXPROGDIV_FREQ_SOURCE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TXPROGDIV_FREQ_SOURCE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TXPROGDIV_FREQ_VAL : string;
-  attribute C_TXPROGDIV_FREQ_VAL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
+  attribute C_TXPROGDIV_FREQ_VAL of eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
   attribute C_TX_BUFFBYPASS_MODE : integer;
-  attribute C_TX_BUFFBYPASS_MODE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_BUFFBYPASS_MODE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_BUFFER_BYPASS_INSTANCE_CTRL : integer;
-  attribute C_TX_BUFFER_BYPASS_INSTANCE_CTRL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_BUFFER_BYPASS_INSTANCE_CTRL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_BUFFER_MODE : integer;
-  attribute C_TX_BUFFER_MODE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TX_BUFFER_MODE of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TX_DATA_ENCODING : integer;
-  attribute C_TX_DATA_ENCODING of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 4;
+  attribute C_TX_DATA_ENCODING of eth_xcvr_gt_full_gtwizard_top : entity is 4;
   attribute C_TX_ENABLE : integer;
-  attribute C_TX_ENABLE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TX_ENABLE of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TX_INT_DATA_WIDTH : integer;
-  attribute C_TX_INT_DATA_WIDTH of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 32;
+  attribute C_TX_INT_DATA_WIDTH of eth_xcvr_gt_full_gtwizard_top : entity is 32;
   attribute C_TX_LINE_RATE : string;
-  attribute C_TX_LINE_RATE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "10.312500";
+  attribute C_TX_LINE_RATE of eth_xcvr_gt_full_gtwizard_top : entity is "10.312500";
   attribute C_TX_MASTER_CHANNEL_IDX : integer;
-  attribute C_TX_MASTER_CHANNEL_IDX of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 104;
+  attribute C_TX_MASTER_CHANNEL_IDX of eth_xcvr_gt_full_gtwizard_top : entity is 104;
   attribute C_TX_OUTCLK_BUFG_GT_DIV : integer;
-  attribute C_TX_OUTCLK_BUFG_GT_DIV of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TX_OUTCLK_BUFG_GT_DIV of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TX_OUTCLK_FREQUENCY : string;
-  attribute C_TX_OUTCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
+  attribute C_TX_OUTCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
   attribute C_TX_OUTCLK_SOURCE : integer;
-  attribute C_TX_OUTCLK_SOURCE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 4;
+  attribute C_TX_OUTCLK_SOURCE of eth_xcvr_gt_full_gtwizard_top : entity is 4;
   attribute C_TX_PLL_TYPE : integer;
-  attribute C_TX_PLL_TYPE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_PLL_TYPE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_REFCLK_FREQUENCY : string;
-  attribute C_TX_REFCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
+  attribute C_TX_REFCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
   attribute C_TX_USER_CLOCKING_CONTENTS : integer;
-  attribute C_TX_USER_CLOCKING_CONTENTS of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_USER_CLOCKING_CONTENTS of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_USER_CLOCKING_INSTANCE_CTRL : integer;
-  attribute C_TX_USER_CLOCKING_INSTANCE_CTRL of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_USER_CLOCKING_INSTANCE_CTRL of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_USER_CLOCKING_RATIO_FSRC_FUSRCLK : integer;
-  attribute C_TX_USER_CLOCKING_RATIO_FSRC_FUSRCLK of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
+  attribute C_TX_USER_CLOCKING_RATIO_FSRC_FUSRCLK of eth_xcvr_gt_full_gtwizard_top : entity is 1;
   attribute C_TX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 : integer;
-  attribute C_TX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 2;
+  attribute C_TX_USER_CLOCKING_RATIO_FUSRCLK_FUSRCLK2 of eth_xcvr_gt_full_gtwizard_top : entity is 2;
   attribute C_TX_USER_CLOCKING_SOURCE : integer;
-  attribute C_TX_USER_CLOCKING_SOURCE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 0;
+  attribute C_TX_USER_CLOCKING_SOURCE of eth_xcvr_gt_full_gtwizard_top : entity is 0;
   attribute C_TX_USER_DATA_WIDTH : integer;
-  attribute C_TX_USER_DATA_WIDTH of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 64;
+  attribute C_TX_USER_DATA_WIDTH of eth_xcvr_gt_full_gtwizard_top : entity is 64;
   attribute C_TX_USRCLK2_FREQUENCY : string;
-  attribute C_TX_USRCLK2_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
+  attribute C_TX_USRCLK2_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "156.250000";
   attribute C_TX_USRCLK_FREQUENCY : string;
-  attribute C_TX_USRCLK_FREQUENCY of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
+  attribute C_TX_USRCLK_FREQUENCY of eth_xcvr_gt_full_gtwizard_top : entity is "312.500000";
   attribute C_USER_GTPOWERGOOD_DELAY_EN : integer;
-  attribute C_USER_GTPOWERGOOD_DELAY_EN of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top : entity is 1;
-end eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top;
+  attribute C_USER_GTPOWERGOOD_DELAY_EN of eth_xcvr_gt_full_gtwizard_top : entity is 1;
+end eth_xcvr_gt_full_gtwizard_top;
 
-architecture STRUCTURE of eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top is
+architecture STRUCTURE of eth_xcvr_gt_full_gtwizard_top is
   signal \<const0>\ : STD_LOGIC;
 begin
   bufgtce_out(0) <= \<const0>\;
@@ -9017,7 +9035,7 @@ GND: unisim.vcomponents.GND
      port map (
       G => \<const0>\
     );
-\gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst\: entity work.eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_gthe4
+\gen_gtwizard_gthe4_top.eth_xcvr_gt_full_gtwizard_gthe4_inst\: entity work.eth_xcvr_gt_full_gtwizard_gthe4
      port map (
       gthrxn_in(0) => gthrxn_in(0),
       gthrxp_in(0) => gthrxp_in(0),
@@ -9439,7 +9457,7 @@ architecture STRUCTURE of eth_xcvr_gt_full is
   attribute C_USER_GTPOWERGOOD_DELAY_EN : integer;
   attribute C_USER_GTPOWERGOOD_DELAY_EN of inst : label is 1;
 begin
-inst: entity work.eth_xcvr_gt_full_eth_xcvr_gt_full_gtwizard_top
+inst: entity work.eth_xcvr_gt_full_gtwizard_top
      port map (
       bgbypassb_in(0) => '1',
       bgmonitorenb_in(0) => '1',

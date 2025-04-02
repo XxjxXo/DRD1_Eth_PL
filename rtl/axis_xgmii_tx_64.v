@@ -88,6 +88,16 @@ module axis_xgmii_tx_64 #
     output wire                      error_underflow
 );
 
+
+//------------------------------------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire db_PHY_tready_o;
+assign db_PHY_tready_o = s_axis_tready;
+//-----------------------------------------------------------------------------------------
+
+
+
+
+
 parameter EMPTY_WIDTH = $clog2(KEEP_WIDTH);
 parameter MIN_LEN_WIDTH = $clog2(MIN_FRAME_LENGTH-4-CTRL_WIDTH+1);
 

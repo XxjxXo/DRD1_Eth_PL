@@ -39,7 +39,6 @@ module fpga (
     //input  wire       clk_125mhz_p,
     //input  wire       clk_125mhz_n,
     input  wire       reset,
-
     /*
      * GPIO
      */
@@ -105,7 +104,8 @@ wire mmcm_locked;
 wire mmcm_clkfb;
 
 wire pl_clk0_0;
-design_1_wrapper( .pl_clk0_0(pl_clk0_0));
+wire pl_clk1_0;
+design_1_wrapper( .pl_clk0_0(pl_clk0_0),  .pl_clk1_0(pl_clk1_0), .probe_out0_0(debug_rst));
 
 BUFG
 clk_125mhz_bufg_in_inst (
@@ -382,6 +382,8 @@ sfp_phy_inst (
     .phy_4_cfg_rx_prbs31_enable(1'b0)
 );
 
+wire debug_rst;
+
 fpga_core
 core_inst (
     /*
@@ -389,7 +391,9 @@ core_inst (
      * Synchronous reset
      */
     .clk(clk_156mhz_int),
+    .clk_db(pl_clk1_0),
     .rst(rst_156mhz_int),
+    .debug_rst(debug_rst),
     /*
      * GPIO
      */

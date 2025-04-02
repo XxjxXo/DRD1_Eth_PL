@@ -58,15 +58,15 @@
 `timescale 1ns/1ps
 
 module design_1_zynq_ultra_ps_e_0_0 (
-emio_enet0_enet_tsu_timer_cnt, 
 pl_ps_irq0, 
 pl_resetn0, 
-pl_clk0 
+pl_clk0, 
+pl_clk1 
 );
-output [93 : 0] emio_enet0_enet_tsu_timer_cnt;
 input [0 : 0] pl_ps_irq0;
 output pl_resetn0;
 output pl_clk0;
+output pl_clk1;
 wire pl_clk_t[3:0] ;
 
 wire saxihpc0_fpd_rclk_temp;
@@ -87,7 +87,7 @@ wire saxi_lpd_wclk_temp;
 
 assign pl_clk0 = pl_clk_t[0] ;
 
- assign  pl_clk1 = 1'b0 ;
+ assign pl_clk1 = pl_clk_t[1] ;
 
  assign  pl_clk2 = 1'b0 ;
 
@@ -128,7 +128,7 @@ assign pl_clk0 = pl_clk_t[0] ;
     .C_S_AXI_GP5_DATA_WIDTH(128),
     .C_S_AXI_GP6_DATA_WIDTH(128),
     .C_FCLK_CLK0_FREQ(124.998749),
-    .C_FCLK_CLK1_FREQ(49.999500),
+    .C_FCLK_CLK1_FREQ(299.997009),
     .C_FCLK_CLK2_FREQ(119.998802),
     .C_FCLK_CLK3_FREQ(100)
   ) inst (

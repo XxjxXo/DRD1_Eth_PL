@@ -56,7 +56,6 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "eth_xcvr_gt_channel_synth_1" START { ROLLUP_AUTO }
-set_param bd.open.in_stealth_mode 3
 set_param power.BramSDPPropagationFix 1
 set_param power.enableCarry8RouteBelPower 1
 set_param power.enableUnconnectedCarry8PinPower 1
@@ -64,7 +63,95 @@ set_param chipscope.maxJobs 4
 set_param xicom.use_bs_reader 1
 set_param power.enableLutRouteBelPower 1
 set_msg_config  -id {IP_Flow 19-4965}  -new_severity {WARNING} 
+set_msg_config  -id {Synth 8-256}  -suppress 
+set_msg_config  -id {Synth 8-113}  -suppress 
+set_msg_config  -id {Synth 8-226}  -suppress 
+set_msg_config  -id {Synth 8-312}  -suppress 
+set_msg_config  -id {Synth 8-4472}  -suppress 
+set_msg_config  -id {Synth 8-4480}  -suppress 
+set_msg_config  -id {Synth 8-3331}  -suppress 
+set_msg_config  -id {Synth 8-3332}  -suppress 
+set_msg_config  -id {Synth 8-5544}  -suppress 
+set_msg_config  -id {Synth 8-5545}  -suppress 
+set_msg_config  -id {Synth 8-5546}  -suppress 
+set_msg_config  -id {Opt   31-422}  -suppress 
+set_msg_config  -id {HDL 9-2216}  -suppress 
+set_msg_config  -id {HDL 9-1061}  -suppress 
+set_msg_config  -id {Runs 36-5}  -suppress 
+set_msg_config  -id {VRFC 10-163}  -suppress 
+set_msg_config  -id {VRFC 10-165}  -suppress 
+set_msg_config  -id {Simtcl 6-16}  -suppress 
+set_msg_config  -id {Simtcl 6-17}  -suppress 
+set_msg_config  -id {Constraints 18-4434}  -suppress 
+set_msg_config  -id {Drc 23-20}  -suppress 
+set_msg_config  -id {DRC CHECK-3}  -suppress 
+set_msg_config  -id {DRC DPIP-1}  -suppress 
 set_msg_config  -id {BD 41-2383}  -new_severity {WARNING} 
+set_msg_config  -id {DRC DPOP-1}  -suppress 
+set_msg_config  -id {DRC DPOP-2}  -suppress 
+set_msg_config  -id {DRC LOCE-1}  -suppress 
+set_msg_config  -id {DRC RTSTAT-10}  -suppress 
+set_msg_config  -id {DRC REQP-1839}  -suppress 
+set_msg_config  -id {DRC REQP-1840}  -suppress 
+set_msg_config  -id {Drc REQP-1857]}  -suppress 
+set_msg_config  -id {Drc REQP-1858]}  -suppress 
+set_msg_config  -id {DRC REQP-181}  -suppress 
+set_msg_config  -id {DRC REQP-52}  -suppress 
+set_msg_config  -id {BD 41-434}  -suppress 
+set_msg_config  -id {Designutils 20-1318}  -suppress 
+set_msg_config  -id {Common 17-301}  -suppress 
+set_msg_config  -id {Pwropt 34-142}  -suppress 
+set_msg_config  -id {Common 17-1361}  -suppress 
+set_msg_config  -id {Vivado 12-4430}  -suppress 
+set_msg_config  -id {Vivado 12-1790}  -suppress 
+set_msg_config  -id {Vivado 12-3645}  -suppress 
+set_msg_config  -id {Project 1-486}  -suppress 
+set_msg_config  -id {Project 1-560}  -suppress 
+set_msg_config  -id {Designutils 20-1307}  -suppress 
+set_msg_config  -id {filemgmt 56-12}  -suppress 
+set_msg_config  -id {Vivado 12-5470}  -suppress 
+set_msg_config  -id {Project 1-841}  -suppress 
+set_msg_config  -id {Project 1-863}  -suppress 
+set_msg_config  -id {Project 1-840}  -suppress 
+set_msg_config  -id {Timing 38-3}  -new_severity {INFO} 
+set_msg_config  -id {Synth 8-3848}  -new_severity {INFO} 
+set_msg_config  -id {Synth 8-3936}  -new_severity {INFO} 
+set_msg_config  -id {Synth 8-5733}  -new_severity {INFO} 
+set_msg_config  -id {Synth 8-5858}  -new_severity {INFO} 
+set_msg_config  -id {Constraints 18-550}  -new_severity {INFO} 
+set_msg_config  -id {Vivado 12-1008}  -new_severity {INFO} 
+set_msg_config  -id {Power 33-332}  -new_severity {INFO} 
+set_msg_config  -id {Synth 8-3512}  -new_severity {ERROR} 
+set_msg_config  -id {VRFC 10-664}  -new_severity {ERROR} 
+set_msg_config  -id {filemgmt 20-1318}  -new_severity {ERROR} 
+set_msg_config  -id {IP_Flow 19-1663}  -new_severity {ERROR} 
+set_msg_config  -id {IP_Flow 19-11772}  -new_severity {ERROR} 
+set_msg_config  -id {Vivado 12-508}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Vivado 12-507}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Vivado 12-627}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Project 1-498}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-3330}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-3919}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-153}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-3295}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-5835}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Route 35-328}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Vivado 12-4430}  -new_severity {WARNING} 
+set_msg_config  -id {Vivado 12-1387}  -new_severity {WARNING} 
+set_msg_config  -id {BD 41-968}  -new_severity {WARNING} 
+set_msg_config  -id {Vivado 12-1411}  -new_severity {ERROR} 
+set_msg_config  -id {HDL 9-806}  -new_severity {ERROR} 
+set_msg_config  -id {Opt 31-80}  -new_severity {ERROR} 
+set_msg_config  -id {Route 35-14}  -new_severity {ERROR} 
+set_msg_config  -id {AVAL-46}  -new_severity {ERROR} 
+set_msg_config  -id {Timing 38-282}  -new_severity {ERROR} 
+set_msg_config  -id {Common 17-356}  -new_severity {WARNING} 
+set_msg_config  -id {Synth 8-6859}  -new_severity {ERROR} 
+set_msg_config  -id {Synth 8-3352}  -new_severity {ERROR} 
+set_msg_config  -id {MDRV-1}  -new_severity {ERROR} 
+set_msg_config  -id {Synth 8-3848}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-327}  -new_severity {CRITICAL WARNING} 
+set_msg_config  -id {Synth 8-614}  -new_severity {CRITICAL WARNING} 
 set_param project.vivado.isBlockSynthRun true
 set_msg_config -msgmgr_mode ooc_run
 OPTRACE "Creating in-memory project" START { }

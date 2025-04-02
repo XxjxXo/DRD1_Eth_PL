@@ -1,15 +1,20 @@
 {
    "ActiveEmotionalView":"Default View",
    "Default View_ScaleFactor":"1.0",
-   "Default View_TopLeft":"-174,-168",
+   "Default View_TopLeft":"-110,-162",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0 TLS
 #  -string -flagsOSRD
-preplace port port-id_pl_clk0_0 -pg 1 -lvl 2 -x 680 -y 120 -defaultsOSRD
-preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 1 -x 310 -y 86 -defaultsOSRD
-preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 1 1 570 96n
+preplace port port-id_pl_clk0_0 -pg 1 -lvl 2 -x 680 -y 86 -defaultsOSRD
+preplace port port-id_pl_clk1_0 -pg 1 -lvl 2 -x 680 -y 110 -defaultsOSRD
+preplace portBus probe_out0_0 -pg 1 -lvl 2 -x 680 -y 210 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 1 -x 310 -y 10 -defaultsOSRD
+preplace inst vio_reset -pg 1 -lvl 1 -x 310 -y 210 -defaultsOSRD
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 1 1 580 10n
+preplace netloc zynq_ultra_ps_e_0_pl_clk1 1 0 2 50 110 570
+preplace netloc vio_0_probe_out0 1 1 1 N 210
 levelinfo -pg 1 -30 310 680
-pagesize -pg 1 -db -bbox -sgen -30 -70 800 240
+pagesize -pg 1 -db -bbox -sgen -30 -80 870 440
 "
 }
 0

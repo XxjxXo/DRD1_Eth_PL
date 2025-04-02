@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date         : Mon Feb 17 14:13:43 2025
+| Date         : Tue Apr  1 09:52:20 2025
 | Host         : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 | Command      : report_utilization -file design_1_zynq_ultra_ps_e_0_0_utilization_synth.rpt -pb design_1_zynq_ultra_ps_e_0_0_utilization_synth.pb
 | Design       : design_1_zynq_ultra_ps_e_0_0
@@ -109,7 +109,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | BUFGCE     |    0 |     0 |          0 |       116 |  0.00 |
 | BUFGCE_DIV |    0 |     0 |          0 |        16 |  0.00 |
 | BUFG_GT    |    0 |     0 |          0 |       168 |  0.00 |
-| BUFG_PS    |    1 |     0 |          0 |        72 |  1.39 |
+| BUFG_PS    |    2 |     0 |          0 |        72 |  2.78 |
 | BUFGCTRL*  |    0 |     0 |          0 |        32 |  0.00 |
 | PLL        |    0 |     0 |          0 |         8 |  0.00 |
 | MMCM       |    0 |     0 |          0 |         4 |  0.00 |
@@ -155,8 +155,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
 | LUT1     |  264 |                 CLB |
+| BUFG_PS  |    2 |               Clock |
 | PS8      |    1 |            Advanced |
-| BUFG_PS  |    1 |               Clock |
 +----------+------+---------------------+
 
 
