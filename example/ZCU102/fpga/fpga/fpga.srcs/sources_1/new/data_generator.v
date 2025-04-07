@@ -8,7 +8,9 @@ module data_generator #
     parameter KEEP_WIDTH = ((DATA_WIDTH+7)/8),
     parameter DEST_WIDTH = 8,
     parameter ID_WIDTH = 8,
-    parameter DATA_COUNT = 200,
+    //parameter DATA_COUNT = 184,
+    //parameter DATA_COUNT = 200,
+    parameter DATA_COUNT = 257,
     parameter USER_WIDTH = 1
 )
 (
@@ -31,7 +33,9 @@ module data_generator #
 (* MARK_DEBUG = "TRUE" *) wire                  db_data_generator_tlast_o;
 (* MARK_DEBUG = "TRUE" *) wire [USER_WIDTH-1:0] db_data_generator_tuser_o;
 (* MARK_DEBUG = "TRUE" *) wire db_vio_reset_i;
+(* MARK_DEBUG = "TRUE" *) wire [10:0] db_bytes_in_data_count;
 
+assign db_bytes_in_data_count = bytes_in_data_count_reg;
 assign db_data_generator_tdata_o = m_axis_tdata;
 assign db_data_generator_tkeep_o = m_axis_tkeep;
 assign db_data_generator_tvalid_o = m_axis_tvalid;
@@ -41,7 +45,7 @@ assign db_data_generator_tuser_o = m_axis_tuser;
 assign db_vio_reset_i = debug_rst;
  //------------------------------------------------------------------------------------------
  //generate the values for all the signals
- localparam [DATA_WIDTH-1:0] DATA_PATTERN = 64'hACE1ACE1ACE1ACE1;
+ localparam [DATA_WIDTH-1:0] DATA_PATTERN = 64'hAC123456DEADBEEF;
  // Registro para mantener los valores de salida
 reg [DATA_WIDTH-1:0] tdata_reg;
 reg [KEEP_WIDTH-1:0] tkeep_reg;
@@ -58,7 +62,7 @@ reg [63:0] lfsr_out;
 reg prev_tready_reg;
 
 reg clk_enable;
-reg [7:0] bytes_in_data_count_reg;
+reg [10:0] bytes_in_data_count_reg;
 // Asignaciones a las salidas
 assign m_axis_tdata  = {tdata_reg[7:0], tdata_reg[15:8], tdata_reg[23:16], tdata_reg[31:24], tdata_reg[39:32], tdata_reg[47:40], tdata_reg[55:48], tdata_reg[63:56]};
 assign m_axis_tkeep  = {KEEP_WIDTH{1'b1}};  // All bytes are valid

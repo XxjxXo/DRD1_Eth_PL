@@ -3,8 +3,8 @@
 # SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Wed Apr  2 13:18:32 2025
-# Process ID: 1784162
+# Start of session at: Fri Apr  4 12:48:15 2025
+# Process ID: 2272955
 # Current directory: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1
 # Command line: vivado -log fpga.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fpga.tcl
 # Log file: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/fpga.vds
@@ -13,12 +13,12 @@
 # Platform          :Ubuntu
 # Operating System  :Ubuntu 22.04.4 LTS
 # Processor Detail  :11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz
-# CPU Frequency     :4523.050 MHz
+# CPU Frequency     :2123.969 MHz
 # CPU Physical cores:8
 # CPU Logical cores :16
 # Host memory       :33353 MB
 # Swap memory       :17179 MB
 # Total Virtual     :50533 MB
-# Available Virtual :40850 MB
+# Available Virtual :33679 MB
 #-----------------------------------------------------------
 source fpga.tcl -notrace

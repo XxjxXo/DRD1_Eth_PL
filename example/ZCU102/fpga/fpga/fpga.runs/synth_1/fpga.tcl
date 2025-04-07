@@ -59,10 +59,14 @@ OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param power.BramSDPPropagationFix 1
 set_param power.enableCarry8RouteBelPower 1
 set_param power.enableUnconnectedCarry8PinPower 1
+set_param checkpoint.writeSynthRtdsInDcp 1
 set_param tcl.collectionResultDisplayLimit 0
 set_param chipscope.maxJobs 4
 set_param xicom.use_bs_reader 1
 set_param power.enableLutRouteBelPower 1
+set_msg_config -id {Common 17-41} -limit 10000000
+set_msg_config -id {Synth 8-256} -limit 10000
+set_msg_config -id {Synth 8-638} -limit 10000
 set_msg_config  -id {IP_Flow 19-4965}  -new_severity {WARNING} 
 set_msg_config  -id {Synth 8-256}  -suppress 
 set_msg_config  -id {Synth 8-113}  -suppress 

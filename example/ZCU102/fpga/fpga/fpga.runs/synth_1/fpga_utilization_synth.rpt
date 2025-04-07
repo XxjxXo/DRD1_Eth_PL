@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date         : Wed Apr  2 13:23:17 2025
+| Date         : Fri Apr  4 12:53:05 2025
 | Host         : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 | Command      : report_utilization -file fpga_utilization_synth.rpt -pb fpga_utilization_synth.pb
 | Design       : fpga
@@ -32,13 +32,13 @@ Table of Contents
 +----------------------------+------+-------+------------+-----------+-------+
 |          Site Type         | Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*                  | 4693 |     0 |          0 |    274080 |  1.71 |
-|   LUT as Logic             | 4653 |     0 |          0 |    274080 |  1.70 |
+| CLB LUTs*                  | 4696 |     0 |          0 |    274080 |  1.71 |
+|   LUT as Logic             | 4656 |     0 |          0 |    274080 |  1.70 |
 |   LUT as Memory            |   40 |     0 |          0 |    144000 |  0.03 |
 |     LUT as Distributed RAM |   40 |     0 |            |           |       |
 |     LUT as Shift Register  |    0 |     0 |            |           |       |
-| CLB Registers              | 4545 |     0 |          0 |    548160 |  0.83 |
-|   Register as Flip Flop    | 4481 |     0 |          0 |    548160 |  0.82 |
+| CLB Registers              | 4548 |     0 |          0 |    548160 |  0.83 |
+|   Register as Flip Flop    | 4484 |     0 |          0 |    548160 |  0.82 |
 |   Register as Latch        |   64 |     0 |          0 |    548160 |  0.01 |
 | CARRY8                     |   65 |     0 |          0 |     34260 |  0.19 |
 | F7 Muxes                   |   11 |     0 |          0 |    137040 | <0.01 |
@@ -62,8 +62,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 48    |          Yes |           - |          Set |
-| 44    |          Yes |           - |        Reset |
+| 53    |          Yes |           - |          Set |
+| 42    |          Yes |           - |        Reset |
 | 184   |          Yes |         Set |            - |
 | 4077  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
@@ -160,13 +160,13 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-------------+------+---------------------+
 | FDRE        | 4077 |            Register |
 | LUT6        | 2065 |                 CLB |
-| LUT5        | 1009 |                 CLB |
+| LUT5        | 1010 |                 CLB |
 | LUT3        |  938 |                 CLB |
-| LUT2        |  861 |                 CLB |
-| LUT4        |  713 |                 CLB |
+| LUT2        |  860 |                 CLB |
+| LUT4        |  719 |                 CLB |
 | FDSE        |  184 |            Register |
-| FDPE        |  112 |            Register |
-| FDCE        |  108 |            Register |
+| FDPE        |  117 |            Register |
+| FDCE        |  106 |            Register |
 | LUT1        |   95 |                 CLB |
 | CARRY8      |   65 |                 CLB |
 | LDCE        |   64 |            Register |
