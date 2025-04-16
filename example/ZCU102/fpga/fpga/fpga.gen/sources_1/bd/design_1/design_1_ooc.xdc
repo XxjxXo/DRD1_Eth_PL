@@ -6,5 +6,6 @@
 # This constraints file is not used in normal top-down synthesis (default flow
 # of Vivado)
 ################################################################################
+create_clock -name gt_ref_clk_clk_p -period 6.400 [get_ports gt_ref_clk_clk_p]
 
 ################################################################################

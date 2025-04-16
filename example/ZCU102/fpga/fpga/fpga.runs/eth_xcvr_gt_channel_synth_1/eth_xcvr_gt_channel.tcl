@@ -56,12 +56,9 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "eth_xcvr_gt_channel_synth_1" START { ROLLUP_AUTO }
-set_param power.BramSDPPropagationFix 1
-set_param power.enableCarry8RouteBelPower 1
-set_param power.enableUnconnectedCarry8PinPower 1
+set_param tcl.collectionResultDisplayLimit 0
 set_param chipscope.maxJobs 4
 set_param xicom.use_bs_reader 1
-set_param power.enableLutRouteBelPower 1
 set_msg_config  -id {IP_Flow 19-4965}  -new_severity {WARNING} 
 set_msg_config  -id {Synth 8-256}  -suppress 
 set_msg_config  -id {Synth 8-113}  -suppress 
@@ -163,6 +160,7 @@ set_param synth.vivado.isSynthRun true
 set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
 set_property webtalk.parent_dir /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.cache/wt [current_project]
 set_property parent.project_path /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.xpr [current_project]
+set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property ip_output_repo /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.cache/ip [current_project]

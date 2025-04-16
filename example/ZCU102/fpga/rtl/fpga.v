@@ -39,61 +39,21 @@ module fpga (
     //input  wire       clk_125mhz_p,
     //input  wire       clk_125mhz_n,
     input  wire       reset,
-    /*
-     * GPIO
-     */
-    //input  wire       btnu,
-    //input  wire       btnl,
-    //input  wire       btnd,
-    //input  wire       btnr,
-    //input  wire       btnc,
-    //input  wire [7:0] sw,
-    //output wire [7:0] led,
-
-    /*
-     * UART: 115200 bps, 8N1
-     */
-    //input  wire       uart_rxd,
-    //output wire       uart_txd,
-    //input  wire       uart_rts,
-    //output wire       uart_cts,
-
-    /*
-     * Ethernet: SFP+
-     */
     input  wire       sfp0_rx_p,
     input  wire       sfp0_rx_n,
     output wire       sfp0_tx_p,
     output wire       sfp0_tx_n,
-//    input  wire       sfp1_rx_p,
-//    input  wire       sfp1_rx_n,
-//    output wire       sfp1_tx_p,
-//    output wire       sfp1_tx_n,
-//    input  wire       sfp2_rx_p,
-//    input  wire       sfp2_rx_n,
-//    output wire       sfp2_tx_p,
-//    output wire       sfp2_tx_n,
-//    input  wire       sfp3_rx_p,
-//    input  wire       sfp3_rx_n,
-//    output wire       sfp3_tx_p,
-//    output wire       sfp3_tx_n,
     input  wire       sfp_mgt_refclk_0_p,
     input  wire       sfp_mgt_refclk_0_n
-    //output wire       sfp0_tx_disable_b,
-    //output wire       sfp1_tx_disable_b,
-    //output wire       sfp2_tx_disable_b,
-    //output wire       sfp3_tx_disable_b
 );
 
 // Clock and reset
-
 wire clk_125mhz_ibufg;
 wire clk_125mhz_bufg;
 
 // Internal 125 MHz clock
-wire clk_125mhz_mmcm_out;
+//wire clk_125mhz_mmcm_out;
 wire clk_125mhz_int;
-wire rst_125mhz_int;
 
 // Internal 156.25 MHz clock
 wire clk_156mhz_int;
@@ -103,22 +63,85 @@ wire mmcm_rst = reset;
 wire mmcm_locked;
 wire mmcm_clkfb;
 
-wire pl_clk0_0;
-wire pl_clk1_0;
-design_1_wrapper( .pl_clk0_0(pl_clk0_0),  .pl_clk1_0(pl_clk1_0), .probe_out0_0(debug_rst));
+wire pl_clk_125;
+wire pl_clk_300;
 
-BUFG
-clk_125mhz_bufg_in_inst (
-    .I(pl_clk0_0),
-    .O(clk_125mhz_bufg)
+wire debug_rst;
+
+wire [63:0]  RX_AXIS_core_tdata;
+wire [7:0]   RX_AXIS_core_tkeep;
+wire         RX_AXIS_core_tlast;
+wire         RX_AXIS_core_tready;
+wire         RX_AXIS_core_tuser;
+wire         RX_AXIS_core_tvalid;
+
+wire [63:0]  TX_AXIS_core_tdata;
+wire [7:0]   TX_AXIS_core_tkeep;
+wire         TX_AXIS_core_tlast;
+wire         TX_AXIS_core_tready;
+wire         TX_AXIS_core_tuser;
+wire         TX_AXIS_core_tvalid;
+        
+//-------------------------------------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire [64-1:0] db_TX_AXIS_core_tdata;
+(* MARK_DEBUG = "TRUE" *) wire [8-1:0] db_TX_AXIS_core_tkeep;
+(* MARK_DEBUG = "TRUE" *) wire                  db_TX_AXIS_core_tvalid;
+(* MARK_DEBUG = "TRUE" *) wire                  db_dTX_AXIS_core_tready;
+(* MARK_DEBUG = "TRUE" *) wire                  db_TX_AXIS_core_tlast;
+
+assign db_TX_AXIS_core_tdata = TX_AXIS_core_tdata;
+assign db_TX_AXIS_core_tkeep = TX_AXIS_core_tkeep;
+assign db_TX_AXIS_core_tvalid = TX_AXIS_core_tvalid;
+assign db_dTX_AXIS_core_tready = TX_AXIS_core_tready;
+assign db_TX_AXIS_core_tlast = TX_AXIS_core_tlast;
+ //------------------------------------------------------------------------------------------
+ 
+
+design_1_wrapper design_1_inst( 
+        /*
+         * RX
+         */
+        .M_AXIS_0_tdata(RX_AXIS_core_tdata),
+        .M_AXIS_0_tkeep(RX_AXIS_core_tkeep),
+        .M_AXIS_0_tlast(RX_AXIS_core_tlast),
+        .M_AXIS_0_tready(RX_AXIS_core_tready),
+        .M_AXIS_0_tuser(RX_AXIS_core_tuser),
+        .M_AXIS_0_tvalid(RX_AXIS_core_tvalid),
+        /*
+         * TX
+         */
+        .S_AXIS_0_tdata(TX_AXIS_core_tdata),
+        .S_AXIS_0_tkeep(TX_AXIS_core_tkeep),
+        .S_AXIS_0_tlast(TX_AXIS_core_tlast),
+        .S_AXIS_0_tready(TX_AXIS_core_tready),
+        .S_AXIS_0_tvalid(TX_AXIS_core_tvalid),
+        /*
+         * Input GT diff clock
+         */
+        .gt_ref_clk_clk_n(sfp_mgt_refclk_0_n),
+        .gt_ref_clk_clk_p(sfp_mgt_refclk_0_p),        
+        /*
+         * Output GT CLK 156.25 reference clock and reset
+         */
+        .gt_refclk_out(clk_156mhz_int),
+        .gt_rst(rst_156mhz_int),
+        /*
+         *GT pins
+         */
+        .gt_rx_gt_port_0_n(sfp0_rx_n),
+        .gt_rx_gt_port_0_p(sfp0_rx_p),
+        .gt_tx_gt_port_0_n(sfp0_tx_n),
+        .gt_tx_gt_port_0_p(sfp0_tx_p),
+        /*
+         *OUTPUT CLOCKS
+         */
+        .pl_clk0_0(pl_clk_125),
+        .pl_clk1_0(pl_clk_300),
+        .probe_out0_0(debug_rst)
 );
 
-// MMCM instance
-// 125 MHz in, 125 MHz out
-// PFD range: 10 MHz to 500 MHz
-// VCO range: 800 MHz to 1600 MHz
-// M = 8, D = 1 sets Fvco = 1000 MHz (in range)
-// Divide by 8 to get output frequency of 125 MHz
+
+/*
 MMCME4_BASE #(
     .BANDWIDTH("OPTIMIZED"),
     .CLKOUT0_DIVIDE_F(8),
@@ -151,7 +174,7 @@ MMCME4_BASE #(
     .CLKOUT4_CASCADE("FALSE")
 )
 clk_mmcm_inst (
-    .CLKIN1(clk_125mhz_bufg),
+    .CLKIN1(pl_clk_125),
     .CLKFBIN(mmcm_clkfb),
     .RST(mmcm_rst),
     .PWRDWN(1'b0),
@@ -170,13 +193,15 @@ clk_mmcm_inst (
     .CLKFBOUTB(),
     .LOCKED(mmcm_locked)
 );
-
+*/
+/*
 BUFG
 clk_125mhz_bufg_inst (
     .I(clk_125mhz_mmcm_out),
     .O(clk_125mhz_int)
 );
-
+*/
+/*
 sync_reset #(
     .N(4)
 )
@@ -185,51 +210,8 @@ sync_reset_125mhz_inst (
     .rst(~mmcm_locked),
     .out(rst_125mhz_int)
 );
-
-// GPIO
-wire btnu_int;
-wire btnl_int;
-wire btnd_int;
-wire btnr_int;
-wire btnc_int;
-wire [7:0] sw_int;
-
-debounce_switch #(
-    .WIDTH(9),
-    .N(8),
-    .RATE(156000)
-)
-debounce_switch_inst (
-    .clk(clk_156mhz_int),
-    .rst(rst_156mhz_int),
-    .in(),
-    .out({btnu_int,
-        btnl_int,
-        btnd_int,
-        btnr_int,
-        btnc_int,
-        sw_int})
-);
-
-wire uart_rxd_int;
-wire uart_rts_int;
-
-sync_signal #(
-    .WIDTH(2),
-    .N(2)
-)
-sync_signal_inst (
-    .clk(clk_156mhz_int),
-    .in(),
-    .out({uart_rxd_int, uart_rts_int})
-);
-
-// XGMII 10G PHY
-//assign sfp0_tx_disable_b = 1'b1;
-//assign sfp1_tx_disable_b = 1'b1;
-//assign sfp2_tx_disable_b = 1'b1;
-//assign sfp3_tx_disable_b = 1'b1;
-
+*/
+/*
 wire        sfp0_tx_clk_int;
 wire        sfp0_tx_rst_int;
 wire [63:0] sfp0_txd_int;
@@ -238,44 +220,14 @@ wire        sfp0_rx_clk_int;
 wire        sfp0_rx_rst_int;
 wire [63:0] sfp0_rxd_int;
 wire [7:0]  sfp0_rxc_int;
-
-wire        sfp1_tx_clk_int;
-wire        sfp1_tx_rst_int;
-wire [63:0] sfp1_txd_int;
-wire [7:0]  sfp1_txc_int;
-wire        sfp1_rx_clk_int;
-wire        sfp1_rx_rst_int;
-wire [63:0] sfp1_rxd_int;
-wire [7:0]  sfp1_rxc_int;
-
-wire        sfp2_tx_clk_int;
-wire        sfp2_tx_rst_int;
-wire [63:0] sfp2_txd_int;
-wire [7:0]  sfp2_txc_int;
-wire        sfp2_rx_clk_int;
-wire        sfp2_rx_rst_int;
-wire [63:0] sfp2_rxd_int;
-wire [7:0]  sfp2_rxc_int;
-
-wire        sfp3_tx_clk_int;
-wire        sfp3_tx_rst_int;
-wire [63:0] sfp3_txd_int;
-wire [7:0]  sfp3_txc_int;
-wire        sfp3_rx_clk_int;
-wire        sfp3_rx_rst_int;
-wire [63:0] sfp3_rxd_int;
-wire [7:0]  sfp3_rxc_int;
-
+*/
+/*
 assign clk_156mhz_int = sfp0_tx_clk_int;
 assign rst_156mhz_int = sfp0_tx_rst_int;
+*/
+//wire sfp0_rx_block_lock;
 
-wire sfp0_rx_block_lock;
-wire sfp1_rx_block_lock;
-wire sfp2_rx_block_lock;
-wire sfp3_rx_block_lock;
-
-wire sfp_mgt_refclk_0;
-
+/*
 IBUFDS_GTE4 ibufds_gte4_sfp_mgt_refclk_0_inst (
     .I     (sfp_mgt_refclk_0_p),
     .IB    (sfp_mgt_refclk_0_n),
@@ -283,7 +235,8 @@ IBUFDS_GTE4 ibufds_gte4_sfp_mgt_refclk_0_inst (
     .O     (sfp_mgt_refclk_0),
     .ODIV2 ()
 );
-
+*/
+/*
 eth_xcvr_phy_quad_wrapper
 #(
     .COUNT(1)
@@ -291,28 +244,13 @@ eth_xcvr_phy_quad_wrapper
 sfp_phy_inst (
     .xcvr_ctrl_clk(clk_125mhz_int),
     .xcvr_ctrl_rst(rst_125mhz_int),
-
-    /*
-     * Common
-     */
     .xcvr_gtpowergood_out(),
-
-    /*
-     * PLL
-     */
+    
     .xcvr_gtrefclk00_in(sfp_mgt_refclk_0),
-
-    /*
-     * Serial data
-     */
     .xcvr_txp(sfp0_tx_p),
     .xcvr_txn(sfp0_tx_n),
     .xcvr_rxp(sfp0_rx_p),
     .xcvr_rxn(sfp0_rx_n),
-
-    /*
-     * PHY connections
-     */
     .phy_1_tx_clk(sfp0_tx_clk_int),
     .phy_1_tx_rst(sfp0_tx_rst_int),
     .phy_1_xgmii_txd(sfp0_txd_int),
@@ -328,124 +266,35 @@ sfp_phy_inst (
     .phy_1_rx_block_lock(sfp0_rx_block_lock),
     .phy_1_rx_status(),
     .phy_1_cfg_tx_prbs31_enable(1'b0),
-    .phy_1_cfg_rx_prbs31_enable(1'b0),
-
-    .phy_2_tx_clk(sfp1_tx_clk_int),
-    .phy_2_tx_rst(sfp1_tx_rst_int),
-    .phy_2_xgmii_txd(sfp1_txd_int),
-    .phy_2_xgmii_txc(sfp1_txc_int),
-    .phy_2_rx_clk(sfp1_rx_clk_int),
-    .phy_2_rx_rst(sfp1_rx_rst_int),
-    .phy_2_xgmii_rxd(sfp1_rxd_int),
-    .phy_2_xgmii_rxc(sfp1_rxc_int),
-    .phy_2_tx_bad_block(),
-    .phy_2_rx_error_count(),
-    .phy_2_rx_bad_block(),
-    .phy_2_rx_sequence_error(),
-    .phy_2_rx_block_lock(sfp1_rx_block_lock),
-    .phy_2_rx_status(),
-    .phy_2_cfg_tx_prbs31_enable(1'b0),
-    .phy_2_cfg_rx_prbs31_enable(1'b0),
-
-    .phy_3_tx_clk(sfp2_tx_clk_int),
-    .phy_3_tx_rst(sfp2_tx_rst_int),
-    .phy_3_xgmii_txd(sfp2_txd_int),
-    .phy_3_xgmii_txc(sfp2_txc_int),
-    .phy_3_rx_clk(sfp2_rx_clk_int),
-    .phy_3_rx_rst(sfp2_rx_rst_int),
-    .phy_3_xgmii_rxd(sfp2_rxd_int),
-    .phy_3_xgmii_rxc(sfp2_rxc_int),
-    .phy_3_tx_bad_block(),
-    .phy_3_rx_error_count(),
-    .phy_3_rx_bad_block(),
-    .phy_3_rx_sequence_error(),
-    .phy_3_rx_block_lock(sfp2_rx_block_lock),
-    .phy_3_rx_status(),
-    .phy_3_cfg_tx_prbs31_enable(1'b0),
-    .phy_3_cfg_rx_prbs31_enable(1'b0),
-
-    .phy_4_tx_clk(sfp3_tx_clk_int),
-    .phy_4_tx_rst(sfp3_tx_rst_int),
-    .phy_4_xgmii_txd(sfp3_txd_int),
-    .phy_4_xgmii_txc(sfp3_txc_int),
-    .phy_4_rx_clk(sfp3_rx_clk_int),
-    .phy_4_rx_rst(sfp3_rx_rst_int),
-    .phy_4_xgmii_rxd(sfp3_rxd_int),
-    .phy_4_xgmii_rxc(sfp3_rxc_int),
-    .phy_4_tx_bad_block(),
-    .phy_4_rx_error_count(),
-    .phy_4_rx_bad_block(),
-    .phy_4_rx_sequence_error(),
-    .phy_4_rx_block_lock(sfp3_rx_block_lock),
-    .phy_4_rx_status(),
-    .phy_4_cfg_tx_prbs31_enable(1'b0),
-    .phy_4_cfg_rx_prbs31_enable(1'b0)
+    .phy_1_cfg_rx_prbs31_enable(1'b0)
 );
+*/
 
-wire debug_rst;
 
 fpga_core
 core_inst (
-    /*
-     * Clock: 156.25 MHz
-     * Synchronous reset
-     */
     .clk(clk_156mhz_int),
-    .clk_db(pl_clk1_0),
+    .clk_db(pl_clk_300),
     .rst(rst_156mhz_int),
-    .debug_rst(debug_rst),
+    .debug_rst(debug_rst),    
     /*
-     * GPIO
+     * RX
      */
-    .btnu(btnu_int),
-    .btnl(btnl_int),
-    .btnd(btnd_int),
-    .btnr(btnr_int),
-    .btnc(btnc_int),
-    .sw(),
-    .led(),
+    .rx_axis_tdata(RX_AXIS_core_tdata),
+    .rx_axis_tkeep(RX_AXIS_core_tkeep),
+    .rx_axis_tlast(RX_AXIS_core_tlast),
+    .rx_axis_tready(RX_AXIS_core_tready),
+    .rx_axis_tuser(RX_AXIS_core_tuser),
+    .rx_axis_tvalid(RX_AXIS_core_tvalid),
     /*
-     * UART: 115200 bps, 8N1
+     * TX
      */
-    .uart_rxd(uart_rxd_int),
-    .uart_txd(),
-    .uart_rts(uart_rts_int),
-    .uart_cts(),
-    /*
-     * Ethernet: SFP+
-     */
-    .sfp0_tx_clk(sfp0_tx_clk_int),
-    .sfp0_tx_rst(sfp0_tx_rst_int),
-    .sfp0_txd(sfp0_txd_int),
-    .sfp0_txc(sfp0_txc_int),
-    .sfp0_rx_clk(sfp0_rx_clk_int),
-    .sfp0_rx_rst(sfp0_rx_rst_int),
-    .sfp0_rxd(sfp0_rxd_int),
-    .sfp0_rxc(sfp0_rxc_int),
-    .sfp1_tx_clk(sfp1_tx_clk_int),
-    .sfp1_tx_rst(sfp1_tx_rst_int),
-    .sfp1_txd(sfp1_txd_int),
-    .sfp1_txc(sfp1_txc_int),
-    .sfp1_rx_clk(sfp1_rx_clk_int),
-    .sfp1_rx_rst(sfp1_rx_rst_int),
-    .sfp1_rxd(sfp1_rxd_int),
-    .sfp1_rxc(sfp1_rxc_int),
-    .sfp2_tx_clk(sfp2_tx_clk_int),
-    .sfp2_tx_rst(sfp2_tx_rst_int),
-    .sfp2_txd(sfp2_txd_int),
-    .sfp2_txc(sfp2_txc_int),
-    .sfp2_rx_clk(sfp2_rx_clk_int),
-    .sfp2_rx_rst(sfp2_rx_rst_int),
-    .sfp2_rxd(sfp2_rxd_int),
-    .sfp2_rxc(sfp2_rxc_int),
-    .sfp3_tx_clk(sfp3_tx_clk_int),
-    .sfp3_tx_rst(sfp3_tx_rst_int),
-    .sfp3_txd(sfp3_txd_int),
-    .sfp3_txc(sfp3_txc_int),
-    .sfp3_rx_clk(sfp3_rx_clk_int),
-    .sfp3_rx_rst(sfp3_rx_rst_int),
-    .sfp3_rxd(sfp3_rxd_int),
-    .sfp3_rxc(sfp3_rxc_int)
+    .tx_axis_tdata(TX_AXIS_core_tdata),
+    .tx_axis_tkeep(TX_AXIS_core_tkeep),
+    .tx_axis_tlast(TX_AXIS_core_tlast),
+    .tx_axis_tready(TX_AXIS_core_tready),
+    .tx_axis_tuser(TX_AXIS_core_tuser),
+    .tx_axis_tvalid(TX_AXIS_core_tvalid)
 );
 
 endmodule

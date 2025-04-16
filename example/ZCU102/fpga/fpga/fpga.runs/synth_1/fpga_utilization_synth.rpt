@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date         : Fri Apr  4 12:53:05 2025
+| Date         : Wed Apr 16 11:35:00 2025
 | Host         : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 | Command      : report_utilization -file fpga_utilization_synth.rpt -pb fpga_utilization_synth.pb
 | Design       : fpga
@@ -32,16 +32,16 @@ Table of Contents
 +----------------------------+------+-------+------------+-----------+-------+
 |          Site Type         | Used | Fixed | Prohibited | Available | Util% |
 +----------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*                  | 4696 |     0 |          0 |    274080 |  1.71 |
-|   LUT as Logic             | 4656 |     0 |          0 |    274080 |  1.70 |
+| CLB LUTs*                  | 2021 |     0 |          0 |    274080 |  0.74 |
+|   LUT as Logic             | 1981 |     0 |          0 |    274080 |  0.72 |
 |   LUT as Memory            |   40 |     0 |          0 |    144000 |  0.03 |
 |     LUT as Distributed RAM |   40 |     0 |            |           |       |
 |     LUT as Shift Register  |    0 |     0 |            |           |       |
-| CLB Registers              | 4548 |     0 |          0 |    548160 |  0.83 |
-|   Register as Flip Flop    | 4484 |     0 |          0 |    548160 |  0.82 |
-|   Register as Latch        |   64 |     0 |          0 |    548160 |  0.01 |
-| CARRY8                     |   65 |     0 |          0 |     34260 |  0.19 |
-| F7 Muxes                   |   11 |     0 |          0 |    137040 | <0.01 |
+| CLB Registers              | 3112 |     0 |          0 |    548160 |  0.57 |
+|   Register as Flip Flop    | 3112 |     0 |          0 |    548160 |  0.57 |
+|   Register as Latch        |    0 |     0 |          0 |    548160 |  0.00 |
+| CARRY8                     |   61 |     0 |          0 |     34260 |  0.18 |
+| F7 Muxes                   |    9 |     0 |          0 |    137040 | <0.01 |
 | F8 Muxes                   |    4 |     0 |          0 |     68520 | <0.01 |
 | F9 Muxes                   |    0 |     0 |          0 |     34260 |  0.00 |
 +----------------------------+------+-------+------------+-----------+-------+
@@ -56,16 +56,16 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-------+--------------+-------------+--------------+
 | Total | Clock Enable | Synchronous | Asynchronous |
 +-------+--------------+-------------+--------------+
-| 192   |            _ |           - |            - |
+| 0     |            _ |           - |            - |
 | 0     |            _ |           - |          Set |
 | 0     |            _ |           - |        Reset |
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 53    |          Yes |           - |          Set |
-| 42    |          Yes |           - |        Reset |
-| 184   |          Yes |         Set |            - |
-| 4077  |          Yes |       Reset |            - |
+| 38    |          Yes |           - |          Set |
+| 38    |          Yes |           - |        Reset |
+| 74    |          Yes |         Set |            - |
+| 2962  |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -75,11 +75,11 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-------------------+------+-------+------------+-----------+-------+
 |     Site Type     | Used | Fixed | Prohibited | Available | Util% |
 +-------------------+------+-------+------------+-----------+-------+
-| Block RAM Tile    |  8.5 |     0 |          0 |       912 |  0.93 |
-|   RAMB36/FIFO*    |    6 |     0 |          0 |       912 |  0.66 |
-|     RAMB36E2 only |    6 |       |            |           |       |
-|   RAMB18          |    5 |     0 |          0 |      1824 |  0.27 |
-|     RAMB18E2 only |    5 |       |            |           |       |
+| Block RAM Tile    |  5.5 |     0 |          0 |       912 |  0.60 |
+|   RAMB36/FIFO*    |    4 |     0 |          0 |       912 |  0.44 |
+|     RAMB36E2 only |    4 |       |            |           |       |
+|   RAMB18          |    3 |     0 |          0 |      1824 |  0.16 |
+|     RAMB18E2 only |    3 |       |            |           |       |
 +-------------------+------+-------+------------+-----------+-------+
 * Note: Each Block RAM Tile only has one FIFO logic available and therefore can accommodate only one FIFO36E2 or one FIFO18E2. However, if a FIFO18E2 occupies a Block RAM Tile, that tile can still accommodate a RAMB18E2
 
@@ -100,7 +100,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| Bonded IOB |    1 |     0 |          0 |       204 |  0.49 |
+| Bonded IOB |    0 |     0 |          0 |       204 |  0.00 |
 +------------+------+-------+------------+-----------+-------+
 
 
@@ -110,13 +110,13 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +------------+------+-------+------------+-----------+-------+
 |  Site Type | Used | Fixed | Prohibited | Available | Util% |
 +------------+------+-------+------------+-----------+-------+
-| BUFGCE     |    2 |     0 |          0 |       116 |  1.72 |
+| BUFGCE     |    0 |     0 |          0 |       116 |  0.00 |
 | BUFGCE_DIV |    0 |     0 |          0 |        16 |  0.00 |
 | BUFG_GT    |    0 |     0 |          0 |       168 |  0.00 |
 | BUFG_PS    |    0 |     0 |          0 |        72 |  0.00 |
 | BUFGCTRL*  |    0 |     0 |          0 |        32 |  0.00 |
 | PLL        |    0 |     0 |          0 |         8 |  0.00 |
-| MMCM       |    1 |     0 |          0 |         4 | 25.00 |
+| MMCM       |    0 |     0 |          0 |         4 |  0.00 |
 +------------+------+-------+------------+-----------+-------+
 * Note: Each used BUFGCTRL counts as two GLOBAL CLOCK BUFFERs. This table does not include global clocking resources, only buffer cell usage. See the Clock Utilization Report (report_clock_utilization) for detailed accounting of global clocking resource availability.
 
@@ -155,46 +155,48 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 8. Primitives
 -------------
 
-+-------------+------+---------------------+
-|   Ref Name  | Used | Functional Category |
-+-------------+------+---------------------+
-| FDRE        | 4077 |            Register |
-| LUT6        | 2065 |                 CLB |
-| LUT5        | 1010 |                 CLB |
-| LUT3        |  938 |                 CLB |
-| LUT2        |  860 |                 CLB |
-| LUT4        |  719 |                 CLB |
-| FDSE        |  184 |            Register |
-| FDPE        |  117 |            Register |
-| FDCE        |  106 |            Register |
-| LUT1        |   95 |                 CLB |
-| CARRY8      |   65 |                 CLB |
-| LDCE        |   64 |            Register |
-| RAMD32      |   42 |                 CLB |
-| RAMD64E     |   16 |                 CLB |
-| MUXF7       |   11 |                 CLB |
-| RAMS32      |    6 |                 CLB |
-| RAMB36E2    |    6 |            BLOCKRAM |
-| RAMB18E2    |    5 |            BLOCKRAM |
-| MUXF8       |    4 |                 CLB |
-| BUFGCE      |    2 |               Clock |
-| MMCME4_ADV  |    1 |               Clock |
-| INBUF       |    1 |                 I/O |
-| IBUFDS_GTE4 |    1 |                 I/O |
-| IBUFCTRL    |    1 |              Others |
-+-------------+------+---------------------+
++----------+------+---------------------+
+| Ref Name | Used | Functional Category |
++----------+------+---------------------+
+| FDRE     | 2962 |            Register |
+| LUT6     |  704 |                 CLB |
+| LUT5     |  589 |                 CLB |
+| LUT3     |  410 |                 CLB |
+| LUT2     |  331 |                 CLB |
+| LUT4     |  303 |                 CLB |
+| FDSE     |   74 |            Register |
+| LUT1     |   69 |                 CLB |
+| CARRY8   |   61 |                 CLB |
+| RAMD32   |   42 |                 CLB |
+| FDPE     |   38 |            Register |
+| FDCE     |   38 |            Register |
+| RAMD64E  |   16 |                 CLB |
+| MUXF7    |    9 |                 CLB |
+| RAMS32   |    6 |                 CLB |
+| RAMB36E2 |    4 |            BLOCKRAM |
+| MUXF8    |    4 |                 CLB |
+| RAMB18E2 |    3 |            BLOCKRAM |
++----------+------+---------------------+
 
 
 9. Black Boxes
 --------------
 
-+------------------------------+------+
-|           Ref Name           | Used |
-+------------------------------+------+
-| eth_xcvr_gt_full             |    1 |
-| design_1_zynq_ultra_ps_e_0_0 |    1 |
-| design_1_vio_0_0             |    1 |
-+------------------------------+------+
++----------------------------------+------+
+|             Ref Name             | Used |
++----------------------------------+------+
+| design_1_zynq_ultra_ps_e_0_0     |    1 |
+| design_1_xxv_ethernet_0_0        |    1 |
+| design_1_vio_0_0                 |    1 |
+| design_1_util_vector_logic_0_0   |    1 |
+| design_1_smartconnect_0_0        |    1 |
+| design_1_proc_sys_reset_rx_clk_0 |    1 |
+| design_1_proc_sys_reset_120_0    |    1 |
+| design_1_proc_sys_reset_0_1      |    1 |
+| design_1_proc_sys_reset_0_0      |    1 |
+| design_1_axis_data_fifo_0_1      |    1 |
+| design_1_axis_data_fifo_0_0      |    1 |
++----------------------------------+------+
 
 
 10. Instantiated Netlists

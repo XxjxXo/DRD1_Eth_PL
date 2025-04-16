@@ -10,17 +10,34 @@
    </db_ref_list>
    <zoom_setting>
       <ZoomStartTime time="0"></ZoomStartTime>
-      <ZoomEndTime time="7"></ZoomEndTime>
-      <Cursor1Time time="0"></Cursor1Time>
+      <ZoomEndTime time="1,024"></ZoomEndTime>
+      <Cursor1Time time="515"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
-      <NameColumnWidth column_width="278"></NameColumnWidth>
-      <ValueColumnWidth column_width="156"></ValueColumnWidth>
+      <NameColumnWidth column_width="280"></NameColumnWidth>
+      <ValueColumnWidth column_width="142"></ValueColumnWidth>
    </column_width_setting>
-   <WVObjectSize size="14" />
-   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_vio_reset_i">
-      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_vio_reset_i</obj_property>
-      <obj_property name="ObjectShortName">db_vio_reset_i</obj_property>
+   <WVObjectSize size="27" />
+   <wave_markers>
+   </wave_markers>
+   <wvobject type="array" fp_name="core_inst/db_fifo_tdata_o">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tdata_o[63:0]</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tdata_o[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="core_inst/db_fifo_tkeep_o">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tkeep_o[7:0]</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tkeep_o[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="core_inst/data_generator_inst/db_data_generator_tdata_o">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tdata_o[63:0]</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tdata_o[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
@@ -31,9 +48,16 @@
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
-   <wvobject type="array" fp_name="core_inst/db_fifo_tkeep_o">
-      <obj_property name="ElementShortName">core_inst/db_fifo_tkeep_o[7:0]</obj_property>
-      <obj_property name="ObjectShortName">db_fifo_tkeep_o[7:0]</obj_property>
+   <wvobject type="array" fp_name="core_inst/data_generator_inst/db_bytes_in_data_count">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_bytes_in_data_count[10:0]</obj_property>
+      <obj_property name="ObjectShortName">db_bytes_in_data_count[10:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="core_inst/data_generator_inst/db_count">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_count[2:0]</obj_property>
+      <obj_property name="ObjectShortName">db_count[2:0]</obj_property>
       <obj_property name="Radix">HEXRADIX</obj_property>
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
@@ -66,35 +90,44 @@
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
-   <wvobject type="logic" fp_name="core_inst/eth_mac_10g_fifo_inst/eth_mac_10g_inst/axis_xgmii_tx_inst/db_PHY_tready_o">
-      <obj_property name="ElementShortName">core_inst/eth_mac_10g_fifo_inst/eth_mac_10g_inst/axis_xgmii_tx_inst/db_PHY_tready_o</obj_property>
-      <obj_property name="ObjectShortName">db_PHY_tready_o</obj_property>
-      <obj_property name="LABELRADIX">true</obj_property>
-      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
-   </wvobject>
-   <wvobject type="logic" fp_name="core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_tready_i">
-      <obj_property name="ElementShortName">core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_tready_i</obj_property>
-      <obj_property name="ObjectShortName">db_10gFIFO_tready_i</obj_property>
-      <obj_property name="LABELRADIX">true</obj_property>
-      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
-   </wvobject>
-   <wvobject type="logic" fp_name="core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_tready_o">
-      <obj_property name="ElementShortName">core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_tready_o</obj_property>
-      <obj_property name="ObjectShortName">db_10gFIFO_tready_o</obj_property>
-      <obj_property name="LABELRADIX">true</obj_property>
-      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
-   </wvobject>
-   <wvobject type="array" fp_name="core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_data_i">
-      <obj_property name="ElementShortName">core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_data_i[63:0]</obj_property>
-      <obj_property name="ObjectShortName">db_10gFIFO_data_i[63:0]</obj_property>
+   <wvobject type="logic" fp_name="core_inst/db_fifo_tlast_o">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tlast_o</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tlast_o</obj_property>
       <obj_property name="Radix">HEXRADIX</obj_property>
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
-   <wvobject type="array" fp_name="core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_data_o">
-      <obj_property name="ElementShortName">core_inst/eth_mac_10g_fifo_inst/db_10gFIFO_data_o[63:0]</obj_property>
-      <obj_property name="ObjectShortName">db_10gFIFO_data_o[63:0]</obj_property>
+   <wvobject type="logic" fp_name="core_inst/db_fifo_tready_i">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tready_i</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tready_i</obj_property>
       <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/db_fifo_tuser_o">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tuser_o</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tuser_o</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/db_fifo_tvalid_o">
+      <obj_property name="ElementShortName">core_inst/db_fifo_tvalid_o</obj_property>
+      <obj_property name="ObjectShortName">db_fifo_tvalid_o</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_vio_reset_i">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_vio_reset_i</obj_property>
+      <obj_property name="ObjectShortName">db_vio_reset_i</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_reset_i">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_reset_i</obj_property>
+      <obj_property name="ObjectShortName">db_reset_i</obj_property>
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
@@ -105,10 +138,71 @@
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>
-   <wvobject type="array" fp_name="core_inst/data_generator_inst/db_bytes_in_data_count">
-      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_bytes_in_data_count[10:0]</obj_property>
-      <obj_property name="ObjectShortName">db_bytes_in_data_count[10:0]</obj_property>
-      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   <wvobject type="array" fp_name="core_inst/data_generator_inst/db_data_generator_tkeep_o">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tkeep_o[7:0]</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tkeep_o[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_data_generator_tlast_o">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tlast_o</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tlast_o</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_data_generator_tready_i">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tready_i</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tready_i</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_data_generator_tuser_o">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tuser_o</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tuser_o</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="core_inst/data_generator_inst/db_data_generator_tvalid_o">
+      <obj_property name="ElementShortName">core_inst/data_generator_inst/db_data_generator_tvalid_o</obj_property>
+      <obj_property name="ObjectShortName">db_data_generator_tvalid_o</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="db_TX_AXIS_core_tdata">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">db_TX_AXIS_core_tdata[63:0]</obj_property>
+      <obj_property name="ObjectShortName">db_TX_AXIS_core_tdata[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="db_TX_AXIS_core_tkeep">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">db_TX_AXIS_core_tkeep[7:0]</obj_property>
+      <obj_property name="ObjectShortName">db_TX_AXIS_core_tkeep[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="db_TX_AXIS_core_tlast">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">db_TX_AXIS_core_tlast</obj_property>
+      <obj_property name="ObjectShortName">db_TX_AXIS_core_tlast</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="db_TX_AXIS_core_tvalid">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">db_TX_AXIS_core_tvalid</obj_property>
+      <obj_property name="ObjectShortName">db_TX_AXIS_core_tvalid</obj_property>
+      <obj_property name="LABELRADIX">true</obj_property>
+      <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="db_dTX_AXIS_core_tready">
+      <obj_property name="DisplayName">FullPathName</obj_property>
+      <obj_property name="ElementShortName">db_dTX_AXIS_core_tready</obj_property>
+      <obj_property name="ObjectShortName">db_dTX_AXIS_core_tready</obj_property>
       <obj_property name="LABELRADIX">true</obj_property>
       <obj_property name="WaveformStyle">STYLE_DIGITAL</obj_property>
    </wvobject>

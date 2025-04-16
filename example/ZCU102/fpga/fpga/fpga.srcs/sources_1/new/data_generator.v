@@ -10,7 +10,7 @@ module data_generator #
     parameter ID_WIDTH = 8,
     //parameter DATA_COUNT = 184,
     //parameter DATA_COUNT = 200,
-    parameter DATA_COUNT = 257,
+    parameter DATA_COUNT = 197,
     parameter USER_WIDTH = 1
 )
 (
@@ -33,6 +33,7 @@ module data_generator #
 (* MARK_DEBUG = "TRUE" *) wire                  db_data_generator_tlast_o;
 (* MARK_DEBUG = "TRUE" *) wire [USER_WIDTH-1:0] db_data_generator_tuser_o;
 (* MARK_DEBUG = "TRUE" *) wire db_vio_reset_i;
+(* MARK_DEBUG = "TRUE" *) wire db_reset_i;
 (* MARK_DEBUG = "TRUE" *) wire [10:0] db_bytes_in_data_count;
 
 assign db_bytes_in_data_count = bytes_in_data_count_reg;
@@ -43,6 +44,7 @@ assign db_data_generator_tready_i = m_axis_tready;
 assign db_data_generator_tlast_o = m_axis_tlast;
 assign db_data_generator_tuser_o = m_axis_tuser;
 assign db_vio_reset_i = debug_rst;
+assign db_reset_i = rst;
  //------------------------------------------------------------------------------------------
  //generate the values for all the signals
  localparam [DATA_WIDTH-1:0] DATA_PATTERN = 64'hAC123456DEADBEEF;
@@ -87,7 +89,8 @@ always @(posedge clk or posedge rst) begin
     if (rst || debug_rst) begin
         lfsr_out <= DATA_PATTERN; 
         last_bit <= 1'b1;
-        tdata_reg  <= lfsr_out;
+        //tdata_reg  <= lfsr_out;
+        tdata_reg  <= DATA_PATTERN;
         tvalid_reg <= 1'b0;
         tlast_reg  <= 1'b0;
         tid_reg    <= {ID_WIDTH{1'b0}};
@@ -99,7 +102,7 @@ always @(posedge clk or posedge rst) begin
         tvalid_reg <= 1'b1;
         tuser_reg  <= {USER_WIDTH{1'b0}};
         
-        if (bytes_in_data_count_reg==(DATA_COUNT-1)) begin
+        if (bytes_in_data_count_reg >= (DATA_COUNT-1)) begin
             tlast_reg  <= 1'b1;
             bytes_in_data_count_reg <= 0;
         end else begin 
@@ -110,7 +113,7 @@ always @(posedge clk or posedge rst) begin
         if (clk_enable) begin   
             lfsr_out <= {lfsr_out[62:0], last_bit};
             last_bit <= lfsr_out[63] ^ lfsr_out[62] ^ lfsr_out[60] ^ lfsr_out[59];
-            tdata_reg  <= {lfsr_out[62:0], last_bit};
+            tdata_reg  <= {lfsr_out[62:0], lfsr_out[63] ^ lfsr_out[62] ^ lfsr_out[60] ^ lfsr_out[59]};
         end 
        
     end

@@ -63,7 +63,7 @@ design_1_zynq_ultra_ps_e_0_0_sc::design_1_zynq_ultra_ps_e_0_0_sc(const sc_core::
     xsc::common_cpp::properties model_param_props;
     model_param_props.addLong("C_DP_USE_AUDIO", "0");
     model_param_props.addLong("C_DP_USE_VIDEO", "0");
-    model_param_props.addLong("C_MAXIGP0_DATA_WIDTH", "128");
+    model_param_props.addLong("C_MAXIGP0_DATA_WIDTH", "32");
     model_param_props.addLong("C_MAXIGP1_DATA_WIDTH", "32");
     model_param_props.addLong("C_MAXIGP2_DATA_WIDTH", "32");
     model_param_props.addLong("C_SAXIGP0_DATA_WIDTH", "128");
@@ -96,11 +96,15 @@ design_1_zynq_ultra_ps_e_0_0_sc::design_1_zynq_ultra_ps_e_0_0_sc(const sc_core::
     model_param_props.addString("C_EN_FIFO_ENET3", "0");
     model_param_props.addString("C_PL_CLK0_BUF", "TRUE");
     model_param_props.addString("C_PL_CLK1_BUF", "TRUE");
-    model_param_props.addString("C_PL_CLK2_BUF", "FALSE");
+    model_param_props.addString("C_PL_CLK2_BUF", "TRUE");
     model_param_props.addString("C_PL_CLK3_BUF", "FALSE");
     model_param_props.addString("COMPONENT_NAME", "design_1_zynq_ultra_ps_e_0_0");
 
   mp_impl = new zynq_ultra_ps_e_tlm("inst", model_param_props);
+
+  // initialize AXI sockets
+  M_AXI_HPM0_FPD_rd_socket = mp_impl->M_AXI_HPM0_FPD_rd_socket;
+  M_AXI_HPM0_FPD_wr_socket = mp_impl->M_AXI_HPM0_FPD_wr_socket;
 }
 
 design_1_zynq_ultra_ps_e_0_0_sc::~design_1_zynq_ultra_ps_e_0_0_sc()

@@ -20,6 +20,7 @@
 ############################################################################
 create_clock -name clk_pl_0 -period "8" [get_pins "PS8_i/PLCLK[0]"]
 create_clock -name clk_pl_1 -period "3.333" [get_pins "PS8_i/PLCLK[1]"]
+create_clock -name clk_pl_2 -period "8.333" [get_pins "PS8_i/PLCLK[2]"]
 
 
 

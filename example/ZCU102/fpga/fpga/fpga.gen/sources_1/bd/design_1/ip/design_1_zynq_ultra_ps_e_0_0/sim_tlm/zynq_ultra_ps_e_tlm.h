@@ -130,16 +130,20 @@ class zynq_ultra_ps_e_tlm : public sc_core::sc_module   {
     
     public:
     // Non-AXI ports are declared here
+    sc_core::sc_in<bool> maxihpm0_fpd_aclk;
     sc_core::sc_in<sc_dt::sc_bv<1> >  pl_ps_irq0;
     sc_core::sc_out<bool> pl_resetn0;
     sc_core::sc_out<bool> pl_clk0;
     sc_core::sc_out<bool> pl_clk1;
+    sc_core::sc_out<bool> pl_clk2;
      
     // Xtlm aximm slave sockets are delcared here. these XTLM sockets will hierachically bound with 
     // slave sockets defined in vivado generated wrapper.
 
     // Xtlm aximm master socket/s is/are delcared here. these XTLM sockets will hierachically bound with 
     // master sockets defined in vivado generated wrapper.
+    xtlm::xtlm_aximm_initiator_socket*      M_AXI_HPM0_FPD_wr_socket;
+    xtlm::xtlm_aximm_initiator_socket*      M_AXI_HPM0_FPD_rd_socket;
 
     //constructor having three paramters
     // 1. module name in sc_module_name objec, 
@@ -171,12 +175,14 @@ class zynq_ultra_ps_e_tlm : public sc_core::sc_module   {
     // Bridge's tlm simple target socket binds with 
     // simple initiator socket of xilinx_zynqmp and xtlm 
     // socket with xilinx_zynqmp's simple target socket
+    rptlm2xtlm_converter<32, 32 > m_rp_bridge_M_AXI_HPM0_FPD;     
     
 
     // sc_clocks for generating pl clocks
     // output pins pl_clk0..3 are drived by these clocks
     sc_core::sc_clock pl_clk0_clk;
     sc_core::sc_clock pl_clk1_clk;
+    sc_core::sc_clock pl_clk2_clk;
 
     
     //Method which is sentive to pl_clk0_clk sc_clock object
@@ -185,6 +191,9 @@ class zynq_ultra_ps_e_tlm : public sc_core::sc_module   {
     //Method which is sentive to pl_clk1_clk sc_clock object
     //pl_clk1 pin written based on pl_clk1_clk clock value 
     void trigger_pl_clk1_pin();
+    //Method which is sentive to pl_clk2_clk sc_clock object
+    //pl_clk2 pin written based on pl_clk2_clk clock value 
+    void trigger_pl_clk2_pin();
 
     void pl_ps_irq0_method();
     //pl_resetn0 output reset pin get toggle when emio bank 2's 31th signal gets toggled
