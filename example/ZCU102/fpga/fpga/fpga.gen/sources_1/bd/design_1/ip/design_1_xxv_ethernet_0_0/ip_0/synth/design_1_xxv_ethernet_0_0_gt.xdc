@@ -50,18 +50,18 @@
 # UltraScale FPGAs Transceivers Wizard IP core-level XDC file
 # ----------------------------------------------------------------------------------------------------------------------
 
-# Commands for enabled transceiver GTHE4_CHANNEL_X1Y8
+# Commands for enabled transceiver GTHE4_CHANNEL_X1Y4
 # ----------------------------------------------------------------------------------------------------------------------
 
 # Channel primitive location constraint
-set_property LOC GTHE4_CHANNEL_X1Y8 [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[26].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]
+set_property LOC GTHE4_CHANNEL_X1Y4 [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[25].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]
 
 # Channel primitive serial data pin location constraints
 # (Provided as comments for your reference. The channel primitive location constraint is sufficient.)
-#set_property package_pin K1 [get_ports gthrxn_in[0]]
-#set_property package_pin K2 [get_ports gthrxp_in[0]]
-#set_property package_pin J3 [get_ports gthtxn_out[0]]
-#set_property package_pin J4 [get_ports gthtxp_out[0]]
+#set_property package_pin R3 [get_ports gthrxn_in[0]]
+#set_property package_pin R4 [get_ports gthrxp_in[0]]
+#set_property package_pin P5 [get_ports gthtxn_out[0]]
+#set_property package_pin P6 [get_ports gthtxp_out[0]]
 ##set_false_path -through [get_pins -filter {REF_PIN_NAME=~*Q} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_pwrgood_delay_inst[0].delay_powergood_inst/gen_powergood_delay.pwr_on_fsm*}]] -quiet
 set_case_analysis 1     [get_pins -filter {REF_PIN_NAME=~*Q} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_pwrgood_delay_inst[0].delay_powergood_inst/gen_powergood_delay.pwr_on_fsm*}]] -quiet
 

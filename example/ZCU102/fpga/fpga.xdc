@@ -76,10 +76,26 @@ set_property -dict {PACKAGE_PIN C13  IOSTANDARD LVCMOS33} [get_ports IIC_1_0_sda
 #set_input_delay 0 [get_ports {i2c1_sda i2c1_scl}]
 
 # SFP+ Interface
-set_property -dict {LOC K2} [get_ports sfp0_rx_p]
-set_property -dict {LOC K1} [get_ports sfp0_rx_n]
-set_property -dict {LOC J4} [get_ports sfp0_tx_p]
-set_property -dict {LOC J3} [get_ports sfp0_tx_n]
+set_property -dict {LOC R4} [get_ports sfp0_rx_p]
+set_property -dict {LOC R3} [get_ports sfp0_rx_n]
+set_property -dict {LOC P6} [get_ports sfp0_tx_p]
+set_property -dict {LOC P5} [get_ports sfp0_tx_n]
+
+set_property -dict {LOC P2} [get_ports sfp1_rx_p]
+set_property -dict {LOC P1} [get_ports sfp1_rx_n]
+set_property -dict {LOC N4} [get_ports sfp1_tx_p]
+set_property -dict {LOC N3} [get_ports sfp1_tx_n]
+
+set_property -dict {LOC M2} [get_ports sfp2_rx_p]
+set_property -dict {LOC M1} [get_ports sfp2_rx_n]
+set_property -dict {LOC M6} [get_ports sfp2_tx_p]
+set_property -dict {LOC M5} [get_ports sfp2_tx_n]
+
+set_property -dict {LOC L4} [get_ports sfp3_rx_p]
+set_property -dict {LOC L3} [get_ports sfp3_rx_n]
+set_property -dict {LOC K6} [get_ports sfp3_tx_p]
+set_property -dict {LOC K5} [get_ports sfp3_tx_n]
+
 
 #set_property -dict {LOC H2  } [get_ports sfp1_rx_p] ;
 #set_property -dict {LOC H1  } [get_ports sfp1_rx_n] ;

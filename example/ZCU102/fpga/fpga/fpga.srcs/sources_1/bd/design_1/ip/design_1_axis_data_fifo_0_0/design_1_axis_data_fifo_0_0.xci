@@ -2,7 +2,7 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "design_1_axis_data_fifo_0_0",
-    "cell_name": "axis_data_fifo_tx",
+    "cell_name": "hier_0/axis_data_fifo_tx",
     "component_reference": "xilinx.com:ip:axis_data_fifo:2.0",
     "ip_revision": "13",
     "gen_directory": "../../../../../../fpga.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_0",

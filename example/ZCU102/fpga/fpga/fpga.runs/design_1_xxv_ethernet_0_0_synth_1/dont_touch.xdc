@@ -4,8 +4,32 @@
 # IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.srcs/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/design_1_xxv_ethernet_0_0.xci
 # IP: The module: 'design_1_xxv_ethernet_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
 
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/design_1_xxv_ethernet_0_0_gt_3.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_3 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_3} -quiet] -quiet
+
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/design_1_xxv_ethernet_0_0_gt_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_2 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_2} -quiet] -quiet
+
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/design_1_xxv_ethernet_0_0_gt_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_1 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_1} -quiet] -quiet
+
 # IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_0/design_1_xxv_ethernet_0_0_gt.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt} -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/synth/design_1_xxv_ethernet_0_0_gt_3_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/synth/design_1_xxv_ethernet_0_0_gt_3.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_3 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_3} -quiet] {/inst } ]/inst ] -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/synth/design_1_xxv_ethernet_0_0_gt_2_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/synth/design_1_xxv_ethernet_0_0_gt_2.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_2 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_2} -quiet] {/inst } ]/inst ] -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/synth/design_1_xxv_ethernet_0_0_gt_1_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/synth/design_1_xxv_ethernet_0_0_gt_1.xdc
+set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_1 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_1} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
 # XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_0/synth/design_1_xxv_ethernet_0_0_gt_ooc.xdc
 
@@ -27,8 +51,32 @@ set_property KEEP_HIERARCHY SOFT [get_cells inst -quiet] -quiet
 # IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.srcs/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/design_1_xxv_ethernet_0_0.xci
 # IP: The module: 'design_1_xxv_ethernet_0_0' is the root of the design. Do not add the DONT_TOUCH constraint.
 
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/design_1_xxv_ethernet_0_0_gt_3.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_3 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_3} -quiet] -quiet
+
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/design_1_xxv_ethernet_0_0_gt_2.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_2 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_2} -quiet] -quiet
+
+# IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/design_1_xxv_ethernet_0_0_gt_1.xci
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_1 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_1} -quiet] -quiet
+
 # IP: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_0/design_1_xxv_ethernet_0_0_gt.xci
 #dup# set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt} -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/synth/design_1_xxv_ethernet_0_0_gt_3_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_3/synth/design_1_xxv_ethernet_0_0_gt_3.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_3 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_3} -quiet] {/inst } ]/inst ] -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/synth/design_1_xxv_ethernet_0_0_gt_2_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_2/synth/design_1_xxv_ethernet_0_0_gt_2.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_2 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_2} -quiet] {/inst } ]/inst ] -quiet] -quiet
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/synth/design_1_xxv_ethernet_0_0_gt_1_ooc.xdc
+
+# XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_1/synth/design_1_xxv_ethernet_0_0_gt_1.xdc
+#dup# set_property KEEP_HIERARCHY SOFT [get_cells [split [join [get_cells -hier -filter {REF_NAME==design_1_xxv_ethernet_0_0_gt_1 || ORIG_REF_NAME==design_1_xxv_ethernet_0_0_gt_1} -quiet] {/inst } ]/inst ] -quiet] -quiet
 
 # XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/ip_0/synth/design_1_xxv_ethernet_0_0_gt_ooc.xdc
 

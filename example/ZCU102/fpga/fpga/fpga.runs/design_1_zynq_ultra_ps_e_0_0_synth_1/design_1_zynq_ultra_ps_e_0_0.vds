@@ -3,8 +3,8 @@
 # SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Tue Apr 15 14:31:54 2025
-# Process ID: 2243472
+# Start of session at: Thu Apr 17 12:03:35 2025
+# Process ID: 522531
 # Current directory: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1
 # Command line: vivado -log design_1_zynq_ultra_ps_e_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_zynq_ultra_ps_e_0_0.tcl
 # Log file: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/design_1_zynq_ultra_ps_e_0_0.vds
@@ -13,13 +13,13 @@
 # Platform          :Ubuntu
 # Operating System  :Ubuntu 22.04.4 LTS
 # Processor Detail  :11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz
-# CPU Frequency     :4015.957 MHz
+# CPU Frequency     :4491.457 MHz
 # CPU Physical cores:8
 # CPU Logical cores :16
 # Host memory       :33353 MB
 # Swap memory       :2147 MB
 # Total Virtual     :35501 MB
-# Available Virtual :24147 MB
+# Available Virtual :26280 MB
 #-----------------------------------------------------------
 WARNING: [Runs 36-547] User Strategy 'Vivado Synthesis Defaults' from file '/home/juanatco/.Xilinx/Vivado/2022.2/strategies/Vivado Synthesis Defaults_2.Vivado Synthesis 2022.psg' discarded because strategy with same name already parsed from '/home/juanatco/Xilinx/Vivado/2024.1/strategies/VDS2022.psg'
 WARNING: [Runs 36-547] User Strategy 'Vivado Implementation Defaults' from file '/home/juanatco/.Xilinx/Vivado/2022.2/strategies/Vivado Implementation Defaults.Vivado Implementation 2022.psg' discarded because strategy with same name already parsed from '/home/juanatco/Xilinx/Vivado/2024.1/strategies/VDI2022.psg'
@@ -28,7 +28,6 @@ WARNING: [Runs 36-547] User Strategy 'Vivado Implementation Defaults' from file 
 source design_1_zynq_ultra_ps_e_0_0.tcl -notrace
 INFO: [Common 17-1565] set_msg_config should not be used to change the severity of DRC/METHODOLOGY checks. Please use the 'set_property SEVERITY <NEW_SEVERITY> [get_<drc|methodology>_checks <ID>]' command instead.
 INFO: [Common 17-1565] set_msg_config should not be used to change the severity of DRC/METHODOLOGY checks. Please use the 'set_property SEVERITY <NEW_SEVERITY> [get_<drc|methodology>_checks <ID>]' command instead.
-create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1378.586 ; gain = 32.836 ; free physical = 10003 ; free virtual = 21277
 INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_zynq_ultra_ps_e_0_0
 Command: synth_design -top design_1_zynq_ultra_ps_e_0_0 -part xczu9eg-ffvc900-1-e -incremental_mode off -mode out_of_context
 Starting synth_design
@@ -38,9 +37,9 @@ INFO: [Common 17-1540] The version limit for your license is '2025.01' and has e
 INFO: [Device 21-403] Loading part xczu9eg-ffvc900-1-e
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 2243636
+INFO: [Synth 8-7075] Helper process launched with PID 522669
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2674.148 ; gain = 310.777 ; free physical = 2167 ; free virtual = 13467
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2673.137 ; gain = 309.777 ; free physical = 9130 ; free virtual = 17533
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-11241] undeclared symbol 'dp_audi_ref_clk', assumed default net type 'wire' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/hdl/zynq_ultra_ps_e_v3_5_3.v:2481]
 INFO: [Synth 8-6157] synthesizing module 'design_1_zynq_ultra_ps_e_0_0' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/synth/design_1_zynq_ultra_ps_e_0_0.v:53]
@@ -225,18 +224,18 @@ WARNING: [Synth 8-7129] Port test_adc2_in[8] in module zynq_ultra_ps_e_v3_5_3_zy
 WARNING: [Synth 8-7129] Port test_adc2_in[7] in module zynq_ultra_ps_e_v3_5_3_zynq_ultra_ps_e is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2763.117 ; gain = 399.746 ; free physical = 1649 ; free virtual = 12948
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2763.105 ; gain = 399.746 ; free physical = 8729 ; free virtual = 17135
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2763.117 ; gain = 399.746 ; free physical = 1638 ; free virtual = 12938
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2763.105 ; gain = 399.746 ; free physical = 8726 ; free virtual = 17132
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2763.117 ; gain = 399.746 ; free physical = 1638 ; free virtual = 12938
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2763.105 ; gain = 399.746 ; free physical = 8726 ; free virtual = 17132
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2771.117 ; gain = 0.000 ; free physical = 1615 ; free virtual = 12915
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2774.074 ; gain = 0.000 ; free physical = 8677 ; free virtual = 17083
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
@@ -249,14 +248,14 @@ Parsing XDC File [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/
 Finished Parsing XDC File [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2835.148 ; gain = 0.000 ; free physical = 1148 ; free virtual = 12451
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2838.105 ; gain = 0.000 ; free physical = 8131 ; free virtual = 16537
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2835.148 ; gain = 0.000 ; free physical = 1147 ; free virtual = 12450
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2838.105 ; gain = 0.000 ; free physical = 8131 ; free virtual = 16536
 INFO: [Designutils 20-5008] Incremental synthesis strategy off
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2835.148 ; gain = 471.777 ; free physical = 934 ; free virtual = 12242
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2838.105 ; gain = 474.746 ; free physical = 7972 ; free virtual = 16379
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
@@ -264,7 +263,7 @@ Start Loading Part and Timing Information
 Loading part: xczu9eg-ffvc900-1-e
 INFO: [Synth 8-6742] Reading net delay rules and data
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2843.152 ; gain = 479.781 ; free physical = 934 ; free virtual = 12241
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2846.109 ; gain = 482.750 ; free physical = 7972 ; free virtual = 16379
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
@@ -272,10 +271,10 @@ Start Applying 'set_property' XDC Constraints
 Applied set_property DONT_TOUCH = true for inst/PS8_i. (constraint file  /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_zynq_ultra_ps_e_0_0/design_1_zynq_ultra_ps_e_0_0.xdc, line 27).
 Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/dont_touch.xdc, line 9).
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2843.152 ; gain = 479.781 ; free physical = 933 ; free virtual = 12240
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2846.109 ; gain = 482.750 ; free physical = 7972 ; free virtual = 16379
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2843.152 ; gain = 479.781 ; free physical = 905 ; free virtual = 12216
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2846.109 ; gain = 482.750 ; free physical = 7961 ; free virtual = 16369
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -300,25 +299,25 @@ Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2843.152 ; gain = 479.781 ; free physical = 831 ; free virtual = 12137
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2846.109 ; gain = 482.750 ; free physical = 7952 ; free virtual = 16363
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 4430.277 ; gain = 2066.906 ; free physical = 222 ; free virtual = 10376
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 4429.234 ; gain = 2065.875 ; free physical = 6081 ; free virtual = 14492
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 4455.285 ; gain = 2091.914 ; free physical = 213 ; free virtual = 10352
+Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 4455.242 ; gain = 2091.883 ; free physical = 6055 ; free virtual = 14466
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 4463.293 ; gain = 2099.922 ; free physical = 275 ; free virtual = 10340
+Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 4463.250 ; gain = 2099.891 ; free physical = 6047 ; free virtual = 14457
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -437,37 +436,37 @@ CRITICAL WARNING: [Synth 8-3295] tying undriven pin trace_data_pipe[6]_inferred:
 CRITICAL WARNING: [Synth 8-3295] tying undriven pin trace_data_pipe[6]_inferred:in0[4] to constant 0
 CRITICAL WARNING: [Common 17-14] Message 'Synth 8-3295' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12854
+Finished IO Insertion : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12854
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12854
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12853
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12853
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12853
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -488,16 +487,16 @@ Report Cell Usage:
 |3     |PS8     |     1|
 +------+--------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:28 ; elapsed = 00:00:28 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2826 ; free virtual = 12853
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6433 ; free virtual = 14850
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 101 critical warnings and 570 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:23 . Memory (MB): peak = 4474.199 ; gain = 2038.797 ; free physical = 2818 ; free virtual = 12877
-Synthesis Optimization Complete : Time (s): cpu = 00:00:28 ; elapsed = 00:00:29 . Memory (MB): peak = 4474.199 ; gain = 2110.828 ; free physical = 2818 ; free virtual = 12877
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 4474.156 ; gain = 2035.797 ; free physical = 6409 ; free virtual = 14825
+Synthesis Optimization Complete : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 4474.156 ; gain = 2110.797 ; free physical = 6409 ; free virtual = 14825
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4474.199 ; gain = 0.000 ; free physical = 3202 ; free virtual = 13264
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4474.156 ; gain = 0.000 ; free physical = 6693 ; free virtual = 15109
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4474.199 ; gain = 0.000 ; free physical = 3213 ; free virtual = 13254
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4474.156 ; gain = 0.000 ; free physical = 6622 ; free virtual = 15041
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
@@ -505,11 +504,11 @@ Synth Design complete | Checksum: 65856f4d
 INFO: [Common 17-83] Releasing license: Synthesis
 28 Infos, 168 Warnings, 106 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:34 . Memory (MB): peak = 4474.199 ; gain = 3036.184 ; free physical = 3217 ; free virtual = 13259
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3377.952; main = 3377.952; forked = 414.045
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4408.504; main = 4408.504; forked = 1103.059
+synth_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 4474.156 ; gain = 3036.152 ; free physical = 6635 ; free virtual = 15054
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 3733.680; main = 3378.125; forked = 356.410
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 5502.934; main = 4463.254; forked = 1039.680
 INFO: [Common 17-1381] The checkpoint '/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/design_1_zynq_ultra_ps_e_0_0.dcp' has been generated.
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
 INFO: [Common 17-1381] The checkpoint '/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/design_1_zynq_ultra_ps_e_0_0_synth_1/design_1_zynq_ultra_ps_e_0_0.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_zynq_ultra_ps_e_0_0_utilization_synth.rpt -pb design_1_zynq_ultra_ps_e_0_0_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Apr 15 14:32:40 2025...
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 17 12:04:10 2025...

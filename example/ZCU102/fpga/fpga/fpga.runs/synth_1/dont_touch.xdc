@@ -53,4 +53,31 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_sm
 # IP: bd/design_1/ip/design_1_util_vector_logic_0_0/design_1_util_vector_logic_0_0.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_util_vector_logic_0_0 || ORIG_REF_NAME==design_1_util_vector_logic_0_0} -quiet] -quiet
 
+# IP: bd/design_1/ip/design_1_proc_sys_reset_rx_clk_1/design_1_proc_sys_reset_rx_clk_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_proc_sys_reset_rx_clk_1 || ORIG_REF_NAME==design_1_proc_sys_reset_rx_clk_1} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_tx_0/design_1_axis_data_fifo_tx_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_tx_0 || ORIG_REF_NAME==design_1_axis_data_fifo_tx_0} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_rx_0/design_1_axis_data_fifo_rx_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_rx_0 || ORIG_REF_NAME==design_1_axis_data_fifo_rx_0} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_proc_sys_reset_rx_clk_2/design_1_proc_sys_reset_rx_clk_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_proc_sys_reset_rx_clk_2 || ORIG_REF_NAME==design_1_proc_sys_reset_rx_clk_2} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_tx_1/design_1_axis_data_fifo_tx_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_tx_1 || ORIG_REF_NAME==design_1_axis_data_fifo_tx_1} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_rx_1/design_1_axis_data_fifo_rx_1.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_rx_1 || ORIG_REF_NAME==design_1_axis_data_fifo_rx_1} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_proc_sys_reset_rx_clk_3/design_1_proc_sys_reset_rx_clk_3.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_proc_sys_reset_rx_clk_3 || ORIG_REF_NAME==design_1_proc_sys_reset_rx_clk_3} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_tx_2/design_1_axis_data_fifo_tx_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_tx_2 || ORIG_REF_NAME==design_1_axis_data_fifo_tx_2} -quiet] -quiet
+
+# IP: bd/design_1/ip/design_1_axis_data_fifo_rx_2/design_1_axis_data_fifo_rx_2.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_rx_2 || ORIG_REF_NAME==design_1_axis_data_fifo_rx_2} -quiet] -quiet
+
 # XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/design_1_ooc.xdc

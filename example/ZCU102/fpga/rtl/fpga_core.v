@@ -43,6 +43,11 @@ module fpga_core
 
     input  wire        debug_rst,
     
+    input wire [47:0]  local_mac,
+    input wire [31:0]  local_ip,
+    input wire [31:0]  gateway_ip,
+    input wire [31:0]  subnet_mask,
+    
     input  wire [63:0] rx_axis_tdata,
     input  wire [7:0]  rx_axis_tkeep,
     input  wire        rx_axis_tlast,
@@ -203,11 +208,6 @@ wire tx_fifo_udp_payload_axis_tready;
 wire tx_fifo_udp_payload_axis_tlast;
 wire tx_fifo_udp_payload_axis_tuser;
 
-// Configuration
-wire [47:0] local_mac   = 48'h00_0A_35_00_00_01;
-wire [31:0] local_ip    = {8'd30, 8'd0, 8'd0,   8'd2};
-wire [31:0] gateway_ip  = {8'd30, 8'd0, 8'd0,   8'd1};
-wire [31:0] subnet_mask = {8'd255, 8'd0, 8'd0, 8'd0};
 
 // IP ports not used
 assign rx_ip_hdr_ready = 1;

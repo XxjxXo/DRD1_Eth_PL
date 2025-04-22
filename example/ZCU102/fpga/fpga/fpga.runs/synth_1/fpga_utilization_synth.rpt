@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date         : Wed Apr 16 11:35:00 2025
+| Date         : Tue Apr 22 12:17:04 2025
 | Host         : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 | Command      : report_utilization -file fpga_utilization_synth.rpt -pb fpga_utilization_synth.pb
 | Design       : fpga
@@ -29,22 +29,22 @@ Table of Contents
 1. CLB Logic
 ------------
 
-+----------------------------+------+-------+------------+-----------+-------+
-|          Site Type         | Used | Fixed | Prohibited | Available | Util% |
-+----------------------------+------+-------+------------+-----------+-------+
-| CLB LUTs*                  | 2021 |     0 |          0 |    274080 |  0.74 |
-|   LUT as Logic             | 1981 |     0 |          0 |    274080 |  0.72 |
-|   LUT as Memory            |   40 |     0 |          0 |    144000 |  0.03 |
-|     LUT as Distributed RAM |   40 |     0 |            |           |       |
-|     LUT as Shift Register  |    0 |     0 |            |           |       |
-| CLB Registers              | 3112 |     0 |          0 |    548160 |  0.57 |
-|   Register as Flip Flop    | 3112 |     0 |          0 |    548160 |  0.57 |
-|   Register as Latch        |    0 |     0 |          0 |    548160 |  0.00 |
-| CARRY8                     |   61 |     0 |          0 |     34260 |  0.18 |
-| F7 Muxes                   |    9 |     0 |          0 |    137040 | <0.01 |
-| F8 Muxes                   |    4 |     0 |          0 |     68520 | <0.01 |
-| F9 Muxes                   |    0 |     0 |          0 |     34260 |  0.00 |
-+----------------------------+------+-------+------------+-----------+-------+
++----------------------------+-------+-------+------------+-----------+-------+
+|          Site Type         |  Used | Fixed | Prohibited | Available | Util% |
++----------------------------+-------+-------+------------+-----------+-------+
+| CLB LUTs*                  |  8035 |     0 |          0 |    274080 |  2.93 |
+|   LUT as Logic             |  7883 |     0 |          0 |    274080 |  2.88 |
+|   LUT as Memory            |   152 |     0 |          0 |    144000 |  0.11 |
+|     LUT as Distributed RAM |   152 |     0 |            |           |       |
+|     LUT as Shift Register  |     0 |     0 |            |           |       |
+| CLB Registers              | 12427 |     0 |          0 |    548160 |  2.27 |
+|   Register as Flip Flop    | 12427 |     0 |          0 |    548160 |  2.27 |
+|   Register as Latch        |     0 |     0 |          0 |    548160 |  0.00 |
+| CARRY8                     |   243 |     0 |          0 |     34260 |  0.71 |
+| F7 Muxes                   |    32 |     0 |          0 |    137040 |  0.02 |
+| F8 Muxes                   |    14 |     0 |          0 |     68520 |  0.02 |
+| F9 Muxes                   |     0 |     0 |          0 |     34260 |  0.00 |
++----------------------------+-------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 Warning! LUT value is adjusted to account for LUT combining.
 Warning! For any ECO changes, please run place_design if there are unplaced instances
@@ -62,10 +62,10 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |            _ |         Set |            - |
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
-| 38    |          Yes |           - |          Set |
-| 38    |          Yes |           - |        Reset |
-| 74    |          Yes |         Set |            - |
-| 2962  |          Yes |       Reset |            - |
+| 152   |          Yes |           - |          Set |
+| 152   |          Yes |           - |        Reset |
+| 287   |          Yes |         Set |            - |
+| 11836 |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -75,11 +75,11 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-------------------+------+-------+------------+-----------+-------+
 |     Site Type     | Used | Fixed | Prohibited | Available | Util% |
 +-------------------+------+-------+------------+-----------+-------+
-| Block RAM Tile    |  5.5 |     0 |          0 |       912 |  0.60 |
-|   RAMB36/FIFO*    |    4 |     0 |          0 |       912 |  0.44 |
-|     RAMB36E2 only |    4 |       |            |           |       |
-|   RAMB18          |    3 |     0 |          0 |      1824 |  0.16 |
-|     RAMB18E2 only |    3 |       |            |           |       |
+| Block RAM Tile    |   22 |     0 |          0 |       912 |  2.41 |
+|   RAMB36/FIFO*    |   16 |     0 |          0 |       912 |  1.75 |
+|     RAMB36E2 only |   16 |       |            |           |       |
+|   RAMB18          |   12 |     0 |          0 |      1824 |  0.66 |
+|     RAMB18E2 only |   12 |       |            |           |       |
 +-------------------+------+-------+------------+-----------+-------+
 * Note: Each Block RAM Tile only has one FIFO logic available and therefore can accommodate only one FIFO36E2 or one FIFO18E2. However, if a FIFO18E2 occupies a Block RAM Tile, that tile can still accommodate a RAMB18E2
 
@@ -155,28 +155,28 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 8. Primitives
 -------------
 
-+----------+------+---------------------+
-| Ref Name | Used | Functional Category |
-+----------+------+---------------------+
-| FDRE     | 2962 |            Register |
-| LUT6     |  704 |                 CLB |
-| LUT5     |  589 |                 CLB |
-| LUT3     |  410 |                 CLB |
-| LUT2     |  331 |                 CLB |
-| LUT4     |  303 |                 CLB |
-| FDSE     |   74 |            Register |
-| LUT1     |   69 |                 CLB |
-| CARRY8   |   61 |                 CLB |
-| RAMD32   |   42 |                 CLB |
-| FDPE     |   38 |            Register |
-| FDCE     |   38 |            Register |
-| RAMD64E  |   16 |                 CLB |
-| MUXF7    |    9 |                 CLB |
-| RAMS32   |    6 |                 CLB |
-| RAMB36E2 |    4 |            BLOCKRAM |
-| MUXF8    |    4 |                 CLB |
-| RAMB18E2 |    3 |            BLOCKRAM |
-+----------+------+---------------------+
++----------+-------+---------------------+
+| Ref Name |  Used | Functional Category |
++----------+-------+---------------------+
+| FDRE     | 11836 |            Register |
+| LUT6     |  2797 |                 CLB |
+| LUT5     |  2368 |                 CLB |
+| LUT3     |  1634 |                 CLB |
+| LUT2     |  1313 |                 CLB |
+| LUT4     |  1215 |                 CLB |
+| FDSE     |   287 |            Register |
+| LUT1     |   268 |                 CLB |
+| CARRY8   |   243 |                 CLB |
+| RAMD32   |   168 |                 CLB |
+| FDPE     |   152 |            Register |
+| FDCE     |   152 |            Register |
+| RAMD64E  |    56 |                 CLB |
+| MUXF7    |    32 |                 CLB |
+| RAMS32   |    24 |                 CLB |
+| RAMB36E2 |    16 |            BLOCKRAM |
+| MUXF8    |    14 |                 CLB |
+| RAMB18E2 |    12 |            BLOCKRAM |
++----------+-------+---------------------+
 
 
 9. Black Boxes
@@ -190,10 +190,19 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | design_1_vio_0_0                 |    1 |
 | design_1_util_vector_logic_0_0   |    1 |
 | design_1_smartconnect_0_0        |    1 |
+| design_1_proc_sys_reset_rx_clk_3 |    1 |
+| design_1_proc_sys_reset_rx_clk_2 |    1 |
+| design_1_proc_sys_reset_rx_clk_1 |    1 |
 | design_1_proc_sys_reset_rx_clk_0 |    1 |
 | design_1_proc_sys_reset_120_0    |    1 |
 | design_1_proc_sys_reset_0_1      |    1 |
 | design_1_proc_sys_reset_0_0      |    1 |
+| design_1_axis_data_fifo_tx_2     |    1 |
+| design_1_axis_data_fifo_tx_1     |    1 |
+| design_1_axis_data_fifo_tx_0     |    1 |
+| design_1_axis_data_fifo_rx_2     |    1 |
+| design_1_axis_data_fifo_rx_1     |    1 |
+| design_1_axis_data_fifo_rx_0     |    1 |
 | design_1_axis_data_fifo_0_1      |    1 |
 | design_1_axis_data_fifo_0_0      |    1 |
 +----------------------------------+------+

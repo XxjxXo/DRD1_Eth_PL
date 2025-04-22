@@ -62,7 +62,7 @@
 
 (* CHECK_LICENSE_TYPE = "design_1_xxv_ethernet_0_0,xxv_ethernet_core,{}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
-(* CORE_GENERATION_INFO = "design_1_xxv_ethernet_0_0,xxv_ethernet_v4_1_10,{x_ipProduct=Vivado 2024.1,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=xxv_ethernet,x_ipVersion=4.1,x_ipCoreRevision=10,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_CORE=Ethernet MAC+PCS/PMA 64-bit,C_XGMII_INTERFACE=1,C_LINE_RATE=10,C_NUM_OF_CORES=1,C_CLOCKING=Asynchronous,C_DATA_PATH_INTERFACE=AXI Stream,C_RUNTIME_SWITCH=0,C_ENABLE_PREEMPTION=0,C_ENABLE_PREEMPTION_FIFO=0,C_ENABLE_DATAPATH_PARITY=0,C_BASE_R_KR=BASE-R,C_INCLUDE_FEC_LOGIC=0,C_INCLUDE_RSFEC_LOGIC=0,C_INCLUDE_HYBRID_CMAC_RSFEC_LOGIC=0,C_INCLUDE_AUTO_NEG_LT_LOGIC=None,C_ANLT_CLK_IN_MHZ=100,C_INCLUDE_AXI4_INTERFACE=1,C_INCLUDE_STATISTICS_COUNTERS=1,C_STATISTICS_REGS_TYPE=0,C_INCLUDE_USER_FIFO=1,C_ENABLE_TX_FLOW_CONTROL_LOGIC=0,C_ENABLE_RX_FLOW_CONTROL_LOGIC=0,C_ENABLE_TIME_STAMPING=0,C_PTP_OPERATION_MODE=2,C_PTP_CLOCKING_MODE=0,C_TX_LATENCY_ADJUST=0,C_ENABLE_VLANE_ADJUST_MODE=0,C_SYS_CLK=4000,C_GT_LOCATION=1,C_GT_REF_CLK_FREQ=156.25,C_GT_DRP_CLK=100.00,C_GT_TYPE=GTH,C_GT_GROUP_SELECT=Quad X0Y0,C_LANE1_GT_LOC=X1Y8,C_LANE2_GT_LOC=NA,C_LANE3_GT_LOC=NA,C_LANE4_GT_LOC=NA,C_INS_LOSS_NYQ=30,C_RX_EQ_MODE=AUTO,C_ENABLE_PIPELINE_REG=0,C_ADD_GT_CNTRL_STS_PORTS=0,C_ENABLE_GT_BOARD_INTERFACE=0,C_INCLUDE_SHARED_LOGIC=1,C_FAST_SIM_MODE=0,C_SWITCH_1_10_25G=0,C_FAMILY_CHK=zynquplus,IS_BOARD_PROJECT=0,VERSAL_GT_BOARD_FLOW=0,C_AXIS_TDATA_WIDTH=64,C_AXIS_TKEEP_WIDTH=7,C_TX_TOTAL_BYTES_WIDTH=4,C_GT_DIFFCTRL_WIDTH=4,C_MII_DATA_WIDTH=32,C_MII_CTRL_WIDTH=4,C_GTM_GROUP_SELECT=NA,C_CMAC_CORE_SELECT=CMACE4_X0Y0,x_ipLicense=xxv_eth_mac_pcs@2022.04(bought),x_ipLicense=xxv_eth_basekr@2022.04(bought),x_ipLicense=x_eth_mac@2022.04(bought),x_ipLicense=xxv_tsn_802d1cm@2022.04(design_linking)}" *)
+(* CORE_GENERATION_INFO = "design_1_xxv_ethernet_0_0,xxv_ethernet_v4_1_10,{x_ipProduct=Vivado 2024.1,x_ipVendor=xilinx.com,x_ipLibrary=ip,x_ipName=xxv_ethernet,x_ipVersion=4.1,x_ipCoreRevision=10,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_CORE=Ethernet MAC+PCS/PMA 64-bit,C_XGMII_INTERFACE=1,C_LINE_RATE=10,C_NUM_OF_CORES=4,C_CLOCKING=Asynchronous,C_DATA_PATH_INTERFACE=AXI Stream,C_RUNTIME_SWITCH=0,C_ENABLE_PREEMPTION=0,C_ENABLE_PREEMPTION_FIFO=0,C_ENABLE_DATAPATH_PARITY=0,C_BASE_R_KR=BASE-R,C_INCLUDE_FEC_LOGIC=0,C_INCLUDE_RSFEC_LOGIC=0,C_INCLUDE_HYBRID_CMAC_RSFEC_LOGIC=0,C_INCLUDE_AUTO_NEG_LT_LOGIC=None,C_ANLT_CLK_IN_MHZ=100,C_INCLUDE_AXI4_INTERFACE=1,C_INCLUDE_STATISTICS_COUNTERS=1,C_STATISTICS_REGS_TYPE=0,C_INCLUDE_USER_FIFO=1,C_ENABLE_TX_FLOW_CONTROL_LOGIC=0,C_ENABLE_RX_FLOW_CONTROL_LOGIC=0,C_ENABLE_TIME_STAMPING=0,C_PTP_OPERATION_MODE=2,C_PTP_CLOCKING_MODE=0,C_TX_LATENCY_ADJUST=0,C_ENABLE_VLANE_ADJUST_MODE=0,C_SYS_CLK=4000,C_GT_LOCATION=1,C_GT_REF_CLK_FREQ=156.25,C_GT_DRP_CLK=100.00,C_GT_TYPE=GTH,C_GT_GROUP_SELECT=Quad X0Y0,C_LANE1_GT_LOC=X1Y4,C_LANE2_GT_LOC=X1Y5,C_LANE3_GT_LOC=X1Y6,C_LANE4_GT_LOC=X1Y7,C_INS_LOSS_NYQ=30,C_RX_EQ_MODE=AUTO,C_ENABLE_PIPELINE_REG=0,C_ADD_GT_CNTRL_STS_PORTS=0,C_ENABLE_GT_BOARD_INTERFACE=0,C_INCLUDE_SHARED_LOGIC=1,C_FAST_SIM_MODE=0,C_SWITCH_1_10_25G=0,C_FAMILY_CHK=zynquplus,IS_BOARD_PROJECT=0,VERSAL_GT_BOARD_FLOW=0,C_AXIS_TDATA_WIDTH=64,C_AXIS_TKEEP_WIDTH=7,C_TX_TOTAL_BYTES_WIDTH=4,C_GT_DIFFCTRL_WIDTH=4,C_MII_DATA_WIDTH=32,C_MII_CTRL_WIDTH=4,C_GTM_GROUP_SELECT=NA,C_CMAC_CORE_SELECT=CMACE4_X0Y0,x_ipLicense=xxv_eth_mac_pcs@2022.04(bought),x_ipLicense=xxv_eth_basekr@2022.04(bought),x_ipLicense=x_eth_mac@2022.04(bought),x_ipLicense=xxv_tsn_802d1cm@2022.04(design_linking)}" *)
 (* X_CORE_INFO = "xxv_ethernet_v4_1_10,Vivado 2024.1" *)
 
 module design_1_xxv_ethernet_0_0 (
@@ -72,6 +72,21 @@ module design_1_xxv_ethernet_0_0 (
   gt_rxn_in_0,
   gt_txp_out_0,
   gt_txn_out_0,
+//// GT_1 Signals
+  gt_rxp_in_1,
+  gt_rxn_in_1,
+  gt_txp_out_1,
+  gt_txn_out_1,
+//// GT_2 Signals
+  gt_rxp_in_2,
+  gt_rxn_in_2,
+  gt_txp_out_2,
+  gt_txn_out_2,
+//// GT_3 Signals
+  gt_rxp_in_3,
+  gt_rxn_in_3,
+  gt_txp_out_3,
+  gt_txn_out_3,
   tx_clk_out_0,
   rx_core_clk_0,
   rx_clk_out_0,
@@ -227,6 +242,471 @@ module design_1_xxv_ethernet_0_0 (
   rxoutclksel_in_0,
 
 
+  tx_clk_out_1,
+  rx_core_clk_1,
+  rx_clk_out_1,
+ 
+//// AXI4-Lite_1 Signals
+  s_axi_aclk_1,
+  s_axi_aresetn_1,
+  s_axi_awaddr_1,
+  s_axi_awvalid_1,
+  s_axi_awready_1,
+  s_axi_wdata_1,
+  s_axi_wstrb_1,
+  s_axi_wvalid_1,
+  s_axi_wready_1,
+  s_axi_bresp_1,
+  s_axi_bvalid_1,
+  s_axi_bready_1,
+  s_axi_araddr_1,
+  s_axi_arvalid_1,
+  s_axi_arready_1,
+  s_axi_rdata_1,
+  s_axi_rresp_1,
+  s_axi_rvalid_1,
+  s_axi_rready_1,
+  pm_tick_1,
+//// RX_1 Signals
+  rx_reset_1,
+  user_rx_reset_1,
+  rxrecclkout_1,
+//// RX_1 User Interface  Signals
+  rx_axis_tvalid_1,
+  rx_axis_tdata_1,
+  rx_axis_tlast_1,
+  rx_axis_tkeep_1,
+  rx_axis_tuser_1,
+  rx_preambleout_1,
+
+
+//// RX_1 Control Signals
+
+
+
+//// RX_1 Stats Signals
+  stat_rx_block_lock_1,
+  stat_rx_framing_err_valid_1,
+  stat_rx_framing_err_1,
+  stat_rx_hi_ber_1,
+  stat_rx_valid_ctrl_code_1,
+  stat_rx_bad_code_1,
+  stat_rx_total_packets_1,
+  stat_rx_total_good_packets_1,
+  stat_rx_total_bytes_1,
+  stat_rx_total_good_bytes_1,
+  stat_rx_packet_small_1,
+  stat_rx_jabber_1,
+  stat_rx_packet_large_1,
+  stat_rx_oversize_1,
+  stat_rx_undersize_1,
+  stat_rx_toolong_1,
+  stat_rx_fragment_1,
+  stat_rx_packet_64_bytes_1,
+  stat_rx_packet_65_127_bytes_1,
+  stat_rx_packet_128_255_bytes_1,
+  stat_rx_packet_256_511_bytes_1,
+  stat_rx_packet_512_1023_bytes_1,
+  stat_rx_packet_1024_1518_bytes_1,
+  stat_rx_packet_1519_1522_bytes_1,
+  stat_rx_packet_1523_1548_bytes_1,
+  stat_rx_bad_fcs_1,
+  stat_rx_packet_bad_fcs_1,
+  stat_rx_stomped_fcs_1,
+  stat_rx_packet_1549_2047_bytes_1,
+  stat_rx_packet_2048_4095_bytes_1,
+  stat_rx_packet_4096_8191_bytes_1,
+  stat_rx_packet_8192_9215_bytes_1,
+  stat_rx_unicast_1,
+  stat_rx_multicast_1,
+  stat_rx_broadcast_1,
+  stat_rx_vlan_1,
+  stat_rx_inrangeerr_1,
+  stat_rx_bad_preamble_1,
+  stat_rx_bad_sfd_1,
+  stat_rx_got_signal_os_1,
+  stat_rx_test_pattern_mismatch_1,
+  stat_rx_truncated_1,
+  stat_rx_local_fault_1,
+  stat_rx_remote_fault_1,
+  stat_rx_internal_local_fault_1,
+  stat_rx_received_local_fault_1,
+  stat_rx_status_1,
+
+
+
+//// TX_1 Signals
+  tx_reset_1,
+  user_tx_reset_1,
+
+//// TX_1 User Interface  Signals
+  tx_axis_tready_1,
+  tx_axis_tvalid_1,
+  tx_axis_tdata_1,
+  tx_axis_tlast_1,
+  tx_axis_tkeep_1,
+  tx_axis_tuser_1,
+  tx_unfout_1,
+  tx_preamblein_1,
+
+//// TX_1 Control Signals
+  ctl_tx_send_lfi_1,
+  ctl_tx_send_rfi_1,
+  ctl_tx_send_idle_1,
+
+
+//// TX_1 Stats Signals
+  stat_tx_total_packets_1,
+  stat_tx_total_bytes_1,
+  stat_tx_total_good_packets_1,
+  stat_tx_total_good_bytes_1,
+  stat_tx_packet_64_bytes_1,
+  stat_tx_packet_65_127_bytes_1,
+  stat_tx_packet_128_255_bytes_1,
+  stat_tx_packet_256_511_bytes_1,
+  stat_tx_packet_512_1023_bytes_1,
+  stat_tx_packet_1024_1518_bytes_1,
+  stat_tx_packet_1519_1522_bytes_1,
+  stat_tx_packet_1523_1548_bytes_1,
+  stat_tx_packet_small_1,
+  stat_tx_packet_large_1,
+  stat_tx_packet_1549_2047_bytes_1,
+  stat_tx_packet_2048_4095_bytes_1,
+  stat_tx_packet_4096_8191_bytes_1,
+  stat_tx_packet_8192_9215_bytes_1,
+  stat_tx_unicast_1,
+  stat_tx_multicast_1,
+  stat_tx_broadcast_1,
+  stat_tx_vlan_1,
+  stat_tx_bad_fcs_1,
+  stat_tx_frame_error_1,
+  stat_tx_local_fault_1,
+
+
+     user_reg0_1,
+
+
+
+
+
+
+  gtwiz_reset_tx_datapath_1,
+  gtwiz_reset_rx_datapath_1,
+  gtpowergood_out_1,
+  txoutclksel_in_1,
+  rxoutclksel_in_1,
+
+
+  tx_clk_out_2,
+  rx_core_clk_2,
+  rx_clk_out_2,
+ 
+//// AXI4-Lite_2 Signals
+  s_axi_aclk_2,
+  s_axi_aresetn_2,
+  s_axi_awaddr_2,
+  s_axi_awvalid_2,
+  s_axi_awready_2,
+  s_axi_wdata_2,
+  s_axi_wstrb_2,
+  s_axi_wvalid_2,
+  s_axi_wready_2,
+  s_axi_bresp_2,
+  s_axi_bvalid_2,
+  s_axi_bready_2,
+  s_axi_araddr_2,
+  s_axi_arvalid_2,
+  s_axi_arready_2,
+  s_axi_rdata_2,
+  s_axi_rresp_2,
+  s_axi_rvalid_2,
+  s_axi_rready_2,
+  pm_tick_2,
+//// RX_2 Signals
+  rx_reset_2,
+  user_rx_reset_2,
+  rxrecclkout_2,
+//// RX_2 User Interface  Signals
+  rx_axis_tvalid_2,
+  rx_axis_tdata_2,
+  rx_axis_tlast_2,
+  rx_axis_tkeep_2,
+  rx_axis_tuser_2,
+  rx_preambleout_2,
+
+
+//// RX_2 Control Signals
+
+
+
+//// RX_2 Stats Signals
+  stat_rx_block_lock_2,
+  stat_rx_framing_err_valid_2,
+  stat_rx_framing_err_2,
+  stat_rx_hi_ber_2,
+  stat_rx_valid_ctrl_code_2,
+  stat_rx_bad_code_2,
+  stat_rx_total_packets_2,
+  stat_rx_total_good_packets_2,
+  stat_rx_total_bytes_2,
+  stat_rx_total_good_bytes_2,
+  stat_rx_packet_small_2,
+  stat_rx_jabber_2,
+  stat_rx_packet_large_2,
+  stat_rx_oversize_2,
+  stat_rx_undersize_2,
+  stat_rx_toolong_2,
+  stat_rx_fragment_2,
+  stat_rx_packet_64_bytes_2,
+  stat_rx_packet_65_127_bytes_2,
+  stat_rx_packet_128_255_bytes_2,
+  stat_rx_packet_256_511_bytes_2,
+  stat_rx_packet_512_1023_bytes_2,
+  stat_rx_packet_1024_1518_bytes_2,
+  stat_rx_packet_1519_1522_bytes_2,
+  stat_rx_packet_1523_1548_bytes_2,
+  stat_rx_bad_fcs_2,
+  stat_rx_packet_bad_fcs_2,
+  stat_rx_stomped_fcs_2,
+  stat_rx_packet_1549_2047_bytes_2,
+  stat_rx_packet_2048_4095_bytes_2,
+  stat_rx_packet_4096_8191_bytes_2,
+  stat_rx_packet_8192_9215_bytes_2,
+  stat_rx_unicast_2,
+  stat_rx_multicast_2,
+  stat_rx_broadcast_2,
+  stat_rx_vlan_2,
+  stat_rx_inrangeerr_2,
+  stat_rx_bad_preamble_2,
+  stat_rx_bad_sfd_2,
+  stat_rx_got_signal_os_2,
+  stat_rx_test_pattern_mismatch_2,
+  stat_rx_truncated_2,
+  stat_rx_local_fault_2,
+  stat_rx_remote_fault_2,
+  stat_rx_internal_local_fault_2,
+  stat_rx_received_local_fault_2,
+  stat_rx_status_2,
+
+
+
+//// TX_2 Signals
+  tx_reset_2,
+  user_tx_reset_2,
+
+//// TX_2 User Interface  Signals
+  tx_axis_tready_2,
+  tx_axis_tvalid_2,
+  tx_axis_tdata_2,
+  tx_axis_tlast_2,
+  tx_axis_tkeep_2,
+  tx_axis_tuser_2,
+  tx_unfout_2,
+  tx_preamblein_2,
+
+//// TX_2 Control Signals
+  ctl_tx_send_lfi_2,
+  ctl_tx_send_rfi_2,
+  ctl_tx_send_idle_2,
+
+
+//// TX_2 Stats Signals
+  stat_tx_total_packets_2,
+  stat_tx_total_bytes_2,
+  stat_tx_total_good_packets_2,
+  stat_tx_total_good_bytes_2,
+  stat_tx_packet_64_bytes_2,
+  stat_tx_packet_65_127_bytes_2,
+  stat_tx_packet_128_255_bytes_2,
+  stat_tx_packet_256_511_bytes_2,
+  stat_tx_packet_512_1023_bytes_2,
+  stat_tx_packet_1024_1518_bytes_2,
+  stat_tx_packet_1519_1522_bytes_2,
+  stat_tx_packet_1523_1548_bytes_2,
+  stat_tx_packet_small_2,
+  stat_tx_packet_large_2,
+  stat_tx_packet_1549_2047_bytes_2,
+  stat_tx_packet_2048_4095_bytes_2,
+  stat_tx_packet_4096_8191_bytes_2,
+  stat_tx_packet_8192_9215_bytes_2,
+  stat_tx_unicast_2,
+  stat_tx_multicast_2,
+  stat_tx_broadcast_2,
+  stat_tx_vlan_2,
+  stat_tx_bad_fcs_2,
+  stat_tx_frame_error_2,
+  stat_tx_local_fault_2,
+
+
+     user_reg0_2,
+
+
+
+
+
+
+  gtwiz_reset_tx_datapath_2,
+  gtwiz_reset_rx_datapath_2,
+  gtpowergood_out_2,
+  txoutclksel_in_2,
+  rxoutclksel_in_2,
+
+
+  tx_clk_out_3,
+  rx_core_clk_3,
+  rx_clk_out_3,
+ 
+//// AXI4-Lite_3 Signals
+  s_axi_aclk_3,
+  s_axi_aresetn_3,
+  s_axi_awaddr_3,
+  s_axi_awvalid_3,
+  s_axi_awready_3,
+  s_axi_wdata_3,
+  s_axi_wstrb_3,
+  s_axi_wvalid_3,
+  s_axi_wready_3,
+  s_axi_bresp_3,
+  s_axi_bvalid_3,
+  s_axi_bready_3,
+  s_axi_araddr_3,
+  s_axi_arvalid_3,
+  s_axi_arready_3,
+  s_axi_rdata_3,
+  s_axi_rresp_3,
+  s_axi_rvalid_3,
+  s_axi_rready_3,
+  pm_tick_3,
+//// RX_3 Signals
+  rx_reset_3,
+  user_rx_reset_3,
+  rxrecclkout_3,
+//// RX_3 User Interface  Signals
+  rx_axis_tvalid_3,
+  rx_axis_tdata_3,
+  rx_axis_tlast_3,
+  rx_axis_tkeep_3,
+  rx_axis_tuser_3,
+  rx_preambleout_3,
+
+
+//// RX_3 Control Signals
+
+
+
+//// RX_3 Stats Signals
+  stat_rx_block_lock_3,
+  stat_rx_framing_err_valid_3,
+  stat_rx_framing_err_3,
+  stat_rx_hi_ber_3,
+  stat_rx_valid_ctrl_code_3,
+  stat_rx_bad_code_3,
+  stat_rx_total_packets_3,
+  stat_rx_total_good_packets_3,
+  stat_rx_total_bytes_3,
+  stat_rx_total_good_bytes_3,
+  stat_rx_packet_small_3,
+  stat_rx_jabber_3,
+  stat_rx_packet_large_3,
+  stat_rx_oversize_3,
+  stat_rx_undersize_3,
+  stat_rx_toolong_3,
+  stat_rx_fragment_3,
+  stat_rx_packet_64_bytes_3,
+  stat_rx_packet_65_127_bytes_3,
+  stat_rx_packet_128_255_bytes_3,
+  stat_rx_packet_256_511_bytes_3,
+  stat_rx_packet_512_1023_bytes_3,
+  stat_rx_packet_1024_1518_bytes_3,
+  stat_rx_packet_1519_1522_bytes_3,
+  stat_rx_packet_1523_1548_bytes_3,
+  stat_rx_bad_fcs_3,
+  stat_rx_packet_bad_fcs_3,
+  stat_rx_stomped_fcs_3,
+  stat_rx_packet_1549_2047_bytes_3,
+  stat_rx_packet_2048_4095_bytes_3,
+  stat_rx_packet_4096_8191_bytes_3,
+  stat_rx_packet_8192_9215_bytes_3,
+  stat_rx_unicast_3,
+  stat_rx_multicast_3,
+  stat_rx_broadcast_3,
+  stat_rx_vlan_3,
+  stat_rx_inrangeerr_3,
+  stat_rx_bad_preamble_3,
+  stat_rx_bad_sfd_3,
+  stat_rx_got_signal_os_3,
+  stat_rx_test_pattern_mismatch_3,
+  stat_rx_truncated_3,
+  stat_rx_local_fault_3,
+  stat_rx_remote_fault_3,
+  stat_rx_internal_local_fault_3,
+  stat_rx_received_local_fault_3,
+  stat_rx_status_3,
+
+
+
+//// TX_3 Signals
+  tx_reset_3,
+  user_tx_reset_3,
+
+//// TX_3 User Interface  Signals
+  tx_axis_tready_3,
+  tx_axis_tvalid_3,
+  tx_axis_tdata_3,
+  tx_axis_tlast_3,
+  tx_axis_tkeep_3,
+  tx_axis_tuser_3,
+  tx_unfout_3,
+  tx_preamblein_3,
+
+//// TX_3 Control Signals
+  ctl_tx_send_lfi_3,
+  ctl_tx_send_rfi_3,
+  ctl_tx_send_idle_3,
+
+
+//// TX_3 Stats Signals
+  stat_tx_total_packets_3,
+  stat_tx_total_bytes_3,
+  stat_tx_total_good_packets_3,
+  stat_tx_total_good_bytes_3,
+  stat_tx_packet_64_bytes_3,
+  stat_tx_packet_65_127_bytes_3,
+  stat_tx_packet_128_255_bytes_3,
+  stat_tx_packet_256_511_bytes_3,
+  stat_tx_packet_512_1023_bytes_3,
+  stat_tx_packet_1024_1518_bytes_3,
+  stat_tx_packet_1519_1522_bytes_3,
+  stat_tx_packet_1523_1548_bytes_3,
+  stat_tx_packet_small_3,
+  stat_tx_packet_large_3,
+  stat_tx_packet_1549_2047_bytes_3,
+  stat_tx_packet_2048_4095_bytes_3,
+  stat_tx_packet_4096_8191_bytes_3,
+  stat_tx_packet_8192_9215_bytes_3,
+  stat_tx_unicast_3,
+  stat_tx_multicast_3,
+  stat_tx_broadcast_3,
+  stat_tx_vlan_3,
+  stat_tx_bad_fcs_3,
+  stat_tx_frame_error_3,
+  stat_tx_local_fault_3,
+
+
+     user_reg0_3,
+
+
+
+
+
+
+  gtwiz_reset_tx_datapath_3,
+  gtwiz_reset_rx_datapath_3,
+  gtpowergood_out_3,
+  txoutclksel_in_3,
+  rxoutclksel_in_3,
+
+
   gt_refclk_p,
   gt_refclk_n,
   gt_refclk_out,
@@ -239,6 +719,18 @@ module design_1_xxv_ethernet_0_0 (
   input  wire gt_rxn_in_0;
   output wire gt_txp_out_0;
   output wire gt_txn_out_0;
+  input  wire gt_rxp_in_1;
+  input  wire gt_rxn_in_1;
+  output wire gt_txp_out_1;
+  output wire gt_txn_out_1;
+  input  wire gt_rxp_in_2;
+  input  wire gt_rxn_in_2;
+  output wire gt_txp_out_2;
+  output wire gt_txn_out_2;
+  input  wire gt_rxp_in_3;
+  input  wire gt_rxn_in_3;
+  output wire gt_txp_out_3;
+  output wire gt_txn_out_3;
   output wire tx_clk_out_0;
   input  wire rx_core_clk_0;
   output wire rx_clk_out_0;
@@ -390,6 +882,459 @@ module design_1_xxv_ethernet_0_0 (
   input wire [2:0] txoutclksel_in_0;
   input wire [2:0] rxoutclksel_in_0;
 
+  output wire tx_clk_out_1;
+  input  wire rx_core_clk_1;
+  output wire rx_clk_out_1;
+ 
+//// AXI_1 interface ports
+  input  wire s_axi_aclk_1;
+  input  wire s_axi_aresetn_1;
+  input  wire [31:0] s_axi_awaddr_1;
+  input  wire s_axi_awvalid_1;
+  output wire s_axi_awready_1;
+  input  wire [31:0] s_axi_wdata_1;
+  input  wire [3:0] s_axi_wstrb_1;
+  input  wire s_axi_wvalid_1;
+  output wire s_axi_wready_1;
+  output wire [1:0] s_axi_bresp_1;
+  output wire s_axi_bvalid_1;
+  input  wire s_axi_bready_1;
+  input  wire [31:0] s_axi_araddr_1;
+  input  wire s_axi_arvalid_1;
+  output wire s_axi_arready_1;
+  output wire [31:0] s_axi_rdata_1;
+  output wire [1:0] s_axi_rresp_1;
+  output wire s_axi_rvalid_1;
+  input  wire s_axi_rready_1;
+  input  wire pm_tick_1;
+//// RX_1 Signals
+  input  wire rx_reset_1;
+  output wire user_rx_reset_1;
+  output wire rxrecclkout_1;
+//// RX_1 User Interface Signals
+  output wire rx_axis_tvalid_1;
+  output wire [63:0] rx_axis_tdata_1;
+  output wire rx_axis_tlast_1;
+  output wire [7:0] rx_axis_tkeep_1;
+  output wire rx_axis_tuser_1;
+  output wire [55:0] rx_preambleout_1;
+
+
+
+//// RX_1 Control Signals
+
+
+
+//// RX_1 Stats Signals
+  output wire stat_rx_block_lock_1;
+  output wire stat_rx_framing_err_valid_1;
+  output wire stat_rx_framing_err_1;
+  output wire stat_rx_hi_ber_1;
+  output wire stat_rx_valid_ctrl_code_1;
+  output wire stat_rx_bad_code_1;
+  output wire [1:0] stat_rx_total_packets_1;
+  output wire stat_rx_total_good_packets_1;
+  output wire [3:0] stat_rx_total_bytes_1;
+  output wire [13:0] stat_rx_total_good_bytes_1;
+  output wire stat_rx_packet_small_1;
+  output wire stat_rx_jabber_1;
+  output wire stat_rx_packet_large_1;
+  output wire stat_rx_oversize_1;
+  output wire stat_rx_undersize_1;
+  output wire stat_rx_toolong_1;
+  output wire stat_rx_fragment_1;
+  output wire stat_rx_packet_64_bytes_1;
+  output wire stat_rx_packet_65_127_bytes_1;
+  output wire stat_rx_packet_128_255_bytes_1;
+  output wire stat_rx_packet_256_511_bytes_1;
+  output wire stat_rx_packet_512_1023_bytes_1;
+  output wire stat_rx_packet_1024_1518_bytes_1;
+  output wire stat_rx_packet_1519_1522_bytes_1;
+  output wire stat_rx_packet_1523_1548_bytes_1;
+  output wire [1:0] stat_rx_bad_fcs_1;
+  output wire stat_rx_packet_bad_fcs_1;
+  output wire [1:0] stat_rx_stomped_fcs_1;
+  output wire stat_rx_packet_1549_2047_bytes_1;
+  output wire stat_rx_packet_2048_4095_bytes_1;
+  output wire stat_rx_packet_4096_8191_bytes_1;
+  output wire stat_rx_packet_8192_9215_bytes_1;
+  output wire stat_rx_unicast_1;
+  output wire stat_rx_multicast_1;
+  output wire stat_rx_broadcast_1;
+  output wire stat_rx_vlan_1;
+  output wire stat_rx_inrangeerr_1;
+  output wire stat_rx_bad_preamble_1;
+  output wire stat_rx_bad_sfd_1;
+  output wire stat_rx_got_signal_os_1;
+  output wire stat_rx_test_pattern_mismatch_1;
+  output wire stat_rx_truncated_1;
+  output wire stat_rx_local_fault_1;
+  output wire stat_rx_remote_fault_1;
+  output wire stat_rx_internal_local_fault_1;
+  output wire stat_rx_received_local_fault_1;
+    output wire  stat_rx_status_1;
+
+
+//// TX_1 Signals
+  input  wire tx_reset_1;
+  output wire user_tx_reset_1;
+
+//// TX_1 User Interface Signals
+  output wire tx_axis_tready_1;
+  input  wire tx_axis_tvalid_1;
+  input  wire [63:0] tx_axis_tdata_1;
+  input  wire tx_axis_tlast_1;
+  input  wire [7:0] tx_axis_tkeep_1;
+  input  wire tx_axis_tuser_1;
+  output wire tx_unfout_1;
+  input  wire [55:0] tx_preamblein_1;
+
+//// TX_1 Control Signals
+  input  wire ctl_tx_send_lfi_1;
+  input  wire ctl_tx_send_rfi_1;
+  input  wire ctl_tx_send_idle_1;
+
+
+//// TX_1 Stats Signals
+  output wire stat_tx_total_packets_1;
+  output wire [3:0] stat_tx_total_bytes_1;
+  output wire stat_tx_total_good_packets_1;
+  output wire [13:0] stat_tx_total_good_bytes_1;
+  output wire stat_tx_packet_64_bytes_1;
+  output wire stat_tx_packet_65_127_bytes_1;
+  output wire stat_tx_packet_128_255_bytes_1;
+  output wire stat_tx_packet_256_511_bytes_1;
+  output wire stat_tx_packet_512_1023_bytes_1;
+  output wire stat_tx_packet_1024_1518_bytes_1;
+  output wire stat_tx_packet_1519_1522_bytes_1;
+  output wire stat_tx_packet_1523_1548_bytes_1;
+  output wire stat_tx_packet_small_1;
+  output wire stat_tx_packet_large_1;
+  output wire stat_tx_packet_1549_2047_bytes_1;
+  output wire stat_tx_packet_2048_4095_bytes_1;
+  output wire stat_tx_packet_4096_8191_bytes_1;
+  output wire stat_tx_packet_8192_9215_bytes_1;
+  output wire stat_tx_unicast_1;
+  output wire stat_tx_multicast_1;
+  output wire stat_tx_broadcast_1;
+  output wire stat_tx_vlan_1;
+  output wire stat_tx_bad_fcs_1;
+  output wire stat_tx_frame_error_1;
+  output wire stat_tx_local_fault_1;
+
+
+  output wire [31:0]  user_reg0_1;
+
+
+
+  input wire gtwiz_reset_tx_datapath_1;
+  input wire gtwiz_reset_rx_datapath_1;
+  output wire gtpowergood_out_1;
+  input wire [2:0] txoutclksel_in_1;
+  input wire [2:0] rxoutclksel_in_1;
+
+  output wire tx_clk_out_2;
+  input  wire rx_core_clk_2;
+  output wire rx_clk_out_2;
+ 
+//// AXI_2 interface ports
+  input  wire s_axi_aclk_2;
+  input  wire s_axi_aresetn_2;
+  input  wire [31:0] s_axi_awaddr_2;
+  input  wire s_axi_awvalid_2;
+  output wire s_axi_awready_2;
+  input  wire [31:0] s_axi_wdata_2;
+  input  wire [3:0] s_axi_wstrb_2;
+  input  wire s_axi_wvalid_2;
+  output wire s_axi_wready_2;
+  output wire [1:0] s_axi_bresp_2;
+  output wire s_axi_bvalid_2;
+  input  wire s_axi_bready_2;
+  input  wire [31:0] s_axi_araddr_2;
+  input  wire s_axi_arvalid_2;
+  output wire s_axi_arready_2;
+  output wire [31:0] s_axi_rdata_2;
+  output wire [1:0] s_axi_rresp_2;
+  output wire s_axi_rvalid_2;
+  input  wire s_axi_rready_2;
+  input  wire pm_tick_2;
+//// RX_2 Signals
+  input  wire rx_reset_2;
+  output wire user_rx_reset_2;
+  output wire rxrecclkout_2;
+//// RX_2 User Interface Signals
+  output wire rx_axis_tvalid_2;
+  output wire [63:0] rx_axis_tdata_2;
+  output wire rx_axis_tlast_2;
+  output wire [7:0] rx_axis_tkeep_2;
+  output wire rx_axis_tuser_2;
+  output wire [55:0] rx_preambleout_2;
+
+
+
+//// RX_2 Control Signals
+
+
+
+//// RX_2 Stats Signals
+  output wire stat_rx_block_lock_2;
+  output wire stat_rx_framing_err_valid_2;
+  output wire stat_rx_framing_err_2;
+  output wire stat_rx_hi_ber_2;
+  output wire stat_rx_valid_ctrl_code_2;
+  output wire stat_rx_bad_code_2;
+  output wire [1:0] stat_rx_total_packets_2;
+  output wire stat_rx_total_good_packets_2;
+  output wire [3:0] stat_rx_total_bytes_2;
+  output wire [13:0] stat_rx_total_good_bytes_2;
+  output wire stat_rx_packet_small_2;
+  output wire stat_rx_jabber_2;
+  output wire stat_rx_packet_large_2;
+  output wire stat_rx_oversize_2;
+  output wire stat_rx_undersize_2;
+  output wire stat_rx_toolong_2;
+  output wire stat_rx_fragment_2;
+  output wire stat_rx_packet_64_bytes_2;
+  output wire stat_rx_packet_65_127_bytes_2;
+  output wire stat_rx_packet_128_255_bytes_2;
+  output wire stat_rx_packet_256_511_bytes_2;
+  output wire stat_rx_packet_512_1023_bytes_2;
+  output wire stat_rx_packet_1024_1518_bytes_2;
+  output wire stat_rx_packet_1519_1522_bytes_2;
+  output wire stat_rx_packet_1523_1548_bytes_2;
+  output wire [1:0] stat_rx_bad_fcs_2;
+  output wire stat_rx_packet_bad_fcs_2;
+  output wire [1:0] stat_rx_stomped_fcs_2;
+  output wire stat_rx_packet_1549_2047_bytes_2;
+  output wire stat_rx_packet_2048_4095_bytes_2;
+  output wire stat_rx_packet_4096_8191_bytes_2;
+  output wire stat_rx_packet_8192_9215_bytes_2;
+  output wire stat_rx_unicast_2;
+  output wire stat_rx_multicast_2;
+  output wire stat_rx_broadcast_2;
+  output wire stat_rx_vlan_2;
+  output wire stat_rx_inrangeerr_2;
+  output wire stat_rx_bad_preamble_2;
+  output wire stat_rx_bad_sfd_2;
+  output wire stat_rx_got_signal_os_2;
+  output wire stat_rx_test_pattern_mismatch_2;
+  output wire stat_rx_truncated_2;
+  output wire stat_rx_local_fault_2;
+  output wire stat_rx_remote_fault_2;
+  output wire stat_rx_internal_local_fault_2;
+  output wire stat_rx_received_local_fault_2;
+    output wire  stat_rx_status_2;
+
+
+//// TX_2 Signals
+  input  wire tx_reset_2;
+  output wire user_tx_reset_2;
+
+//// TX_2 User Interface Signals
+  output wire tx_axis_tready_2;
+  input  wire tx_axis_tvalid_2;
+  input  wire [63:0] tx_axis_tdata_2;
+  input  wire tx_axis_tlast_2;
+  input  wire [7:0] tx_axis_tkeep_2;
+  input  wire tx_axis_tuser_2;
+  output wire tx_unfout_2;
+  input  wire [55:0] tx_preamblein_2;
+
+//// TX_2 Control Signals
+  input  wire ctl_tx_send_lfi_2;
+  input  wire ctl_tx_send_rfi_2;
+  input  wire ctl_tx_send_idle_2;
+
+
+//// TX_2 Stats Signals
+  output wire stat_tx_total_packets_2;
+  output wire [3:0] stat_tx_total_bytes_2;
+  output wire stat_tx_total_good_packets_2;
+  output wire [13:0] stat_tx_total_good_bytes_2;
+  output wire stat_tx_packet_64_bytes_2;
+  output wire stat_tx_packet_65_127_bytes_2;
+  output wire stat_tx_packet_128_255_bytes_2;
+  output wire stat_tx_packet_256_511_bytes_2;
+  output wire stat_tx_packet_512_1023_bytes_2;
+  output wire stat_tx_packet_1024_1518_bytes_2;
+  output wire stat_tx_packet_1519_1522_bytes_2;
+  output wire stat_tx_packet_1523_1548_bytes_2;
+  output wire stat_tx_packet_small_2;
+  output wire stat_tx_packet_large_2;
+  output wire stat_tx_packet_1549_2047_bytes_2;
+  output wire stat_tx_packet_2048_4095_bytes_2;
+  output wire stat_tx_packet_4096_8191_bytes_2;
+  output wire stat_tx_packet_8192_9215_bytes_2;
+  output wire stat_tx_unicast_2;
+  output wire stat_tx_multicast_2;
+  output wire stat_tx_broadcast_2;
+  output wire stat_tx_vlan_2;
+  output wire stat_tx_bad_fcs_2;
+  output wire stat_tx_frame_error_2;
+  output wire stat_tx_local_fault_2;
+
+
+  output wire [31:0]  user_reg0_2;
+
+
+
+  input wire gtwiz_reset_tx_datapath_2;
+  input wire gtwiz_reset_rx_datapath_2;
+  output wire gtpowergood_out_2;
+  input wire [2:0] txoutclksel_in_2;
+  input wire [2:0] rxoutclksel_in_2;
+
+  output wire tx_clk_out_3;
+  input  wire rx_core_clk_3;
+  output wire rx_clk_out_3;
+ 
+//// AXI_3 interface ports
+  input  wire s_axi_aclk_3;
+  input  wire s_axi_aresetn_3;
+  input  wire [31:0] s_axi_awaddr_3;
+  input  wire s_axi_awvalid_3;
+  output wire s_axi_awready_3;
+  input  wire [31:0] s_axi_wdata_3;
+  input  wire [3:0] s_axi_wstrb_3;
+  input  wire s_axi_wvalid_3;
+  output wire s_axi_wready_3;
+  output wire [1:0] s_axi_bresp_3;
+  output wire s_axi_bvalid_3;
+  input  wire s_axi_bready_3;
+  input  wire [31:0] s_axi_araddr_3;
+  input  wire s_axi_arvalid_3;
+  output wire s_axi_arready_3;
+  output wire [31:0] s_axi_rdata_3;
+  output wire [1:0] s_axi_rresp_3;
+  output wire s_axi_rvalid_3;
+  input  wire s_axi_rready_3;
+  input  wire pm_tick_3;
+//// RX_3 Signals
+  input  wire rx_reset_3;
+  output wire user_rx_reset_3;
+  output wire rxrecclkout_3;
+//// RX_3 User Interface Signals
+  output wire rx_axis_tvalid_3;
+  output wire [63:0] rx_axis_tdata_3;
+  output wire rx_axis_tlast_3;
+  output wire [7:0] rx_axis_tkeep_3;
+  output wire rx_axis_tuser_3;
+  output wire [55:0] rx_preambleout_3;
+
+
+
+//// RX_3 Control Signals
+
+
+
+//// RX_3 Stats Signals
+  output wire stat_rx_block_lock_3;
+  output wire stat_rx_framing_err_valid_3;
+  output wire stat_rx_framing_err_3;
+  output wire stat_rx_hi_ber_3;
+  output wire stat_rx_valid_ctrl_code_3;
+  output wire stat_rx_bad_code_3;
+  output wire [1:0] stat_rx_total_packets_3;
+  output wire stat_rx_total_good_packets_3;
+  output wire [3:0] stat_rx_total_bytes_3;
+  output wire [13:0] stat_rx_total_good_bytes_3;
+  output wire stat_rx_packet_small_3;
+  output wire stat_rx_jabber_3;
+  output wire stat_rx_packet_large_3;
+  output wire stat_rx_oversize_3;
+  output wire stat_rx_undersize_3;
+  output wire stat_rx_toolong_3;
+  output wire stat_rx_fragment_3;
+  output wire stat_rx_packet_64_bytes_3;
+  output wire stat_rx_packet_65_127_bytes_3;
+  output wire stat_rx_packet_128_255_bytes_3;
+  output wire stat_rx_packet_256_511_bytes_3;
+  output wire stat_rx_packet_512_1023_bytes_3;
+  output wire stat_rx_packet_1024_1518_bytes_3;
+  output wire stat_rx_packet_1519_1522_bytes_3;
+  output wire stat_rx_packet_1523_1548_bytes_3;
+  output wire [1:0] stat_rx_bad_fcs_3;
+  output wire stat_rx_packet_bad_fcs_3;
+  output wire [1:0] stat_rx_stomped_fcs_3;
+  output wire stat_rx_packet_1549_2047_bytes_3;
+  output wire stat_rx_packet_2048_4095_bytes_3;
+  output wire stat_rx_packet_4096_8191_bytes_3;
+  output wire stat_rx_packet_8192_9215_bytes_3;
+  output wire stat_rx_unicast_3;
+  output wire stat_rx_multicast_3;
+  output wire stat_rx_broadcast_3;
+  output wire stat_rx_vlan_3;
+  output wire stat_rx_inrangeerr_3;
+  output wire stat_rx_bad_preamble_3;
+  output wire stat_rx_bad_sfd_3;
+  output wire stat_rx_got_signal_os_3;
+  output wire stat_rx_test_pattern_mismatch_3;
+  output wire stat_rx_truncated_3;
+  output wire stat_rx_local_fault_3;
+  output wire stat_rx_remote_fault_3;
+  output wire stat_rx_internal_local_fault_3;
+  output wire stat_rx_received_local_fault_3;
+    output wire  stat_rx_status_3;
+
+
+//// TX_3 Signals
+  input  wire tx_reset_3;
+  output wire user_tx_reset_3;
+
+//// TX_3 User Interface Signals
+  output wire tx_axis_tready_3;
+  input  wire tx_axis_tvalid_3;
+  input  wire [63:0] tx_axis_tdata_3;
+  input  wire tx_axis_tlast_3;
+  input  wire [7:0] tx_axis_tkeep_3;
+  input  wire tx_axis_tuser_3;
+  output wire tx_unfout_3;
+  input  wire [55:0] tx_preamblein_3;
+
+//// TX_3 Control Signals
+  input  wire ctl_tx_send_lfi_3;
+  input  wire ctl_tx_send_rfi_3;
+  input  wire ctl_tx_send_idle_3;
+
+
+//// TX_3 Stats Signals
+  output wire stat_tx_total_packets_3;
+  output wire [3:0] stat_tx_total_bytes_3;
+  output wire stat_tx_total_good_packets_3;
+  output wire [13:0] stat_tx_total_good_bytes_3;
+  output wire stat_tx_packet_64_bytes_3;
+  output wire stat_tx_packet_65_127_bytes_3;
+  output wire stat_tx_packet_128_255_bytes_3;
+  output wire stat_tx_packet_256_511_bytes_3;
+  output wire stat_tx_packet_512_1023_bytes_3;
+  output wire stat_tx_packet_1024_1518_bytes_3;
+  output wire stat_tx_packet_1519_1522_bytes_3;
+  output wire stat_tx_packet_1523_1548_bytes_3;
+  output wire stat_tx_packet_small_3;
+  output wire stat_tx_packet_large_3;
+  output wire stat_tx_packet_1549_2047_bytes_3;
+  output wire stat_tx_packet_2048_4095_bytes_3;
+  output wire stat_tx_packet_4096_8191_bytes_3;
+  output wire stat_tx_packet_8192_9215_bytes_3;
+  output wire stat_tx_unicast_3;
+  output wire stat_tx_multicast_3;
+  output wire stat_tx_broadcast_3;
+  output wire stat_tx_vlan_3;
+  output wire stat_tx_bad_fcs_3;
+  output wire stat_tx_frame_error_3;
+  output wire stat_tx_local_fault_3;
+
+
+  output wire [31:0]  user_reg0_3;
+
+
+
+  input wire gtwiz_reset_tx_datapath_3;
+  input wire gtwiz_reset_rx_datapath_3;
+  output wire gtpowergood_out_3;
+  input wire [2:0] txoutclksel_in_3;
+  input wire [2:0] rxoutclksel_in_3;
+
   input  wire sys_reset;
   input  wire dclk;
 
@@ -401,7 +1346,7 @@ module design_1_xxv_ethernet_0_0 (
 
   design_1_xxv_ethernet_0_0_wrapper #(
     .C_LINE_RATE(10),
-    .C_NUM_OF_CORES(1),
+    .C_NUM_OF_CORES(4),
     .C_CLOCKING("Asynchronous"),
     .C_DATA_PATH_INTERFACE("AXI Stream"),
     .C_BASE_R_KR("BASE-R"),
@@ -425,6 +1370,18 @@ module design_1_xxv_ethernet_0_0 (
     .gt_rxn_in_0 (gt_rxn_in_0),
     .gt_txp_out_0 (gt_txp_out_0),
     .gt_txn_out_0 (gt_txn_out_0),
+    .gt_rxp_in_1 (gt_rxp_in_1),
+    .gt_rxn_in_1 (gt_rxn_in_1),
+    .gt_txp_out_1 (gt_txp_out_1),
+    .gt_txn_out_1 (gt_txn_out_1),
+    .gt_rxp_in_2 (gt_rxp_in_2),
+    .gt_rxn_in_2 (gt_rxn_in_2),
+    .gt_txp_out_2 (gt_txp_out_2),
+    .gt_txn_out_2 (gt_txn_out_2),
+    .gt_rxp_in_3 (gt_rxp_in_3),
+    .gt_rxn_in_3 (gt_rxn_in_3),
+    .gt_txp_out_3 (gt_txp_out_3),
+    .gt_txn_out_3 (gt_txn_out_3),
 
     .tx_clk_out_0 (tx_clk_out_0),
     .rx_core_clk_0 (rx_core_clk_0),
@@ -572,6 +1529,444 @@ module design_1_xxv_ethernet_0_0 (
     .gtpowergood_out_0 (gtpowergood_out_0),
     .txoutclksel_in_0 (txoutclksel_in_0),
     .rxoutclksel_in_0 (rxoutclksel_in_0),
+    .tx_clk_out_1 (tx_clk_out_1),
+    .rx_core_clk_1 (rx_core_clk_1),
+    .rx_clk_out_1 (rx_clk_out_1),
+ 
+
+    .s_axi_aclk_1 (s_axi_aclk_1),
+    .s_axi_aresetn_1 (s_axi_aresetn_1),
+    .s_axi_awaddr_1 (s_axi_awaddr_1),
+    .s_axi_awvalid_1 (s_axi_awvalid_1),
+    .s_axi_awready_1 (s_axi_awready_1),
+    .s_axi_wdata_1 (s_axi_wdata_1),
+    .s_axi_wstrb_1 (s_axi_wstrb_1),
+    .s_axi_wvalid_1 (s_axi_wvalid_1),
+    .s_axi_wready_1 (s_axi_wready_1),
+    .s_axi_bresp_1 (s_axi_bresp_1),
+    .s_axi_bvalid_1 (s_axi_bvalid_1),
+    .s_axi_bready_1 (s_axi_bready_1),
+    .s_axi_araddr_1 (s_axi_araddr_1),
+    .s_axi_arvalid_1 (s_axi_arvalid_1),
+    .s_axi_arready_1 (s_axi_arready_1),
+    .s_axi_rdata_1 (s_axi_rdata_1),
+    .s_axi_rresp_1 (s_axi_rresp_1),
+    .s_axi_rvalid_1 (s_axi_rvalid_1),
+    .s_axi_rready_1 (s_axi_rready_1),
+    .pm_tick_1 (pm_tick_1),
+
+    .rx_reset_1(rx_reset_1),
+    .user_rx_reset_1 (user_rx_reset_1),
+    .rxrecclkout_1 (rxrecclkout_1),
+//// RX User Interface Signals
+    .rx_axis_tvalid_1 (rx_axis_tvalid_1),
+    .rx_axis_tdata_1 (rx_axis_tdata_1),
+    .rx_axis_tlast_1 (rx_axis_tlast_1),
+    .rx_axis_tkeep_1 (rx_axis_tkeep_1),
+    .rx_axis_tuser_1 (rx_axis_tuser_1),
+    .rx_preambleout_1 (rx_preambleout_1),
+
+
+
+//// RX Control Signals
+
+
+
+//// RX Stats Signals
+    .stat_rx_block_lock_1 (stat_rx_block_lock_1),
+    .stat_rx_framing_err_valid_1 (stat_rx_framing_err_valid_1),
+    .stat_rx_framing_err_1 (stat_rx_framing_err_1),
+    .stat_rx_hi_ber_1 (stat_rx_hi_ber_1),
+    .stat_rx_valid_ctrl_code_1 (stat_rx_valid_ctrl_code_1),
+    .stat_rx_bad_code_1 (stat_rx_bad_code_1),
+    .stat_rx_total_packets_1 (stat_rx_total_packets_1),
+    .stat_rx_total_good_packets_1 (stat_rx_total_good_packets_1),
+    .stat_rx_total_bytes_1 (stat_rx_total_bytes_1),
+    .stat_rx_total_good_bytes_1 (stat_rx_total_good_bytes_1),
+    .stat_rx_packet_small_1 (stat_rx_packet_small_1),
+    .stat_rx_jabber_1 (stat_rx_jabber_1),
+    .stat_rx_packet_large_1 (stat_rx_packet_large_1),
+    .stat_rx_oversize_1 (stat_rx_oversize_1),
+    .stat_rx_undersize_1 (stat_rx_undersize_1),
+    .stat_rx_toolong_1 (stat_rx_toolong_1),
+    .stat_rx_fragment_1 (stat_rx_fragment_1),
+    .stat_rx_packet_64_bytes_1 (stat_rx_packet_64_bytes_1),
+    .stat_rx_packet_65_127_bytes_1 (stat_rx_packet_65_127_bytes_1),
+    .stat_rx_packet_128_255_bytes_1 (stat_rx_packet_128_255_bytes_1),
+    .stat_rx_packet_256_511_bytes_1 (stat_rx_packet_256_511_bytes_1),
+    .stat_rx_packet_512_1023_bytes_1 (stat_rx_packet_512_1023_bytes_1),
+    .stat_rx_packet_1024_1518_bytes_1 (stat_rx_packet_1024_1518_bytes_1),
+    .stat_rx_packet_1519_1522_bytes_1 (stat_rx_packet_1519_1522_bytes_1),
+    .stat_rx_packet_1523_1548_bytes_1 (stat_rx_packet_1523_1548_bytes_1),
+    .stat_rx_bad_fcs_1 (stat_rx_bad_fcs_1),
+    .stat_rx_packet_bad_fcs_1 (stat_rx_packet_bad_fcs_1),
+    .stat_rx_stomped_fcs_1 (stat_rx_stomped_fcs_1),
+    .stat_rx_packet_1549_2047_bytes_1 (stat_rx_packet_1549_2047_bytes_1),
+    .stat_rx_packet_2048_4095_bytes_1 (stat_rx_packet_2048_4095_bytes_1),
+    .stat_rx_packet_4096_8191_bytes_1 (stat_rx_packet_4096_8191_bytes_1),
+    .stat_rx_packet_8192_9215_bytes_1 (stat_rx_packet_8192_9215_bytes_1),
+    .stat_rx_unicast_1 (stat_rx_unicast_1),
+    .stat_rx_multicast_1 (stat_rx_multicast_1),
+    .stat_rx_broadcast_1 (stat_rx_broadcast_1),
+    .stat_rx_vlan_1 (stat_rx_vlan_1),
+    .stat_rx_inrangeerr_1 (stat_rx_inrangeerr_1),
+    .stat_rx_bad_preamble_1 (stat_rx_bad_preamble_1),
+    .stat_rx_bad_sfd_1 (stat_rx_bad_sfd_1),
+    .stat_rx_got_signal_os_1 (stat_rx_got_signal_os_1),
+    .stat_rx_test_pattern_mismatch_1 (stat_rx_test_pattern_mismatch_1),
+    .stat_rx_truncated_1 (stat_rx_truncated_1),
+    .stat_rx_local_fault_1 (stat_rx_local_fault_1),
+    .stat_rx_remote_fault_1 (stat_rx_remote_fault_1),
+    .stat_rx_internal_local_fault_1 (stat_rx_internal_local_fault_1),
+    .stat_rx_received_local_fault_1 (stat_rx_received_local_fault_1),
+   .stat_rx_status_1 (stat_rx_status_1),
+
+
+    .tx_reset_1(tx_reset_1),
+    .user_tx_reset_1 (user_tx_reset_1),
+//// TX User Interface Signals
+    .tx_axis_tready_1 (tx_axis_tready_1),
+    .tx_axis_tvalid_1 (tx_axis_tvalid_1),
+    .tx_axis_tdata_1 (tx_axis_tdata_1),
+    .tx_axis_tlast_1 (tx_axis_tlast_1),
+    .tx_axis_tkeep_1 (tx_axis_tkeep_1),
+    .tx_axis_tuser_1 (tx_axis_tuser_1),
+    .tx_unfout_1 (tx_unfout_1),
+    .tx_preamblein_1 (tx_preamblein_1),
+
+//// TX Control Signals
+    .ctl_tx_send_lfi_1 (ctl_tx_send_lfi_1),
+    .ctl_tx_send_rfi_1 (ctl_tx_send_rfi_1),
+    .ctl_tx_send_idle_1 (ctl_tx_send_idle_1),
+
+
+//// TX Stats Signals
+    .stat_tx_total_packets_1 (stat_tx_total_packets_1),
+    .stat_tx_total_bytes_1 (stat_tx_total_bytes_1),
+    .stat_tx_total_good_packets_1 (stat_tx_total_good_packets_1),
+    .stat_tx_total_good_bytes_1 (stat_tx_total_good_bytes_1),
+    .stat_tx_packet_64_bytes_1 (stat_tx_packet_64_bytes_1),
+    .stat_tx_packet_65_127_bytes_1 (stat_tx_packet_65_127_bytes_1),
+    .stat_tx_packet_128_255_bytes_1 (stat_tx_packet_128_255_bytes_1),
+    .stat_tx_packet_256_511_bytes_1 (stat_tx_packet_256_511_bytes_1),
+    .stat_tx_packet_512_1023_bytes_1 (stat_tx_packet_512_1023_bytes_1),
+    .stat_tx_packet_1024_1518_bytes_1 (stat_tx_packet_1024_1518_bytes_1),
+    .stat_tx_packet_1519_1522_bytes_1 (stat_tx_packet_1519_1522_bytes_1),
+    .stat_tx_packet_1523_1548_bytes_1 (stat_tx_packet_1523_1548_bytes_1),
+    .stat_tx_packet_small_1 (stat_tx_packet_small_1),
+    .stat_tx_packet_large_1 (stat_tx_packet_large_1),
+    .stat_tx_packet_1549_2047_bytes_1 (stat_tx_packet_1549_2047_bytes_1),
+    .stat_tx_packet_2048_4095_bytes_1 (stat_tx_packet_2048_4095_bytes_1),
+    .stat_tx_packet_4096_8191_bytes_1 (stat_tx_packet_4096_8191_bytes_1),
+    .stat_tx_packet_8192_9215_bytes_1 (stat_tx_packet_8192_9215_bytes_1),
+    .stat_tx_unicast_1 (stat_tx_unicast_1),
+    .stat_tx_multicast_1 (stat_tx_multicast_1),
+    .stat_tx_broadcast_1 (stat_tx_broadcast_1),
+    .stat_tx_vlan_1 (stat_tx_vlan_1),
+    .stat_tx_bad_fcs_1 (stat_tx_bad_fcs_1),
+    .stat_tx_frame_error_1 (stat_tx_frame_error_1),
+    .stat_tx_local_fault_1 (stat_tx_local_fault_1),
+
+    .user_reg0_1 (user_reg0_1),
+
+
+    .gtwiz_reset_tx_datapath_1 (gtwiz_reset_tx_datapath_1),
+    .gtwiz_reset_rx_datapath_1 (gtwiz_reset_rx_datapath_1),
+    .gtpowergood_out_1 (gtpowergood_out_1),
+    .txoutclksel_in_1 (txoutclksel_in_1),
+    .rxoutclksel_in_1 (rxoutclksel_in_1),
+    .tx_clk_out_2 (tx_clk_out_2),
+    .rx_core_clk_2 (rx_core_clk_2),
+    .rx_clk_out_2 (rx_clk_out_2),
+ 
+
+    .s_axi_aclk_2 (s_axi_aclk_2),
+    .s_axi_aresetn_2 (s_axi_aresetn_2),
+    .s_axi_awaddr_2 (s_axi_awaddr_2),
+    .s_axi_awvalid_2 (s_axi_awvalid_2),
+    .s_axi_awready_2 (s_axi_awready_2),
+    .s_axi_wdata_2 (s_axi_wdata_2),
+    .s_axi_wstrb_2 (s_axi_wstrb_2),
+    .s_axi_wvalid_2 (s_axi_wvalid_2),
+    .s_axi_wready_2 (s_axi_wready_2),
+    .s_axi_bresp_2 (s_axi_bresp_2),
+    .s_axi_bvalid_2 (s_axi_bvalid_2),
+    .s_axi_bready_2 (s_axi_bready_2),
+    .s_axi_araddr_2 (s_axi_araddr_2),
+    .s_axi_arvalid_2 (s_axi_arvalid_2),
+    .s_axi_arready_2 (s_axi_arready_2),
+    .s_axi_rdata_2 (s_axi_rdata_2),
+    .s_axi_rresp_2 (s_axi_rresp_2),
+    .s_axi_rvalid_2 (s_axi_rvalid_2),
+    .s_axi_rready_2 (s_axi_rready_2),
+    .pm_tick_2 (pm_tick_2),
+
+    .rx_reset_2(rx_reset_2),
+    .user_rx_reset_2 (user_rx_reset_2),
+    .rxrecclkout_2 (rxrecclkout_2),
+//// RX User Interface Signals
+    .rx_axis_tvalid_2 (rx_axis_tvalid_2),
+    .rx_axis_tdata_2 (rx_axis_tdata_2),
+    .rx_axis_tlast_2 (rx_axis_tlast_2),
+    .rx_axis_tkeep_2 (rx_axis_tkeep_2),
+    .rx_axis_tuser_2 (rx_axis_tuser_2),
+    .rx_preambleout_2 (rx_preambleout_2),
+
+
+
+//// RX Control Signals
+
+
+
+//// RX Stats Signals
+    .stat_rx_block_lock_2 (stat_rx_block_lock_2),
+    .stat_rx_framing_err_valid_2 (stat_rx_framing_err_valid_2),
+    .stat_rx_framing_err_2 (stat_rx_framing_err_2),
+    .stat_rx_hi_ber_2 (stat_rx_hi_ber_2),
+    .stat_rx_valid_ctrl_code_2 (stat_rx_valid_ctrl_code_2),
+    .stat_rx_bad_code_2 (stat_rx_bad_code_2),
+    .stat_rx_total_packets_2 (stat_rx_total_packets_2),
+    .stat_rx_total_good_packets_2 (stat_rx_total_good_packets_2),
+    .stat_rx_total_bytes_2 (stat_rx_total_bytes_2),
+    .stat_rx_total_good_bytes_2 (stat_rx_total_good_bytes_2),
+    .stat_rx_packet_small_2 (stat_rx_packet_small_2),
+    .stat_rx_jabber_2 (stat_rx_jabber_2),
+    .stat_rx_packet_large_2 (stat_rx_packet_large_2),
+    .stat_rx_oversize_2 (stat_rx_oversize_2),
+    .stat_rx_undersize_2 (stat_rx_undersize_2),
+    .stat_rx_toolong_2 (stat_rx_toolong_2),
+    .stat_rx_fragment_2 (stat_rx_fragment_2),
+    .stat_rx_packet_64_bytes_2 (stat_rx_packet_64_bytes_2),
+    .stat_rx_packet_65_127_bytes_2 (stat_rx_packet_65_127_bytes_2),
+    .stat_rx_packet_128_255_bytes_2 (stat_rx_packet_128_255_bytes_2),
+    .stat_rx_packet_256_511_bytes_2 (stat_rx_packet_256_511_bytes_2),
+    .stat_rx_packet_512_1023_bytes_2 (stat_rx_packet_512_1023_bytes_2),
+    .stat_rx_packet_1024_1518_bytes_2 (stat_rx_packet_1024_1518_bytes_2),
+    .stat_rx_packet_1519_1522_bytes_2 (stat_rx_packet_1519_1522_bytes_2),
+    .stat_rx_packet_1523_1548_bytes_2 (stat_rx_packet_1523_1548_bytes_2),
+    .stat_rx_bad_fcs_2 (stat_rx_bad_fcs_2),
+    .stat_rx_packet_bad_fcs_2 (stat_rx_packet_bad_fcs_2),
+    .stat_rx_stomped_fcs_2 (stat_rx_stomped_fcs_2),
+    .stat_rx_packet_1549_2047_bytes_2 (stat_rx_packet_1549_2047_bytes_2),
+    .stat_rx_packet_2048_4095_bytes_2 (stat_rx_packet_2048_4095_bytes_2),
+    .stat_rx_packet_4096_8191_bytes_2 (stat_rx_packet_4096_8191_bytes_2),
+    .stat_rx_packet_8192_9215_bytes_2 (stat_rx_packet_8192_9215_bytes_2),
+    .stat_rx_unicast_2 (stat_rx_unicast_2),
+    .stat_rx_multicast_2 (stat_rx_multicast_2),
+    .stat_rx_broadcast_2 (stat_rx_broadcast_2),
+    .stat_rx_vlan_2 (stat_rx_vlan_2),
+    .stat_rx_inrangeerr_2 (stat_rx_inrangeerr_2),
+    .stat_rx_bad_preamble_2 (stat_rx_bad_preamble_2),
+    .stat_rx_bad_sfd_2 (stat_rx_bad_sfd_2),
+    .stat_rx_got_signal_os_2 (stat_rx_got_signal_os_2),
+    .stat_rx_test_pattern_mismatch_2 (stat_rx_test_pattern_mismatch_2),
+    .stat_rx_truncated_2 (stat_rx_truncated_2),
+    .stat_rx_local_fault_2 (stat_rx_local_fault_2),
+    .stat_rx_remote_fault_2 (stat_rx_remote_fault_2),
+    .stat_rx_internal_local_fault_2 (stat_rx_internal_local_fault_2),
+    .stat_rx_received_local_fault_2 (stat_rx_received_local_fault_2),
+   .stat_rx_status_2 (stat_rx_status_2),
+
+
+    .tx_reset_2(tx_reset_2),
+    .user_tx_reset_2 (user_tx_reset_2),
+//// TX User Interface Signals
+    .tx_axis_tready_2 (tx_axis_tready_2),
+    .tx_axis_tvalid_2 (tx_axis_tvalid_2),
+    .tx_axis_tdata_2 (tx_axis_tdata_2),
+    .tx_axis_tlast_2 (tx_axis_tlast_2),
+    .tx_axis_tkeep_2 (tx_axis_tkeep_2),
+    .tx_axis_tuser_2 (tx_axis_tuser_2),
+    .tx_unfout_2 (tx_unfout_2),
+    .tx_preamblein_2 (tx_preamblein_2),
+
+//// TX Control Signals
+    .ctl_tx_send_lfi_2 (ctl_tx_send_lfi_2),
+    .ctl_tx_send_rfi_2 (ctl_tx_send_rfi_2),
+    .ctl_tx_send_idle_2 (ctl_tx_send_idle_2),
+
+
+//// TX Stats Signals
+    .stat_tx_total_packets_2 (stat_tx_total_packets_2),
+    .stat_tx_total_bytes_2 (stat_tx_total_bytes_2),
+    .stat_tx_total_good_packets_2 (stat_tx_total_good_packets_2),
+    .stat_tx_total_good_bytes_2 (stat_tx_total_good_bytes_2),
+    .stat_tx_packet_64_bytes_2 (stat_tx_packet_64_bytes_2),
+    .stat_tx_packet_65_127_bytes_2 (stat_tx_packet_65_127_bytes_2),
+    .stat_tx_packet_128_255_bytes_2 (stat_tx_packet_128_255_bytes_2),
+    .stat_tx_packet_256_511_bytes_2 (stat_tx_packet_256_511_bytes_2),
+    .stat_tx_packet_512_1023_bytes_2 (stat_tx_packet_512_1023_bytes_2),
+    .stat_tx_packet_1024_1518_bytes_2 (stat_tx_packet_1024_1518_bytes_2),
+    .stat_tx_packet_1519_1522_bytes_2 (stat_tx_packet_1519_1522_bytes_2),
+    .stat_tx_packet_1523_1548_bytes_2 (stat_tx_packet_1523_1548_bytes_2),
+    .stat_tx_packet_small_2 (stat_tx_packet_small_2),
+    .stat_tx_packet_large_2 (stat_tx_packet_large_2),
+    .stat_tx_packet_1549_2047_bytes_2 (stat_tx_packet_1549_2047_bytes_2),
+    .stat_tx_packet_2048_4095_bytes_2 (stat_tx_packet_2048_4095_bytes_2),
+    .stat_tx_packet_4096_8191_bytes_2 (stat_tx_packet_4096_8191_bytes_2),
+    .stat_tx_packet_8192_9215_bytes_2 (stat_tx_packet_8192_9215_bytes_2),
+    .stat_tx_unicast_2 (stat_tx_unicast_2),
+    .stat_tx_multicast_2 (stat_tx_multicast_2),
+    .stat_tx_broadcast_2 (stat_tx_broadcast_2),
+    .stat_tx_vlan_2 (stat_tx_vlan_2),
+    .stat_tx_bad_fcs_2 (stat_tx_bad_fcs_2),
+    .stat_tx_frame_error_2 (stat_tx_frame_error_2),
+    .stat_tx_local_fault_2 (stat_tx_local_fault_2),
+
+    .user_reg0_2 (user_reg0_2),
+
+
+    .gtwiz_reset_tx_datapath_2 (gtwiz_reset_tx_datapath_2),
+    .gtwiz_reset_rx_datapath_2 (gtwiz_reset_rx_datapath_2),
+    .gtpowergood_out_2 (gtpowergood_out_2),
+    .txoutclksel_in_2 (txoutclksel_in_2),
+    .rxoutclksel_in_2 (rxoutclksel_in_2),
+    .tx_clk_out_3 (tx_clk_out_3),
+    .rx_core_clk_3 (rx_core_clk_3),
+    .rx_clk_out_3 (rx_clk_out_3),
+ 
+
+    .s_axi_aclk_3 (s_axi_aclk_3),
+    .s_axi_aresetn_3 (s_axi_aresetn_3),
+    .s_axi_awaddr_3 (s_axi_awaddr_3),
+    .s_axi_awvalid_3 (s_axi_awvalid_3),
+    .s_axi_awready_3 (s_axi_awready_3),
+    .s_axi_wdata_3 (s_axi_wdata_3),
+    .s_axi_wstrb_3 (s_axi_wstrb_3),
+    .s_axi_wvalid_3 (s_axi_wvalid_3),
+    .s_axi_wready_3 (s_axi_wready_3),
+    .s_axi_bresp_3 (s_axi_bresp_3),
+    .s_axi_bvalid_3 (s_axi_bvalid_3),
+    .s_axi_bready_3 (s_axi_bready_3),
+    .s_axi_araddr_3 (s_axi_araddr_3),
+    .s_axi_arvalid_3 (s_axi_arvalid_3),
+    .s_axi_arready_3 (s_axi_arready_3),
+    .s_axi_rdata_3 (s_axi_rdata_3),
+    .s_axi_rresp_3 (s_axi_rresp_3),
+    .s_axi_rvalid_3 (s_axi_rvalid_3),
+    .s_axi_rready_3 (s_axi_rready_3),
+    .pm_tick_3 (pm_tick_3),
+
+    .rx_reset_3(rx_reset_3),
+    .user_rx_reset_3 (user_rx_reset_3),
+    .rxrecclkout_3 (rxrecclkout_3),
+//// RX User Interface Signals
+    .rx_axis_tvalid_3 (rx_axis_tvalid_3),
+    .rx_axis_tdata_3 (rx_axis_tdata_3),
+    .rx_axis_tlast_3 (rx_axis_tlast_3),
+    .rx_axis_tkeep_3 (rx_axis_tkeep_3),
+    .rx_axis_tuser_3 (rx_axis_tuser_3),
+    .rx_preambleout_3 (rx_preambleout_3),
+
+
+
+//// RX Control Signals
+
+
+
+//// RX Stats Signals
+    .stat_rx_block_lock_3 (stat_rx_block_lock_3),
+    .stat_rx_framing_err_valid_3 (stat_rx_framing_err_valid_3),
+    .stat_rx_framing_err_3 (stat_rx_framing_err_3),
+    .stat_rx_hi_ber_3 (stat_rx_hi_ber_3),
+    .stat_rx_valid_ctrl_code_3 (stat_rx_valid_ctrl_code_3),
+    .stat_rx_bad_code_3 (stat_rx_bad_code_3),
+    .stat_rx_total_packets_3 (stat_rx_total_packets_3),
+    .stat_rx_total_good_packets_3 (stat_rx_total_good_packets_3),
+    .stat_rx_total_bytes_3 (stat_rx_total_bytes_3),
+    .stat_rx_total_good_bytes_3 (stat_rx_total_good_bytes_3),
+    .stat_rx_packet_small_3 (stat_rx_packet_small_3),
+    .stat_rx_jabber_3 (stat_rx_jabber_3),
+    .stat_rx_packet_large_3 (stat_rx_packet_large_3),
+    .stat_rx_oversize_3 (stat_rx_oversize_3),
+    .stat_rx_undersize_3 (stat_rx_undersize_3),
+    .stat_rx_toolong_3 (stat_rx_toolong_3),
+    .stat_rx_fragment_3 (stat_rx_fragment_3),
+    .stat_rx_packet_64_bytes_3 (stat_rx_packet_64_bytes_3),
+    .stat_rx_packet_65_127_bytes_3 (stat_rx_packet_65_127_bytes_3),
+    .stat_rx_packet_128_255_bytes_3 (stat_rx_packet_128_255_bytes_3),
+    .stat_rx_packet_256_511_bytes_3 (stat_rx_packet_256_511_bytes_3),
+    .stat_rx_packet_512_1023_bytes_3 (stat_rx_packet_512_1023_bytes_3),
+    .stat_rx_packet_1024_1518_bytes_3 (stat_rx_packet_1024_1518_bytes_3),
+    .stat_rx_packet_1519_1522_bytes_3 (stat_rx_packet_1519_1522_bytes_3),
+    .stat_rx_packet_1523_1548_bytes_3 (stat_rx_packet_1523_1548_bytes_3),
+    .stat_rx_bad_fcs_3 (stat_rx_bad_fcs_3),
+    .stat_rx_packet_bad_fcs_3 (stat_rx_packet_bad_fcs_3),
+    .stat_rx_stomped_fcs_3 (stat_rx_stomped_fcs_3),
+    .stat_rx_packet_1549_2047_bytes_3 (stat_rx_packet_1549_2047_bytes_3),
+    .stat_rx_packet_2048_4095_bytes_3 (stat_rx_packet_2048_4095_bytes_3),
+    .stat_rx_packet_4096_8191_bytes_3 (stat_rx_packet_4096_8191_bytes_3),
+    .stat_rx_packet_8192_9215_bytes_3 (stat_rx_packet_8192_9215_bytes_3),
+    .stat_rx_unicast_3 (stat_rx_unicast_3),
+    .stat_rx_multicast_3 (stat_rx_multicast_3),
+    .stat_rx_broadcast_3 (stat_rx_broadcast_3),
+    .stat_rx_vlan_3 (stat_rx_vlan_3),
+    .stat_rx_inrangeerr_3 (stat_rx_inrangeerr_3),
+    .stat_rx_bad_preamble_3 (stat_rx_bad_preamble_3),
+    .stat_rx_bad_sfd_3 (stat_rx_bad_sfd_3),
+    .stat_rx_got_signal_os_3 (stat_rx_got_signal_os_3),
+    .stat_rx_test_pattern_mismatch_3 (stat_rx_test_pattern_mismatch_3),
+    .stat_rx_truncated_3 (stat_rx_truncated_3),
+    .stat_rx_local_fault_3 (stat_rx_local_fault_3),
+    .stat_rx_remote_fault_3 (stat_rx_remote_fault_3),
+    .stat_rx_internal_local_fault_3 (stat_rx_internal_local_fault_3),
+    .stat_rx_received_local_fault_3 (stat_rx_received_local_fault_3),
+   .stat_rx_status_3 (stat_rx_status_3),
+
+
+    .tx_reset_3(tx_reset_3),
+    .user_tx_reset_3 (user_tx_reset_3),
+//// TX User Interface Signals
+    .tx_axis_tready_3 (tx_axis_tready_3),
+    .tx_axis_tvalid_3 (tx_axis_tvalid_3),
+    .tx_axis_tdata_3 (tx_axis_tdata_3),
+    .tx_axis_tlast_3 (tx_axis_tlast_3),
+    .tx_axis_tkeep_3 (tx_axis_tkeep_3),
+    .tx_axis_tuser_3 (tx_axis_tuser_3),
+    .tx_unfout_3 (tx_unfout_3),
+    .tx_preamblein_3 (tx_preamblein_3),
+
+//// TX Control Signals
+    .ctl_tx_send_lfi_3 (ctl_tx_send_lfi_3),
+    .ctl_tx_send_rfi_3 (ctl_tx_send_rfi_3),
+    .ctl_tx_send_idle_3 (ctl_tx_send_idle_3),
+
+
+//// TX Stats Signals
+    .stat_tx_total_packets_3 (stat_tx_total_packets_3),
+    .stat_tx_total_bytes_3 (stat_tx_total_bytes_3),
+    .stat_tx_total_good_packets_3 (stat_tx_total_good_packets_3),
+    .stat_tx_total_good_bytes_3 (stat_tx_total_good_bytes_3),
+    .stat_tx_packet_64_bytes_3 (stat_tx_packet_64_bytes_3),
+    .stat_tx_packet_65_127_bytes_3 (stat_tx_packet_65_127_bytes_3),
+    .stat_tx_packet_128_255_bytes_3 (stat_tx_packet_128_255_bytes_3),
+    .stat_tx_packet_256_511_bytes_3 (stat_tx_packet_256_511_bytes_3),
+    .stat_tx_packet_512_1023_bytes_3 (stat_tx_packet_512_1023_bytes_3),
+    .stat_tx_packet_1024_1518_bytes_3 (stat_tx_packet_1024_1518_bytes_3),
+    .stat_tx_packet_1519_1522_bytes_3 (stat_tx_packet_1519_1522_bytes_3),
+    .stat_tx_packet_1523_1548_bytes_3 (stat_tx_packet_1523_1548_bytes_3),
+    .stat_tx_packet_small_3 (stat_tx_packet_small_3),
+    .stat_tx_packet_large_3 (stat_tx_packet_large_3),
+    .stat_tx_packet_1549_2047_bytes_3 (stat_tx_packet_1549_2047_bytes_3),
+    .stat_tx_packet_2048_4095_bytes_3 (stat_tx_packet_2048_4095_bytes_3),
+    .stat_tx_packet_4096_8191_bytes_3 (stat_tx_packet_4096_8191_bytes_3),
+    .stat_tx_packet_8192_9215_bytes_3 (stat_tx_packet_8192_9215_bytes_3),
+    .stat_tx_unicast_3 (stat_tx_unicast_3),
+    .stat_tx_multicast_3 (stat_tx_multicast_3),
+    .stat_tx_broadcast_3 (stat_tx_broadcast_3),
+    .stat_tx_vlan_3 (stat_tx_vlan_3),
+    .stat_tx_bad_fcs_3 (stat_tx_bad_fcs_3),
+    .stat_tx_frame_error_3 (stat_tx_frame_error_3),
+    .stat_tx_local_fault_3 (stat_tx_local_fault_3),
+
+    .user_reg0_3 (user_reg0_3),
+
+
+    .gtwiz_reset_tx_datapath_3 (gtwiz_reset_tx_datapath_3),
+    .gtwiz_reset_rx_datapath_3 (gtwiz_reset_rx_datapath_3),
+    .gtpowergood_out_3 (gtpowergood_out_3),
+    .txoutclksel_in_3 (txoutclksel_in_3),
+    .rxoutclksel_in_3 (rxoutclksel_in_3),
     .gt_refclk_p (gt_refclk_p),
     .gt_refclk_n (gt_refclk_n),
     .gt_refclk_out (gt_refclk_out),

@@ -63,7 +63,7 @@ create_clock -period 3.2 [get_ports txusrclk_in[0]]
 create_clock -period 6.4 [get_ports txusrclk2_in[0]]
 
 # TXOUTCLK constraint, required in OOC flows when reference clock input port is external to the IP instance
-create_clock -period 3.2 [get_pins -filter {REF_PIN_NAME=~*TXOUTCLK} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[26].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]]
+create_clock -period 3.2 [get_pins -filter {REF_PIN_NAME=~*TXOUTCLK} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[25].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]]
 
 # Internal RX user clock constraint (will be overridden by required reference clock constraint propagated through CHANNEL primitive in context)
 create_clock -period 3.2 [get_ports rxusrclk_in[0]]
@@ -72,7 +72,7 @@ create_clock -period 3.2 [get_ports rxusrclk_in[0]]
 create_clock -period 6.4 [get_ports rxusrclk2_in[0]]
 
 # RXOUTCLK constraint, required in OOC flows when reference clock input port is external to the IP instance
-create_clock -period 3.2 [get_pins -filter {REF_PIN_NAME=~*RXOUTCLK} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[26].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]]
+create_clock -period 3.2 [get_pins -filter {REF_PIN_NAME=~*RXOUTCLK} -of_objects [get_cells -hierarchical -filter {NAME =~ *gen_channel_container[25].*gen_gthe4_channel_inst[0].GTHE4_CHANNEL_PRIM_INST}]]
 
 # DRP clock constraint for CHANNEL primitive
 create_clock -period 10.0 [get_ports drpclk_in[0]]

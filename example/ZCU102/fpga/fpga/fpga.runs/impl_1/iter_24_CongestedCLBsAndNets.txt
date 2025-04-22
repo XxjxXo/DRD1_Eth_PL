@@ -1,0 +1,17 @@
+List of CLB Tiles
+CLEM_X53Y123
+CLEL_R_X53Y123
+CLEM_X52Y137
+CLEL_R_X52Y137
+CLEM_X52Y337
+CLEL_R_X52Y337
+CLEL_R_X48Y230
+CLEM_X37Y151
+CLEL_R_X26Y342
+
+List of Congested Nets
+design_1_inst/design_1_i/hier_2/axis_data_fifo_rx/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/wrp_inst/Q[13]
+design_1_inst/design_1_i/hier_2/axis_data_fifo_rx/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/wrp_inst/Q[14]
+design_1_inst/design_1_i/xxv_ethernet_0/inst/i_design_1_xxv_ethernet_0_0_top_2/i_design_1_xxv_ethernet_0_0_axi_if_top/i_pif_registers/p_0_in[9]
+design_1_inst/design_1_i/xxv_ethernet_0/inst/i_design_1_xxv_ethernet_0_0_top_2/i_design_1_xxv_ethernet_0_0_axi_if_top/i_pif_registers/p_0_in[7]
+
