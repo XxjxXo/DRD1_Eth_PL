@@ -2,7 +2,7 @@
 // Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-// Date        : Thu Apr 17 12:45:02 2025
+// Date        : Tue Apr 22 14:24:44 2025
 // Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 // Command     : write_verilog -force -mode synth_stub
 //               /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_xxv_ethernet_0_0/design_1_xxv_ethernet_0_0_stub.v

@@ -80,4 +80,7 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_ax
 # IP: bd/design_1/ip/design_1_axis_data_fifo_rx_2/design_1_axis_data_fifo_rx_2.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_axis_data_fifo_rx_2 || ORIG_REF_NAME==design_1_axis_data_fifo_rx_2} -quiet] -quiet
 
+# IP: bd/design_1/ip/design_1_vio_reset_0/design_1_vio_reset_0.xci
+set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==design_1_vio_reset_0 || ORIG_REF_NAME==design_1_vio_reset_0} -quiet] -quiet
+
 # XDC: /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/design_1_ooc.xdc

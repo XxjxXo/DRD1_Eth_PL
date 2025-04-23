@@ -2,10 +2,10 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
--- Date        : Tue Apr 15 13:10:01 2025
+-- Date        : Tue Apr 22 14:22:38 2025
 -- Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
--- Command     : write_vhdl -force -mode funcsim -rename_top design_1_axis_data_fifo_0_1 -prefix
---               design_1_axis_data_fifo_0_1_ design_1_axis_data_fifo_0_1_sim_netlist.vhdl
+-- Command     : write_vhdl -force -mode funcsim
+--               /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_1/design_1_axis_data_fifo_0_1_sim_netlist.vhdl
 -- Design      : design_1_axis_data_fifo_0_1
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -26,6 +26,8 @@ entity design_1_axis_data_fifo_0_1_xpm_cdc_gray is
   attribute DEST_SYNC_FF of design_1_axis_data_fifo_0_1_xpm_cdc_gray : entity is 3;
   attribute INIT_SYNC_FF : integer;
   attribute INIT_SYNC_FF of design_1_axis_data_fifo_0_1_xpm_cdc_gray : entity is 1;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_cdc_gray : entity is "xpm_cdc_gray";
   attribute REG_OUTPUT : integer;
   attribute REG_OUTPUT of design_1_axis_data_fifo_0_1_xpm_cdc_gray : entity is 0;
   attribute SIM_ASSERT_CHK : integer;
@@ -4377,6 +4379,8 @@ entity design_1_axis_data_fifo_0_1_xpm_cdc_sync_rst is
   attribute INIT of design_1_axis_data_fifo_0_1_xpm_cdc_sync_rst : entity is "0";
   attribute INIT_SYNC_FF : integer;
   attribute INIT_SYNC_FF of design_1_axis_data_fifo_0_1_xpm_cdc_sync_rst : entity is 1;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_cdc_sync_rst : entity is "xpm_cdc_sync_rst";
   attribute SIM_ASSERT_CHK : integer;
   attribute SIM_ASSERT_CHK of design_1_axis_data_fifo_0_1_xpm_cdc_sync_rst : entity is 0;
   attribute VERSION : integer;
@@ -4631,6 +4635,8 @@ entity design_1_axis_data_fifo_0_1_xpm_counter_updn is
     SR : in STD_LOGIC_VECTOR ( 0 to 0 );
     rd_clk : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_counter_updn : entity is "xpm_counter_updn";
 end design_1_axis_data_fifo_0_1_xpm_counter_updn;
 
 architecture STRUCTURE of design_1_axis_data_fifo_0_1_xpm_counter_updn is
@@ -7086,6 +7092,8 @@ entity design_1_axis_data_fifo_0_1_xpm_fifo_reg_bit is
     wr_en : in STD_LOGIC;
     \count_value_i_reg[2]\ : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_fifo_reg_bit : entity is "xpm_fifo_reg_bit";
 end design_1_axis_data_fifo_0_1_xpm_fifo_reg_bit;
 
 architecture STRUCTURE of design_1_axis_data_fifo_0_1_xpm_fifo_reg_bit is
@@ -7136,6 +7144,8 @@ entity design_1_axis_data_fifo_0_1_xpm_fifo_reg_vec is
     D : in STD_LOGIC_VECTOR ( 14 downto 0 );
     wr_clk : in STD_LOGIC
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_fifo_reg_vec : entity is "xpm_fifo_reg_vec";
 end design_1_axis_data_fifo_0_1_xpm_fifo_reg_vec;
 
 architecture STRUCTURE of design_1_axis_data_fifo_0_1_xpm_fifo_reg_vec is
@@ -7754,6 +7764,8 @@ entity design_1_axis_data_fifo_0_1_xpm_memory_base is
   attribute MESSAGE_CONTROL of design_1_axis_data_fifo_0_1_xpm_memory_base : entity is 0;
   attribute NUM_CHAR_LOC : integer;
   attribute NUM_CHAR_LOC of design_1_axis_data_fifo_0_1_xpm_memory_base : entity is 0;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_memory_base : entity is "xpm_memory_base";
   attribute P_ECC_MODE : integer;
   attribute P_ECC_MODE of design_1_axis_data_fifo_0_1_xpm_memory_base : entity is 0;
   attribute P_ENABLE_BYTE_WRITE_A : integer;
@@ -35382,6 +35394,8 @@ entity design_1_axis_data_fifo_0_1_xpm_fifo_rst is
     ram_empty_i : in STD_LOGIC;
     \count_value_i_reg[7]\ : in STD_LOGIC_VECTOR ( 0 to 0 )
   );
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_fifo_rst : entity is "xpm_fifo_rst";
 end design_1_axis_data_fifo_0_1_xpm_fifo_rst;
 
 architecture STRUCTURE of design_1_axis_data_fifo_0_1_xpm_fifo_rst is
@@ -35955,6 +35969,8 @@ entity design_1_axis_data_fifo_0_1_xpm_fifo_base is
   attribute FULL_RESET_VALUE of design_1_axis_data_fifo_0_1_xpm_fifo_base : entity is 1;
   attribute FULL_RST_VAL : string;
   attribute FULL_RST_VAL of design_1_axis_data_fifo_0_1_xpm_fifo_base : entity is "1'b1";
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_fifo_base : entity is "xpm_fifo_base";
   attribute PE_THRESH_ADJ : integer;
   attribute PE_THRESH_ADJ of design_1_axis_data_fifo_0_1_xpm_fifo_base : entity is 3;
   attribute PE_THRESH_MAX : integer;
@@ -36931,6 +36947,8 @@ entity design_1_axis_data_fifo_0_1_xpm_fifo_axis is
   attribute FIFO_MEMORY_TYPE of design_1_axis_data_fifo_0_1_xpm_fifo_axis : entity is "auto";
   attribute LOG_DEPTH_AXIS : integer;
   attribute LOG_DEPTH_AXIS of design_1_axis_data_fifo_0_1_xpm_fifo_axis : entity is 15;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_xpm_fifo_axis : entity is "xpm_fifo_axis";
   attribute PACKET_FIFO : string;
   attribute PACKET_FIFO of design_1_axis_data_fifo_0_1_xpm_fifo_axis : entity is "false";
   attribute PKT_SIZE_LT8 : string;
@@ -37402,6 +37420,8 @@ entity design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top is
   attribute LP_USE_ADV_FEATURES of design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top : entity is 825241648;
   attribute LP_WR_DATA_COUNT_WIDTH : integer;
   attribute LP_WR_DATA_COUNT_WIDTH of design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top : entity is 16;
+  attribute ORIG_REF_NAME : string;
+  attribute ORIG_REF_NAME of design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top : entity is "axis_data_fifo_v2_0_13_top";
 end design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top;
 
 architecture STRUCTURE of design_1_axis_data_fifo_0_1_axis_data_fifo_v2_0_13_top is

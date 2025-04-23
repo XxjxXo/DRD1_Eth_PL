@@ -56,9 +56,13 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "eth_xcvr_gt_full_synth_1" START { ROLLUP_AUTO }
+set_param power.BramSDPPropagationFix 1
+set_param power.enableCarry8RouteBelPower 1
+set_param power.enableUnconnectedCarry8PinPower 1
 set_param tcl.collectionResultDisplayLimit 0
 set_param chipscope.maxJobs 4
 set_param xicom.use_bs_reader 1
+set_param power.enableLutRouteBelPower 1
 set_msg_config  -id {IP_Flow 19-4965}  -new_severity {WARNING} 
 set_msg_config  -id {Synth 8-256}  -suppress 
 set_msg_config  -id {Synth 8-113}  -suppress 

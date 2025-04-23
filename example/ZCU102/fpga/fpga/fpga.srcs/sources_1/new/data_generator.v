@@ -22,7 +22,8 @@ module data_generator #
     output wire                   m_axis_tvalid,
     input  wire                   m_axis_tready,
     output wire                   m_axis_tlast,
-    output wire [USER_WIDTH-1:0]  m_axis_tuser
+    output wire [USER_WIDTH-1:0]  m_axis_tuser,
+    input wire [9:0] package_length
     
  );
  //-------------------------------------------------------------------------------------DEBUG
@@ -102,7 +103,7 @@ always @(posedge clk or posedge rst) begin
         tvalid_reg <= 1'b1;
         tuser_reg  <= {USER_WIDTH{1'b0}};
         
-        if (bytes_in_data_count_reg >= (DATA_COUNT-1)) begin
+        if (bytes_in_data_count_reg >= (package_length-1)) begin
             tlast_reg  <= 1'b1;
             bytes_in_data_count_reg <= 0;
         end else begin 

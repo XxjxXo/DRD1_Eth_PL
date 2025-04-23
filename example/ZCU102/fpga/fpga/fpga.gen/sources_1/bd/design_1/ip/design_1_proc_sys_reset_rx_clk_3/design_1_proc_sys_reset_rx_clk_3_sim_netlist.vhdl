@@ -2,11 +2,11 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
--- Date        : Tue Apr 15 13:09:12 2025
+-- Date        : Tue Apr 22 14:22:31 2025
 -- Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 -- Command     : write_vhdl -force -mode funcsim -rename_top design_1_proc_sys_reset_rx_clk_3 -prefix
---               design_1_proc_sys_reset_rx_clk_3_ design_1_proc_sys_reset_rx_clk_0_sim_netlist.vhdl
--- Design      : design_1_proc_sys_reset_rx_clk_0
+--               design_1_proc_sys_reset_rx_clk_3_ design_1_proc_sys_reset_0_1_sim_netlist.vhdl
+-- Design      : design_1_proc_sys_reset_0_1
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
 -- Device      : xczu9eg-ffvc900-1-e
@@ -1062,7 +1062,7 @@ entity design_1_proc_sys_reset_rx_clk_3 is
   attribute NotValidForBitStream : boolean;
   attribute NotValidForBitStream of design_1_proc_sys_reset_rx_clk_3 : entity is true;
   attribute CHECK_LICENSE_TYPE : string;
-  attribute CHECK_LICENSE_TYPE of design_1_proc_sys_reset_rx_clk_3 : entity is "design_1_proc_sys_reset_rx_clk_0,proc_sys_reset,{}";
+  attribute CHECK_LICENSE_TYPE of design_1_proc_sys_reset_rx_clk_3 : entity is "design_1_proc_sys_reset_0_1,proc_sys_reset,{}";
   attribute downgradeipidentifiedwarnings : string;
   attribute downgradeipidentifiedwarnings of design_1_proc_sys_reset_rx_clk_3 : entity is "yes";
   attribute x_core_info : string;
@@ -1099,7 +1099,7 @@ architecture STRUCTURE of design_1_proc_sys_reset_rx_clk_3 is
   attribute x_interface_info of mb_reset : signal is "xilinx.com:signal:reset:1.0 mb_rst RST";
   attribute x_interface_parameter of mb_reset : signal is "XIL_INTERFACENAME mb_rst, POLARITY ACTIVE_HIGH, TYPE PROCESSOR, INSERT_VIP 0";
   attribute x_interface_info of slowest_sync_clk : signal is "xilinx.com:signal:clock:1.0 clock CLK";
-  attribute x_interface_parameter of slowest_sync_clk : signal is "XIL_INTERFACENAME clock, ASSOCIATED_RESET mb_reset:bus_struct_reset:interconnect_aresetn:peripheral_aresetn:peripheral_reset, FREQ_HZ 156250000, FREQ_TOLERANCE_HZ 0, PHASE 0, CLK_DOMAIN design_1_xxv_ethernet_0_0_gt_refclk_out, INSERT_VIP 0";
+  attribute x_interface_parameter of slowest_sync_clk : signal is "XIL_INTERFACENAME clock, ASSOCIATED_RESET mb_reset:bus_struct_reset:interconnect_aresetn:peripheral_aresetn:peripheral_reset, FREQ_HZ 156250000, FREQ_TOLERANCE_HZ 0, PHASE 0, CLK_DOMAIN design_1_xxv_ethernet_0_0_rx_clk_out_0, INSERT_VIP 0";
   attribute x_interface_info of bus_struct_reset : signal is "xilinx.com:signal:reset:1.0 bus_struct_reset RST";
   attribute x_interface_parameter of bus_struct_reset : signal is "XIL_INTERFACENAME bus_struct_reset, POLARITY ACTIVE_HIGH, TYPE INTERCONNECT, INSERT_VIP 0";
   attribute x_interface_info of interconnect_aresetn : signal is "xilinx.com:signal:reset:1.0 interconnect_low_rst RST";

@@ -60,7 +60,9 @@ module fpga_core
     output wire        tx_axis_tlast,
     input  wire        tx_axis_tready,
     output wire        tx_axis_tuser,
-    output wire        tx_axis_tvalid
+    output wire        tx_axis_tvalid,
+    
+    input wire  [9:0]  package_length
 );
 
 // AXI between MAC and Ethernet modules
@@ -596,6 +598,7 @@ data_generator_inst (
     .debug_rst(debug_rst),
     .clk(clk),
     .rst(rst),
+    .package_length(package_length),
     .m_axis_tdata(tx_data_gen_axis_tdata),
     .m_axis_tkeep(tx_data_gen_axis_tkeep),
     .m_axis_tvalid(tx_data_gen_axis_tvalid),
@@ -614,19 +617,11 @@ wire [1-1:0]  tx_data_gen_axis_tuser;
 wire clk_db;
 //-------------------------------------------------------------------------------------DEBUG
 wire        debug_rst;
-(* MARK_DEBUG = "TRUE" *) wire [64-1:0] db_fifo_tdata_o;
-(* MARK_DEBUG = "TRUE" *) wire [8-1:0]  db_fifo_tkeep_o;
-(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tvalid_o;
-(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tready_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_fifo_tlast_o;
-(* MARK_DEBUG = "TRUE" *) wire [1-1:0]  db_fifo_tuser_o;
+(* MARK_DEBUG = "TRUE" *) wire          db_eth2axis_tvalid_i;
+(* MARK_DEBUG = "TRUE" *) wire          db_eth2axis_tvalid_o;
 
-assign db_fifo_tdata_o = tx_fifo_udp_payload_axis_tdata;
-assign db_fifo_tkeep_o = tx_fifo_udp_payload_axis_tkeep;
-assign db_fifo_tvalid_o = tx_fifo_udp_payload_axis_tvalid;
-assign db_fifo_tready_i = tx_fifo_udp_payload_axis_tready;
-assign db_fifo_tlast_o = tx_fifo_udp_payload_axis_tlast;
-assign db_fifo_tuser_o = tx_fifo_udp_payload_axis_tuser;
+assign db_eth2axis_tvalid_i = tx_eth_payload_axis_tvalid;
+assign db_eth2axis_tvalid_o = tx_axis_tvalid;
  //------------------------------------------------------------------------------------------
 endmodule
 

@@ -309,6 +309,18 @@ eth_arb_mux_inst (
     .m_eth_payload_axis_tuser(m_eth_payload_axis_tuser)
 );
 
+//-------------------------------------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire          db_etharbmux_tvalid_i;
+(* MARK_DEBUG = "TRUE" *) wire          db_etharbmux_tvalid_o;
+(* MARK_DEBUG = "TRUE" *) wire          db_etharbmux_ready_i;
+(* MARK_DEBUG = "TRUE" *) wire          db_etharbmux_ready_o;
+
+
+assign db_etharbmux_tvalid_i = ip_tx_eth_payload_axis_tvalid;
+assign db_etharbmux_tvalid_o = m_eth_payload_axis_tvalid;
+assign db_etharbmux_ready_i = m_eth_payload_axis_tready;
+assign db_etharbmux_ready_o = ip_tx_eth_payload_axis_tready;
+ //------------------------------------------------------------------------------------------
 /*
  * IP module
  */

@@ -2,7 +2,7 @@
 //Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-//Date        : Thu Apr 17 12:41:56 2025
+//Date        : Tue Apr 22 14:18:14 2025
 //Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=26,numReposBlks=22,numNonXlnxBlks=0,numHierBlks=4,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=27,numReposBlks=23,numNonXlnxBlks=0,numHierBlks=4,maxHierDepth=1,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
 module design_1
    (M_AXIS_0_tdata,
     M_AXIS_0_tkeep,
@@ -78,7 +78,8 @@ module design_1
     gt_tx_gt_port_3_p,
     pl_clk0_0,
     pl_clk1_0,
-    probe_out0_0);
+    probe_out0_0,
+    probe_out0_1);
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 M_AXIS_0 TDATA" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME M_AXIS_0, FREQ_HZ 156250000, HAS_TKEEP 1, HAS_TLAST 1, HAS_TREADY 1, HAS_TSTRB 0, INSERT_VIP 0, LAYERED_METADATA undef, PHASE 0, TDATA_NUM_BYTES 8, TDEST_WIDTH 0, TID_WIDTH 0, TUSER_WIDTH 1" *) output [63:0]M_AXIS_0_tdata;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 M_AXIS_0 TKEEP" *) output [7:0]M_AXIS_0_tkeep;
   (* X_INTERFACE_INFO = "xilinx.com:interface:axis:1.0 M_AXIS_0 TLAST" *) output M_AXIS_0_tlast;
@@ -146,6 +147,7 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.PL_CLK0_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.PL_CLK0_0, CLK_DOMAIN design_1_zynq_ultra_ps_e_0_0_pl_clk0, FREQ_HZ 124998749, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output pl_clk0_0;
   (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.PL_CLK1_0 CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.PL_CLK1_0, CLK_DOMAIN design_1_zynq_ultra_ps_e_0_0_pl_clk1, FREQ_HZ 299997009, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output pl_clk1_0;
   output [0:0]probe_out0_0;
+  output [9:0]probe_out0_1;
 
   wire [63:0]S_AXIS_0_0_1_TDATA;
   wire [7:0]S_AXIS_0_0_1_TKEEP;
@@ -303,6 +305,7 @@ module design_1
   wire smartconnect_0_M03_AXI_WVALID;
   wire [0:0]util_vector_logic_0_Res;
   wire [0:0]vio_0_probe_out0;
+  wire [9:0]vio_length_probe_out0;
   wire [2:0]xlconstant_0_dout;
   wire [55:0]xlconstant_1_dout;
   wire [63:0]xxv_ethernet_0_axis_rx_0_TDATA;
@@ -445,6 +448,7 @@ module design_1
   assign pl_clk0_0 = zynq_ultra_ps_e_0_pl_clk0;
   assign pl_clk1_0 = zynq_ultra_ps_e_0_pl_clk1;
   assign probe_out0_0[0] = vio_0_probe_out0;
+  assign probe_out0_1[9:0] = vio_length_probe_out0;
   hier_0_imp_MHUNTD hier_0
        (.M_AXIS_0_tdata(axis_data_fifo_rx_M_AXIS_TDATA),
         .M_AXIS_0_tkeep(axis_data_fifo_rx_M_AXIS_TKEEP),
@@ -688,6 +692,9 @@ module design_1
   design_1_util_vector_logic_0_0 util_vector_logic_0
        (.Op1(proc_sys_reset_rx_clk1_peripheral_aresetn),
         .Res(util_vector_logic_0_Res));
+  design_1_vio_reset_0 vio_length
+       (.clk(zynq_ultra_ps_e_0_pl_clk1),
+        .probe_out0(vio_length_probe_out0));
   design_1_vio_0_0 vio_reset
        (.clk(zynq_ultra_ps_e_0_pl_clk1),
         .probe_out0(vio_0_probe_out0));

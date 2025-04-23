@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xB59FE291D6850327",
+      "boundary_crc": "0xFD4E92B65C43EB8A",
       "device": "xczu9eg-ffvc900-1-e",
       "gen_directory": "../../../../fpga.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -40,7 +40,8 @@
         "proc_sys_reset_rx_clk": "",
         "axis_data_fifo_tx": "",
         "axis_data_fifo_rx": ""
-      }
+      },
+      "vio_length": ""
     },
     "interface_ports": {
       "gt_ref_clk": {
@@ -868,6 +869,11 @@
             "value_src": "ip_prop"
           }
         }
+      },
+      "probe_out0_1": {
+        "direction": "O",
+        "left": "9",
+        "right": "0"
       }
     },
     "components": {
@@ -4990,6 +4996,27 @@
             ]
           }
         }
+      },
+      "vio_length": {
+        "vlnv": "xilinx.com:ip:vio:3.0",
+        "ip_revision": "25",
+        "xci_name": "design_1_vio_reset_0",
+        "xci_path": "ip/design_1_vio_reset_0/design_1_vio_reset_0.xci",
+        "inst_hier_path": "vio_length",
+        "parameters": {
+          "C_NUM_PROBE_IN": {
+            "value": "0"
+          },
+          "C_NUM_PROBE_OUT": {
+            "value": "1"
+          },
+          "C_PROBE_OUT0_INIT_VAL": {
+            "value": "0x0B8"
+          },
+          "C_PROBE_OUT0_WIDTH": {
+            "value": "10"
+          }
+        }
       }
     },
     "interface_nets": {
@@ -5200,6 +5227,12 @@
           "probe_out0_0"
         ]
       },
+      "vio_length_probe_out0": {
+        "ports": [
+          "vio_length/probe_out0",
+          "probe_out0_1"
+        ]
+      },
       "xlconstant_0_dout": {
         "ports": [
           "xlconstant_0/dout",
@@ -5304,7 +5337,8 @@
           "smartconnect_0/aclk",
           "xxv_ethernet_0/s_axi_aclk_1",
           "xxv_ethernet_0/s_axi_aclk_2",
-          "xxv_ethernet_0/s_axi_aclk_3"
+          "xxv_ethernet_0/s_axi_aclk_3",
+          "vio_length/clk"
         ]
       },
       "zynq_ultra_ps_e_0_pl_clk2": {

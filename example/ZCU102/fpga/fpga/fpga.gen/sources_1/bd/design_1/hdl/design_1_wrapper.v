@@ -2,7 +2,7 @@
 //Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-//Date        : Thu Apr 17 12:41:56 2025
+//Date        : Tue Apr 22 14:18:14 2025
 //Host        : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 //Command     : generate_target design_1_wrapper.bd
 //Design      : design_1_wrapper
@@ -77,7 +77,8 @@ module design_1_wrapper
     gt_tx_gt_port_3_p,
     pl_clk0_0,
     pl_clk1_0,
-    probe_out0_0);
+    probe_out0_0,
+    probe_out0_1);
   output [63:0]M_AXIS_0_tdata;
   output [7:0]M_AXIS_0_tkeep;
   output M_AXIS_0_tlast;
@@ -145,6 +146,7 @@ module design_1_wrapper
   output pl_clk0_0;
   output pl_clk1_0;
   output [0:0]probe_out0_0;
+  output [9:0]probe_out0_1;
 
   wire [63:0]M_AXIS_0_tdata;
   wire [7:0]M_AXIS_0_tkeep;
@@ -213,6 +215,7 @@ module design_1_wrapper
   wire pl_clk0_0;
   wire pl_clk1_0;
   wire [0:0]probe_out0_0;
+  wire [9:0]probe_out0_1;
 
   design_1 design_1_i
        (.M_AXIS_0_tdata(M_AXIS_0_tdata),
@@ -281,5 +284,6 @@ module design_1_wrapper
         .gt_tx_gt_port_3_p(gt_tx_gt_port_3_p),
         .pl_clk0_0(pl_clk0_0),
         .pl_clk1_0(pl_clk1_0),
-        .probe_out0_0(probe_out0_0));
+        .probe_out0_0(probe_out0_0),
+        .probe_out0_1(probe_out0_1));
 endmodule

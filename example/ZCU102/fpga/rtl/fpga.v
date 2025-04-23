@@ -135,6 +135,7 @@ wire         TX_AXIS_core_tlast_3;
 wire         TX_AXIS_core_tready_3;
 wire         TX_AXIS_core_tuser_3;
 wire         TX_AXIS_core_tvalid_3;
+wire [9:0]   package_length;
         
 //-------------------------------------------------------------------------------------DEBUG
 (* MARK_DEBUG = "TRUE" *) wire [64-1:0] db_TX_AXIS_core_tdata;
@@ -237,7 +238,8 @@ design_1_wrapper design_1_inst(
          */
         .pl_clk0_0(pl_clk_125),
         .pl_clk1_0(pl_clk_300),
-        .probe_out0_0(debug_rst)
+        .probe_out0_0(debug_rst),
+        .probe_out0_1(package_length)
 );
 
 
@@ -270,6 +272,7 @@ core_inst_0 (
     .clk(clk_156mhz_int),
     .clk_db(pl_clk_300),
     .rst(rst_156mhz_int),
+    .package_length(package_length),
     .debug_rst(debug_rst),
     .local_mac(local_mac_0),
     .local_ip(local_ip_0),
@@ -294,6 +297,7 @@ core_inst_1 (
     .clk(clk_156mhz_int),
     .clk_db(pl_clk_300),
     .rst(rst_156mhz_int),
+    .package_length(package_length),
     .debug_rst(debug_rst),
     .local_mac(local_mac_1),
     .local_ip(local_ip_1),
@@ -319,6 +323,7 @@ core_inst_2 (
     .clk(clk_156mhz_int),
     .clk_db(pl_clk_300),
     .rst(rst_156mhz_int),
+    .package_length(package_length),
     .debug_rst(debug_rst),
     .local_mac(local_mac_2),
     .local_ip(local_ip_2),
@@ -344,6 +349,7 @@ core_inst_3 (
     .clk(clk_156mhz_int),
     .clk_db(pl_clk_300),
     .rst(rst_156mhz_int),
+    .package_length(package_length),
     .debug_rst(debug_rst),
     .local_mac(local_mac_3),
     .local_ip(local_ip_3),

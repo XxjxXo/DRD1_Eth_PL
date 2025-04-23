@@ -207,6 +207,13 @@ ip_eth_rx_64_inst (
     .error_invalid_checksum(rx_error_invalid_checksum)
 );
 
+//-------------------------------------------------------------------------------------DEBUG
+(* MARK_DEBUG = "TRUE" *) wire          db_ipethtx_tvalid_i;
+(* MARK_DEBUG = "TRUE" *) wire          db_ipethtx_tvalid_o;
+
+assign db_ipethtx_tvalid_i = s_ip_payload_axis_tvalid;
+assign db_ipethtx_tvalid_o = m_eth_payload_axis_tvalid;
+ //------------------------------------------------------------------------------------------
 ip_eth_tx_64
 ip_eth_tx_64_inst (
     .clk(clk),

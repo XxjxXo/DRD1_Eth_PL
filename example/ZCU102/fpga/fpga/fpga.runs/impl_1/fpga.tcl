@@ -197,6 +197,7 @@ set rc [catch {
   set_param power.BramSDPPropagationFix 1
   set_param power.enableCarry8RouteBelPower 1
   set_param power.enableUnconnectedCarry8PinPower 1
+  set_param tcl.collectionResultDisplayLimit 0
   set_param chipscope.maxJobs 4
   set_param xicom.use_bs_reader 1
   set_param power.enableLutRouteBelPower 1
