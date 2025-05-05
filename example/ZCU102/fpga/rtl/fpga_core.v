@@ -302,58 +302,6 @@ assign tx_fifo_udp_payload_axis_tready = tx_data_gen_axis_tready;
 assign tx_udp_payload_axis_tlast = tx_data_gen_axis_tlast;
 assign tx_udp_payload_axis_tuser = tx_data_gen_axis_tuser;
 
-/*
-eth_mac_10g_fifo #(
-    .ENABLE_PADDING(1),
-    .ENABLE_DIC(1),
-    .MIN_FRAME_LENGTH(64),
-    .TX_FIFO_DEPTH(4096),
-    .TX_FRAME_FIFO(1),
-    .RX_FIFO_DEPTH(4096),
-    .RX_FRAME_FIFO(1)
-)
-eth_mac_10g_fifo_inst (
-    .rx_clk(sfp0_rx_clk),
-    .rx_rst(sfp0_rx_rst),
-    .tx_clk(sfp0_tx_clk),
-    .tx_rst(sfp0_tx_rst),
-    .logic_clk(clk),
-    .logic_rst(rst),
-
-    .tx_axis_tdata(tx_axis_tdata),
-    .tx_axis_tkeep(tx_axis_tkeep),
-    .tx_axis_tvalid(tx_axis_tvalid),
-    .tx_axis_tready(tx_axis_tready),
-    .tx_axis_tlast(tx_axis_tlast),
-    .tx_axis_tuser(tx_axis_tuser),
-
-    .rx_axis_tdata(rx_axis_tdata),
-    .rx_axis_tkeep(rx_axis_tkeep),
-    .rx_axis_tvalid(rx_axis_tvalid),
-    .rx_axis_tready(rx_axis_tready),
-    .rx_axis_tlast(rx_axis_tlast),
-    .rx_axis_tuser(rx_axis_tuser),
-
-    .xgmii_rxd(sfp0_rxd),
-    .xgmii_rxc(sfp0_rxc),
-    .xgmii_txd(sfp0_txd),
-    .xgmii_txc(sfp0_txc),
-
-    .tx_fifo_overflow(),
-    .tx_fifo_bad_frame(),
-    .tx_fifo_good_frame(),
-    .rx_error_bad_frame(),
-    .rx_error_bad_fcs(),
-    .rx_fifo_overflow(),
-    .rx_fifo_bad_frame(),
-    .rx_fifo_good_frame(),
-
-    .cfg_ifg(8'd12),
-    .cfg_tx_enable(1'b1),
-    .cfg_rx_enable(1'b1)
-);
-*/
-
 eth_axis_rx #(
     .DATA_WIDTH(64)
 )
@@ -595,7 +543,7 @@ udp_payload_fifo (
  
 data_generator
 data_generator_inst (
-    .debug_rst(debug_rst),
+    .debug_rst(0),
     .clk(clk),
     .rst(rst),
     .package_length(package_length),
@@ -615,14 +563,6 @@ wire          tx_data_gen_axis_tlast;
 wire [1-1:0]  tx_data_gen_axis_tuser;
 
 wire clk_db;
-//-------------------------------------------------------------------------------------DEBUG
-wire        debug_rst;
-(* MARK_DEBUG = "TRUE" *) wire          db_eth2axis_tvalid_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_eth2axis_tvalid_o;
-
-assign db_eth2axis_tvalid_i = tx_eth_payload_axis_tvalid;
-assign db_eth2axis_tvalid_o = tx_axis_tvalid;
- //------------------------------------------------------------------------------------------
 endmodule
 
 `resetall

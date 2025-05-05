@@ -441,21 +441,6 @@ ip_arb_mux_inst (
  * IP stack
  */
  
-//-------------------------------------------------------------------------------------DEBUG
-(* MARK_DEBUG = "TRUE" *) wire          db_ip2eth_tvalid_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_ip2eth_tvalid_o;
-(* MARK_DEBUG = "TRUE" *) wire          db_iarb1_tvalid_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_iarb2_tvalid_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_udp2ip_tvalid_i;
-(* MARK_DEBUG = "TRUE" *) wire          db_udp2ip_tvalid_o;
-assign db_ip2eth_tvalid_i = ip_tx_ip_payload_axis_tvalid;
-assign db_ip2eth_tvalid_o = m_eth_payload_axis_tvalid;
-assign db_iarb1_tvalid_i = s_ip_payload_axis_tvalid;
-assign db_iarb2_tvalid_i = udp_tx_ip_payload_axis_tvalid;
-assign db_udp2ip_tvalid_i = s_udp_payload_axis_tvalid;
-assign db_udp2ip_tvalid_o = udp_tx_ip_payload_axis_tvalid;
- //------------------------------------------------------------------------------------------
- 
 ip_complete_64 #(
     .ARP_CACHE_ADDR_WIDTH(ARP_CACHE_ADDR_WIDTH),
     .ARP_REQUEST_RETRY_COUNT(ARP_REQUEST_RETRY_COUNT),

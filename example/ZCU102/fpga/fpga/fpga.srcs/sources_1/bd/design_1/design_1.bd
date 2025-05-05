@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xFD4E92B65C43EB8A",
+      "boundary_crc": "0xFD4E92B679C32C4C",
       "device": "xczu9eg-ffvc900-1-e",
       "gen_directory": "../../../../fpga.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -12,7 +12,6 @@
     },
     "design_tree": {
       "zynq_ultra_ps_e_0": "",
-      "vio_reset": "",
       "xxv_ethernet_0": "",
       "xlconstant_0": "",
       "xlconstant_1": "",
@@ -823,7 +822,13 @@
       "probe_out0_0": {
         "direction": "O",
         "left": "0",
-        "right": "0"
+        "right": "0",
+        "parameters": {
+          "POLARITY": {
+            "value": "ACTIVE_HIGH",
+            "value_src": "const_prop"
+          }
+        }
       },
       "gt_refclk_out": {
         "type": "clk",
@@ -2526,10 +2531,10 @@
             "value": "RPLL"
           },
           "PSU__CRL_APB__PL2_REF_CTRL__ACT_FREQMHZ": {
-            "value": "119.998802"
+            "value": "99.999001"
           },
           "PSU__CRL_APB__PL2_REF_CTRL__FREQMHZ": {
-            "value": "120"
+            "value": "100"
           },
           "PSU__CRL_APB__PL2_REF_CTRL__SRCSEL": {
             "value": "RPLL"
@@ -3969,21 +3974,6 @@
           }
         }
       },
-      "vio_reset": {
-        "vlnv": "xilinx.com:ip:vio:3.0",
-        "ip_revision": "25",
-        "xci_name": "design_1_vio_0_0",
-        "xci_path": "ip/design_1_vio_0_0/design_1_vio_0_0.xci",
-        "inst_hier_path": "vio_reset",
-        "parameters": {
-          "C_NUM_PROBE_IN": {
-            "value": "0"
-          },
-          "C_PROBE_OUT0_INIT_VAL": {
-            "value": "0x1"
-          }
-        }
-      },
       "xxv_ethernet_0": {
         "vlnv": "xilinx.com:ip:xxv_ethernet:4.1",
         "ip_revision": "10",
@@ -5221,12 +5211,6 @@
           "gt_rst"
         ]
       },
-      "vio_0_probe_out0": {
-        "ports": [
-          "vio_reset/probe_out0",
-          "probe_out0_0"
-        ]
-      },
       "vio_length_probe_out0": {
         "ports": [
           "vio_length/probe_out0",
@@ -5320,6 +5304,12 @@
           "hier_0/m_axis_aclk"
         ]
       },
+      "xxv_ethernet_0_user_tx_reset_0": {
+        "ports": [
+          "xxv_ethernet_0/user_tx_reset_0",
+          "probe_out0_0"
+        ]
+      },
       "zynq_ultra_ps_e_0_pl_clk0": {
         "ports": [
           "zynq_ultra_ps_e_0/pl_clk0",
@@ -5330,7 +5320,6 @@
         "ports": [
           "zynq_ultra_ps_e_0/pl_clk1",
           "pl_clk1_0",
-          "vio_reset/clk",
           "proc_sys_reset_121/slowest_sync_clk",
           "xxv_ethernet_0/s_axi_aclk_0",
           "zynq_ultra_ps_e_0/maxihpm0_fpd_aclk",

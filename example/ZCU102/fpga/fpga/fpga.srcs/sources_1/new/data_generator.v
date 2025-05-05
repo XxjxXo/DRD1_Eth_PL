@@ -26,27 +26,6 @@ module data_generator #
     input wire [9:0] package_length
     
  );
- //-------------------------------------------------------------------------------------DEBUG
-(* MARK_DEBUG = "TRUE" *) wire [DATA_WIDTH-1:0] db_data_generator_tdata_o;
-(* MARK_DEBUG = "TRUE" *) wire [KEEP_WIDTH-1:0] db_data_generator_tkeep_o;
-(* MARK_DEBUG = "TRUE" *) wire                  db_data_generator_tvalid_o;
-(* MARK_DEBUG = "TRUE" *) wire                  db_data_generator_tready_i;
-(* MARK_DEBUG = "TRUE" *) wire                  db_data_generator_tlast_o;
-(* MARK_DEBUG = "TRUE" *) wire [USER_WIDTH-1:0] db_data_generator_tuser_o;
-(* MARK_DEBUG = "TRUE" *) wire db_vio_reset_i;
-(* MARK_DEBUG = "TRUE" *) wire db_reset_i;
-(* MARK_DEBUG = "TRUE" *) wire [10:0] db_bytes_in_data_count;
-
-assign db_bytes_in_data_count = bytes_in_data_count_reg;
-assign db_data_generator_tdata_o = m_axis_tdata;
-assign db_data_generator_tkeep_o = m_axis_tkeep;
-assign db_data_generator_tvalid_o = m_axis_tvalid;
-assign db_data_generator_tready_i = m_axis_tready;
-assign db_data_generator_tlast_o = m_axis_tlast;
-assign db_data_generator_tuser_o = m_axis_tuser;
-assign db_vio_reset_i = debug_rst;
-assign db_reset_i = rst;
- //------------------------------------------------------------------------------------------
  //generate the values for all the signals
  localparam [DATA_WIDTH-1:0] DATA_PATTERN = 64'hAC123456DEADBEEF;
  // Registro para mantener los valores de salida
@@ -61,7 +40,6 @@ reg [USER_WIDTH-1:0] tuser_reg;
  
 reg last_bit;
 reg [63:0] lfsr_out;
-(* MARK_DEBUG = "TRUE" *) reg [2:0] db_count;
 reg prev_tready_reg;
 
 reg clk_enable;

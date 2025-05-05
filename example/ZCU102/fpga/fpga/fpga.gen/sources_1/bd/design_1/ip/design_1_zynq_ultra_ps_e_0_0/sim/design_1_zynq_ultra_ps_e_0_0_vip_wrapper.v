@@ -211,7 +211,7 @@ assign pl_clk2 = pl_clk_t[2] ;
     .C_S_AXI_GP6_DATA_WIDTH(128),
     .C_FCLK_CLK0_FREQ(124.998749),
     .C_FCLK_CLK1_FREQ(299.997009),
-    .C_FCLK_CLK2_FREQ(119.998802),
+    .C_FCLK_CLK2_FREQ(99.999001),
     .C_FCLK_CLK3_FREQ(100)
   ) inst (
     .MAXIGP0ARVALID(maxigp0_arvalid),

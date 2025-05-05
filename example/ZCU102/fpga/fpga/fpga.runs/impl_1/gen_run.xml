@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xczu9eg-ffvc900-1-e" LaunchTime="1745403371">
+<GenRun Id="impl_1" LaunchPart="xczu9eg-ffvc900-1-e" LaunchTime="1746432449">
   <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
   <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
   <File Type="POSTROUTE-PHYSOPT-RQS" Name="fpga_postroute_physopted.rqs"/>
@@ -150,13 +150,6 @@
       </FileInfo>
     </File>
     <File Path="$PPRDIR/../lib/eth/rtl/axis_xgmii_tx_64.v">
-      <FileInfo>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PPRDIR/../rtl/debounce_switch.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -497,6 +490,7 @@
     <Step Id="write_bitstream"/>
   </Strategy>
   <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_tx_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_rx_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_proc_sys_reset_rx_clk_2"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_tx_2"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_tx_1"/>
@@ -511,8 +505,6 @@
   <BlockFileSet Type="BlockSrcs" Name="design_1_vio_reset_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_smartconnect_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_xxv_ethernet_0_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_rx_0"/>
-  <BlockFileSet Type="BlockSrcs" Name="design_1_vio_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_axis_data_fifo_rx_1"/>
   <BlockFileSet Type="BlockSrcs" Name="design_1_zynq_ultra_ps_e_0_0"/>
   <BlockFileSet Type="BlockSrcs" Name="eth_xcvr_gt_full"/>

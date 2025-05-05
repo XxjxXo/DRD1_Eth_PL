@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="1648882" HostCore="16" HostMemory="32572004">
-    </Process>
-</ProcessHandle>

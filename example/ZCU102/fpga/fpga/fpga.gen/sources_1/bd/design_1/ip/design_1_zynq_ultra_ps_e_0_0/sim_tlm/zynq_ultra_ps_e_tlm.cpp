@@ -148,7 +148,7 @@ void add_extensions_to_tlm(const xtlm::aximm_payload* xtlm_pay, tlm::tlm_generic
     ,m_rp_bridge_M_AXI_HPM0_FPD("m_rp_bridge_M_AXI_HPM0_FPD")
         ,pl_clk0_clk("pl_clk0_clk", sc_time(8.000080064801288,sc_core::SC_NS))//clock period in nanoseconds = 1000/freq(in MZ)
         ,pl_clk1_clk("pl_clk1_clk", sc_time(3.3333665669980066,sc_core::SC_NS))//clock period in nanoseconds = 1000/freq(in MZ)
-        ,pl_clk2_clk("pl_clk2_clk", sc_time(8.333416528608344,sc_core::SC_NS))//clock period in nanoseconds = 1000/freq(in MZ)
+        ,pl_clk2_clk("pl_clk2_clk", sc_time(10.000099900998011,sc_core::SC_NS))//clock period in nanoseconds = 1000/freq(in MZ)
     {
         //creating instances of xtlm slave sockets
 
