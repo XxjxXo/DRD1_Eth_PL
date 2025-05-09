@@ -45,7 +45,7 @@
         "PSU__ENET1__PTP__ENABLE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
         "PSU__ENET1__PERIPHERAL__IO": [ { "value": "<Select>", "resolve_type": "user", "enabled": false, "usage": "all" } ],
         "PSU__ENET1__GRP_MDIO__ENABLE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
-        "PSU__FPGA_PL0_ENABLE": [ { "value": "1", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
+        "PSU__FPGA_PL0_ENABLE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__FPGA_PL1_ENABLE": [ { "value": "1", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__FPGA_PL2_ENABLE": [ { "value": "1", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__FPGA_PL3_ENABLE": [ { "value": "0", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
@@ -1268,7 +1268,7 @@
         "PSU__CRF_APB__AFI5_REF_CTRL__SRCSEL": [ { "value": "DPLL", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__CRF_APB__SATA_REF_CTRL__SRCSEL": [ { "value": "IOPLL", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__CRF_APB__PCIE_REF_CTRL__SRCSEL": [ { "value": "IOPLL", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
-        "PSU__CRL_APB__PL0_REF_CTRL__SRCSEL": [ { "value": "IOPLL", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
+        "PSU__CRL_APB__PL0_REF_CTRL__SRCSEL": [ { "value": "RPLL", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
         "PSU__CRL_APB__PL1_REF_CTRL__SRCSEL": [ { "value": "RPLL", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__CRL_APB__PL2_REF_CTRL__SRCSEL": [ { "value": "RPLL", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__CRL_APB__PL3_REF_CTRL__SRCSEL": [ { "value": "RPLL", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
@@ -1330,7 +1330,7 @@
         "PSU__CRF_APB__ACPU__FRAC_ENABLED": [ { "value": "0", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__OVERRIDE__BASIC_CLOCK": [ { "value": "0", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__DLL__ISUSED": [ { "value": "1", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
-        "PSU__PL_CLK0_BUF": [ { "value": "TRUE", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
+        "PSU__PL_CLK0_BUF": [ { "value": "FALSE", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
         "PSU__PL_CLK1_BUF": [ { "value": "TRUE", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__PL_CLK2_BUF": [ { "value": "TRUE", "value_src": "user", "resolve_type": "user", "usage": "all" } ],
         "PSU__PL_CLK3_BUF": [ { "value": "FALSE", "value_src": "user", "resolve_type": "user", "enabled": false, "usage": "all" } ],
@@ -1425,7 +1425,7 @@
         "PSU__CRF_APB__AFI5_REF_CTRL__FREQMHZ": [ { "value": "667", "value_src": "user", "resolve_type": "user", "format": "float", "usage": "all" } ],
         "PSU__CRF_APB__SATA_REF_CTRL__FREQMHZ": [ { "value": "250", "value_src": "user", "resolve_type": "user", "format": "float", "usage": "all" } ],
         "PSU__CRF_APB__PCIE_REF_CTRL__FREQMHZ": [ { "value": "250", "value_src": "user", "resolve_type": "user", "format": "float", "enabled": false, "usage": "all" } ],
-        "PSU__CRL_APB__PL0_REF_CTRL__FREQMHZ": [ { "value": "125", "value_src": "user", "resolve_type": "user", "format": "float", "usage": "all" } ],
+        "PSU__CRL_APB__PL0_REF_CTRL__FREQMHZ": [ { "value": "100", "value_src": "user", "resolve_type": "user", "format": "float", "enabled": false, "usage": "all" } ],
         "PSU__CRL_APB__PL1_REF_CTRL__FREQMHZ": [ { "value": "300", "value_src": "user", "resolve_type": "user", "format": "float", "usage": "all" } ],
         "PSU__CRL_APB__PL2_REF_CTRL__FREQMHZ": [ { "value": "100", "value_src": "user", "resolve_type": "user", "format": "float", "usage": "all" } ],
         "PSU__CRL_APB__PL3_REF_CTRL__FREQMHZ": [ { "value": "100", "value_src": "user", "resolve_type": "user", "format": "float", "enabled": false, "usage": "all" } ],
@@ -1735,7 +1735,7 @@
         "C_EN_FIFO_ENET1": [ { "value": "0", "resolve_type": "dependent", "usage": "all" } ],
         "C_EN_FIFO_ENET2": [ { "value": "0", "resolve_type": "dependent", "usage": "all" } ],
         "C_EN_FIFO_ENET3": [ { "value": "0", "resolve_type": "dependent", "usage": "all" } ],
-        "C_PL_CLK0_BUF": [ { "value": "TRUE", "resolve_type": "dependent", "usage": "all" } ],
+        "C_PL_CLK0_BUF": [ { "value": "FALSE", "resolve_type": "dependent", "usage": "all" } ],
         "C_PL_CLK1_BUF": [ { "value": "TRUE", "resolve_type": "dependent", "usage": "all" } ],
         "C_PL_CLK2_BUF": [ { "value": "TRUE", "resolve_type": "dependent", "usage": "all" } ],
         "C_PL_CLK3_BUF": [ { "value": "FALSE", "resolve_type": "dependent", "usage": "all" } ],
@@ -1819,7 +1819,6 @@
         "maxigp0_arqos": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
         "pl_ps_irq0": [ { "direction": "in", "size_left": "0", "size_right": "0", "driver_value": "0" } ],
         "pl_resetn0": [ { "direction": "out", "driver_value": "0" } ],
-        "pl_clk0": [ { "direction": "out" } ],
         "pl_clk1": [ { "direction": "out" } ],
         "pl_clk2": [ { "direction": "out" } ]
       },
@@ -1944,24 +1943,6 @@
           },
           "port_maps": {
             "RST": [ { "physical_name": "pl_resetn0" } ]
-          }
-        },
-        "PL_CLK0": {
-          "vlnv": "xilinx.com:signal:clock:1.0",
-          "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
-          "mode": "master",
-          "parameters": {
-            "FREQ_HZ": [ { "value": "124998749", "value_src": "user", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "FREQ_TOLERANCE_HZ": [ { "value": "0", "value_permission": "bd", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
-            "PHASE": [ { "value": "0.0", "value_permission": "bd", "resolve_type": "generated", "format": "float", "is_ips_inferred": true, "is_static_object": false } ],
-            "CLK_DOMAIN": [ { "value": "design_1_zynq_ultra_ps_e_0_0_pl_clk0", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_BUSIF": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_PORT": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "ASSOCIATED_RESET": [ { "value": "", "value_permission": "bd", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
-            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
-          },
-          "port_maps": {
-            "CLK": [ { "physical_name": "pl_clk0" } ]
           }
         },
         "PL_CLK1": {

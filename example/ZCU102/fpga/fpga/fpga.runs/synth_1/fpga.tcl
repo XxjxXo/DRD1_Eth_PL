@@ -56,14 +56,6 @@ if {$::dispatch::connected} {
 }
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
-set_param bd.open.in_stealth_mode 1
-set_param power.BramSDPPropagationFix 1
-set_param power.enableCarry8RouteBelPower 1
-set_param power.enableUnconnectedCarry8PinPower 1
-set_param tcl.collectionResultDisplayLimit 0
-set_param chipscope.maxJobs 4
-set_param xicom.use_bs_reader 1
-set_param power.enableLutRouteBelPower 1
 set_msg_config  -id {IP_Flow 19-4965}  -new_severity {WARNING} 
 set_msg_config  -id {Synth 8-256}  -suppress 
 set_msg_config  -id {Synth 8-113}  -suppress 
@@ -340,8 +332,6 @@ set_property used_in_implementation false [get_files -all /home/juanatco/github/
 set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_proc_sys_reset_rx_clk_3/design_1_proc_sys_reset_rx_clk_3_ooc.xdc]
 set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_tx_2/design_1_axis_data_fifo_tx_2_ooc.xdc]
 set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_rx_2/design_1_axis_data_fifo_rx_2_ooc.xdc]
-set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_vio_reset_0/design_1_vio_reset_0.xdc]
-set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/ip/design_1_vio_reset_0/design_1_vio_reset_0_ooc.xdc]
 set_property used_in_implementation false [get_files -all /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/design_1_ooc.xdc]
 
 read_ip -quiet /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.srcs/sources_1/ip/eth_xcvr_gt_channel/eth_xcvr_gt_channel.xci

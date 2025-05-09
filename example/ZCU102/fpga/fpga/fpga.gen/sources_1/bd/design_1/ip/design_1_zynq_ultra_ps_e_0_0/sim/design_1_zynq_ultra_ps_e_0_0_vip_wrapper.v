@@ -100,7 +100,6 @@ maxigp0_awqos,
 maxigp0_arqos, 
 pl_ps_irq0, 
 pl_resetn0, 
-pl_clk0, 
 pl_clk1, 
 pl_clk2 
 );
@@ -146,7 +145,6 @@ output [3 : 0] maxigp0_awqos;
 output [3 : 0] maxigp0_arqos;
 input [0 : 0] pl_ps_irq0;
 output pl_resetn0;
-output pl_clk0;
 output pl_clk1;
 output pl_clk2;
 wire pl_clk_t[3:0] ;
@@ -167,7 +165,7 @@ wire saxi_lpd_rclk_temp;
 wire saxi_lpd_wclk_temp;
 
 
-assign pl_clk0 = pl_clk_t[0] ;
+ assign pl_clk0 = 1'b0 ;
 
  assign pl_clk1 = pl_clk_t[1] ;
 

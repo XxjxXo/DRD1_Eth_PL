@@ -79,7 +79,6 @@ wire mmcm_rst = reset;
 wire mmcm_locked;
 wire mmcm_clkfb;
 
-wire pl_clk_125;
 wire pl_clk_300;
 
 wire debug_rst;
@@ -135,22 +134,6 @@ wire         TX_AXIS_core_tlast_3;
 wire         TX_AXIS_core_tready_3;
 wire         TX_AXIS_core_tuser_3;
 wire         TX_AXIS_core_tvalid_3;
-wire [9:0]   package_length;
-        
-//-------------------------------------------------------------------------------------DEBUG
-(* MARK_DEBUG = "TRUE" *) wire [64-1:0] db_TX_AXIS_core_tdata;
-(* MARK_DEBUG = "TRUE" *) wire [8-1:0]  db_TX_AXIS_core_tkeep;
-(* MARK_DEBUG = "TRUE" *) wire          db_TX_AXIS_core_tvalid;
-(* MARK_DEBUG = "TRUE" *) wire          db_dTX_AXIS_core_tready;
-(* MARK_DEBUG = "TRUE" *) wire          db_TX_AXIS_core_tlast;
-
-assign db_TX_AXIS_core_tdata = TX_AXIS_core_tdata_0;
-assign db_TX_AXIS_core_tkeep = TX_AXIS_core_tkeep_0;
-assign db_TX_AXIS_core_tvalid = TX_AXIS_core_tvalid_0;
-assign db_dTX_AXIS_core_tready = TX_AXIS_core_tready_0;
-assign db_TX_AXIS_core_tlast = TX_AXIS_core_tlast_0;
- //------------------------------------------------------------------------------------------
- 
 
 design_1_wrapper design_1_inst(
 
@@ -236,12 +219,11 @@ design_1_wrapper design_1_inst(
         /*
          *OUTPUT CLOCKS
          */
-        .pl_clk0_0(pl_clk_125),
         .pl_clk1_0(pl_clk_300),
-        .probe_out0_0(debug_rst),
-        .probe_out0_1(package_length)
+        .probe_out0_0(debug_rst)
 );
 
+wire [9:0] package_length = 10'h0C5;
 
 // Configuration
 wire [47:0] local_mac_0   = 48'h00_0A_35_00_00_01;

@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xFD4E92B679C32C4C",
+      "boundary_crc": "0x7859E54614AD2BDD",
       "device": "xczu9eg-ffvc900-1-e",
       "gen_directory": "../../../../fpga.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -39,8 +39,7 @@
         "proc_sys_reset_rx_clk": "",
         "axis_data_fifo_tx": "",
         "axis_data_fifo_rx": ""
-      },
-      "vio_length": ""
+      }
     },
     "interface_ports": {
       "gt_ref_clk": {
@@ -767,32 +766,6 @@
       }
     },
     "ports": {
-      "pl_clk0_0": {
-        "type": "clk",
-        "direction": "O",
-        "parameters": {
-          "CLK_DOMAIN": {
-            "value": "design_1_zynq_ultra_ps_e_0_0_pl_clk0",
-            "value_src": "default_prop"
-          },
-          "FREQ_HZ": {
-            "value": "124998749",
-            "value_src": "user_prop"
-          },
-          "FREQ_TOLERANCE_HZ": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "INSERT_VIP": {
-            "value": "0",
-            "value_src": "default"
-          },
-          "PHASE": {
-            "value": "0.0",
-            "value_src": "default"
-          }
-        }
-      },
       "pl_clk1_0": {
         "type": "clk",
         "direction": "O",
@@ -874,11 +847,6 @@
             "value_src": "ip_prop"
           }
         }
-      },
-      "probe_out0_1": {
-        "direction": "O",
-        "left": "9",
-        "right": "0"
       }
     },
     "components": {
@@ -2515,12 +2483,6 @@
           "PSU__CRL_APB__PL0_REF_CTRL__ACT_FREQMHZ": {
             "value": "124.998749"
           },
-          "PSU__CRL_APB__PL0_REF_CTRL__FREQMHZ": {
-            "value": "125"
-          },
-          "PSU__CRL_APB__PL0_REF_CTRL__SRCSEL": {
-            "value": "IOPLL"
-          },
           "PSU__CRL_APB__PL1_REF_CTRL__ACT_FREQMHZ": {
             "value": "299.997009"
           },
@@ -2915,7 +2877,7 @@
             "value": "100"
           },
           "PSU__FPGA_PL0_ENABLE": {
-            "value": "1"
+            "value": "0"
           },
           "PSU__FPGA_PL1_ENABLE": {
             "value": "1"
@@ -3372,9 +3334,6 @@
           },
           "PSU__PJTAG__PERIPHERAL__ENABLE": {
             "value": "0"
-          },
-          "PSU__PL_CLK0_BUF": {
-            "value": "TRUE"
           },
           "PSU__PL_CLK1_BUF": {
             "value": "TRUE"
@@ -4986,27 +4945,6 @@
             ]
           }
         }
-      },
-      "vio_length": {
-        "vlnv": "xilinx.com:ip:vio:3.0",
-        "ip_revision": "25",
-        "xci_name": "design_1_vio_reset_0",
-        "xci_path": "ip/design_1_vio_reset_0/design_1_vio_reset_0.xci",
-        "inst_hier_path": "vio_length",
-        "parameters": {
-          "C_NUM_PROBE_IN": {
-            "value": "0"
-          },
-          "C_NUM_PROBE_OUT": {
-            "value": "1"
-          },
-          "C_PROBE_OUT0_INIT_VAL": {
-            "value": "0x0B8"
-          },
-          "C_PROBE_OUT0_WIDTH": {
-            "value": "10"
-          }
-        }
       }
     },
     "interface_nets": {
@@ -5211,12 +5149,6 @@
           "gt_rst"
         ]
       },
-      "vio_length_probe_out0": {
-        "ports": [
-          "vio_length/probe_out0",
-          "probe_out0_1"
-        ]
-      },
       "xlconstant_0_dout": {
         "ports": [
           "xlconstant_0/dout",
@@ -5310,12 +5242,6 @@
           "probe_out0_0"
         ]
       },
-      "zynq_ultra_ps_e_0_pl_clk0": {
-        "ports": [
-          "zynq_ultra_ps_e_0/pl_clk0",
-          "pl_clk0_0"
-        ]
-      },
       "zynq_ultra_ps_e_0_pl_clk1": {
         "ports": [
           "zynq_ultra_ps_e_0/pl_clk1",
@@ -5326,8 +5252,7 @@
           "smartconnect_0/aclk",
           "xxv_ethernet_0/s_axi_aclk_1",
           "xxv_ethernet_0/s_axi_aclk_2",
-          "xxv_ethernet_0/s_axi_aclk_3",
-          "vio_length/clk"
+          "xxv_ethernet_0/s_axi_aclk_3"
         ]
       },
       "zynq_ultra_ps_e_0_pl_clk2": {
