@@ -7,7 +7,7 @@
   **** SW Build 5076996 on Wed May 22 18:36:09 MDT 2024
   **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
   **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-  **** Start of session at: Tue Feb 18 09:56:58 2025
+  **** Start of session at: Wed Jul 23 10:12:28 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -34,9 +34,9 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 1193527
+INFO: [Synth 8-7075] Helper process launched with PID 907504
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2679.883 ; gain = 310.777 ; free physical = 7647 ; free virtual = 19941
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2679.883 ; gain = 310.777 ; free physical = 4994 ; free virtual = 20062
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-11065] parameter 'BYTE_LANES' becomes localparam in 'arp_eth_rx' with formal parameter declaration list [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/arp_eth_rx.v:89]
 WARNING: [Synth 8-11065] parameter 'HDR_SIZE' becomes localparam in 'arp_eth_rx' with formal parameter declaration list [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/arp_eth_rx.v:91]
@@ -80,11 +80,10 @@ WARNING: [Synth 8-11065] parameter 'HEADER_FIFO_ADDR_WIDTH' becomes localparam i
 INFO: [Synth 8-6157] synthesizing module 'fpga' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/rtl/fpga.v:34]
 INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:13]
-INFO: [Synth 8-6157] synthesizing module 'design_1_zynq_ultra_ps_e_0_0' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-1193504-hyperk1.i3m.upv.es/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_zynq_ultra_ps_e_0_0' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-1193504-hyperk1.i3m.upv.es/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:6]
-WARNING: [Synth 8-7071] port 'emio_enet0_enet_tsu_timer_cnt' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:21]
+INFO: [Synth 8-6157] synthesizing module 'design_1_zynq_ultra_ps_e_0_0' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-907448-hyperk1.i3m.upv.es/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_zynq_ultra_ps_e_0_0' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-907448-hyperk1.i3m.upv.es/realtime/design_1_zynq_ultra_ps_e_0_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'pl_resetn0' of module 'design_1_zynq_ultra_ps_e_0_0' is unconnected for instance 'zynq_ultra_ps_e_0' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:21]
-WARNING: [Synth 8-7023] instance 'zynq_ultra_ps_e_0' of module 'design_1_zynq_ultra_ps_e_0_0' has 4 connections declared, but only 2 given [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:21]
+WARNING: [Synth 8-7023] instance 'zynq_ultra_ps_e_0' of module 'design_1_zynq_ultra_ps_e_0_0' has 3 connections declared, but only 2 given [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:21]
 INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/synth/design_1.v:13]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6157] synthesizing module 'BUFG' [/home/juanatco/Xilinx/Vivado/2024.1/scripts/rt/data/unisim_comp.v:1951]
@@ -148,8 +147,8 @@ INFO: [Synth 8-6157] synthesizing module 'eth_xcvr_phy_wrapper' [/home/juanatco/
 	Parameter BITSLIP_HIGH_CYCLES bound to: 1 - type: integer 
 	Parameter BITSLIP_LOW_CYCLES bound to: 8 - type: integer 
 	Parameter COUNT_125US bound to: 19531.250000 - type: double 
-INFO: [Synth 8-6157] synthesizing module 'eth_xcvr_gt_full' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-1193504-hyperk1.i3m.upv.es/realtime/eth_xcvr_gt_full_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'eth_xcvr_gt_full' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-1193504-hyperk1.i3m.upv.es/realtime/eth_xcvr_gt_full_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'eth_xcvr_gt_full' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-907448-hyperk1.i3m.upv.es/realtime/eth_xcvr_gt_full_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'eth_xcvr_gt_full' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/.Xil/Vivado-907448-hyperk1.i3m.upv.es/realtime/eth_xcvr_gt_full_stub.v:6]
 INFO: [Synth 8-6157] synthesizing module 'eth_phy_10g' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/eth_phy_10g.v:34]
 	Parameter DATA_WIDTH bound to: 64 - type: integer 
 	Parameter CTRL_WIDTH bound to: 8 - type: integer 
@@ -686,7 +685,6 @@ WARNING: [Synth 8-7023] instance 'payload_fifo' of module 'axis_fifo' has 25 con
 INFO: [Synth 8-155] case statement is not full and has no default [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_checksum_gen_64.v:462]
 INFO: [Synth 8-6155] done synthesizing module 'udp_checksum_gen_64' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_checksum_gen_64.v:34]
 WARNING: [Synth 8-7071] port 'm_ip_protocol' of module 'udp_checksum_gen_64' is unconnected for instance 'udp_checksum_gen_64_inst' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_64.v:271]
-INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 WARNING: [Synth 8-7023] instance 'udp_checksum_gen_64_inst' of module 'udp_checksum_gen_64' has 55 connections declared, but only 54 given [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_64.v:271]
 INFO: [Synth 8-6157] synthesizing module 'udp_ip_rx_64' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_ip_rx_64.v:34]
 INFO: [Synth 8-155] case statement is not full and has no default [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/rtl/udp_ip_rx_64.v:247]
@@ -709,6 +707,8 @@ INFO: [Synth 8-6157] synthesizing module 'axis_fifo__parameterized0' [/home/juan
 	Parameter USER_WIDTH bound to: 1 - type: integer 
 	Parameter FRAME_FIFO bound to: 0 - type: integer 
 INFO: [Synth 8-6155] done synthesizing module 'axis_fifo__parameterized0' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/lib/axis/rtl/axis_fifo.v:34]
+WARNING: [Synth 8-7071] port 'pause_req' of module 'axis_fifo' is unconnected for instance 'udp_payload_fifo' [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/rtl/fpga_core.v:600]
+INFO: [Common 17-14] Message 'Synth 8-7071' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 WARNING: [Synth 8-7023] instance 'udp_payload_fifo' of module 'axis_fifo' has 25 connections declared, but only 21 given [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/rtl/fpga_core.v:600]
 INFO: [Synth 8-6155] done synthesizing module 'fpga_core' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/rtl/fpga_core.v:34]
 INFO: [Synth 8-6155] done synthesizing module 'fpga' (0#1) [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/rtl/fpga.v:34]
@@ -894,18 +894,18 @@ WARNING: [Synth 8-7129] Port s_eth_payload_axis_tid[15] in module eth_arb_mux is
 WARNING: [Synth 8-7129] Port s_eth_payload_axis_tid[14] in module eth_arb_mux is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:03:27 ; elapsed = 00:03:28 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 4332 ; free virtual = 16623
+Finished RTL Elaboration : Time (s): cpu = 00:03:26 ; elapsed = 00:03:28 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 1682 ; free virtual = 16747
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:03:28 ; elapsed = 00:03:29 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 4332 ; free virtual = 16622
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:27 ; elapsed = 00:03:29 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 1682 ; free virtual = 16746
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:03:28 ; elapsed = 00:03:29 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 4332 ; free virtual = 16622
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:03:27 ; elapsed = 00:03:29 . Memory (MB): peak = 5967.625 ; gain = 3598.520 ; free physical = 1682 ; free virtual = 16746
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.1 . Memory (MB): peak = 5967.625 ; gain = 0.000 ; free physical = 4331 ; free virtual = 16622
+Netlist sorting complete. Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.1 . Memory (MB): peak = 5967.625 ; gain = 0.000 ; free physical = 1678 ; free virtual = 16742
 INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -948,7 +948,7 @@ Parsing XDC File [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/
 Finished Parsing XDC File [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 6031.656 ; gain = 0.000 ; free physical = 4336 ; free virtual = 16627
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 6031.656 ; gain = 0.000 ; free physical = 1680 ; free virtual = 16744
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 3 instances were transformed.
   BUFG => BUFGCE: 2 instances
@@ -1042,7 +1042,7 @@ STATE_WRITE_PAYLOAD_LAST |                               11 |                   
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'udp_ip_tx_64'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:03:43 ; elapsed = 00:03:44 . Memory (MB): peak = 6051.582 ; gain = 3682.477 ; free physical = 1648 ; free virtual = 13955
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:03:43 ; elapsed = 00:03:44 . Memory (MB): peak = 6051.582 ; gain = 3682.477 ; free physical = 261 ; free virtual = 13629
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -1277,7 +1277,7 @@ INFO: [Synth 8-6904] The RAM "core_inst/udp_complete_inst/udp_64_inst/udp_checks
 RAM Pipeline Warning: Read Address Register Found For RAM ip_addr_mem_reg. We will not be able to pipeline it. This may degrade performance. 
 RAM Pipeline Warning: Read Address Register Found For RAM valid_mem_reg. We will not be able to pipeline it. This may degrade performance. 
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:04:03 ; elapsed = 00:04:14 . Memory (MB): peak = 6055.668 ; gain = 3686.562 ; free physical = 389 ; free virtual = 9488
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:04:03 ; elapsed = 00:04:15 . Memory (MB): peak = 6055.668 ; gain = 3686.562 ; free physical = 416 ; free virtual = 9424
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -1321,13 +1321,13 @@ Start Applying XDC Timing Constraints
 WARNING: [Synth 8-3321] set_false_path : Empty to list for constraint at line 23 of /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/lib/axis/syn/vivado/axis_async_fifo.tcl. [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/lib/axis/syn/vivado/axis_async_fifo.tcl:23]
 WARNING: [Synth 8-3321] set_false_path : Empty to list for constraint at line 23 of /home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/lib/axis/syn/vivado/axis_async_fifo.tcl. [/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/lib/eth/lib/axis/syn/vivado/axis_async_fifo.tcl:23]
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:04:10 ; elapsed = 00:04:20 . Memory (MB): peak = 6145.371 ; gain = 3776.266 ; free physical = 382 ; free virtual = 9482
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:04:10 ; elapsed = 00:04:21 . Memory (MB): peak = 6145.371 ; gain = 3776.266 ; free physical = 425 ; free virtual = 9426
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:04:12 ; elapsed = 00:04:23 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 366 ; free virtual = 9466
+Finished Timing Optimization : Time (s): cpu = 00:04:12 ; elapsed = 00:04:24 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 409 ; free virtual = 9412
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP, Shift Register and Retiming Reporting
@@ -1369,7 +1369,7 @@ Start Technology Mapping
 INFO: [Synth 8-7052] The timing for the instance core_inst/udp_complete_inst/ip_complete_64_inst/arp_inst/arp_cache_inst/ip_addr_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 INFO: [Synth 8-7052] The timing for the instance core_inst/udp_complete_inst/ip_complete_64_inst/arp_inst/arp_cache_inst/mac_addr_mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:04:15 ; elapsed = 00:04:25 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9463
+Finished Technology Mapping : Time (s): cpu = 00:04:15 ; elapsed = 00:04:26 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 408 ; free virtual = 9411
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -1387,37 +1387,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:04:17 ; elapsed = 00:04:28 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished IO Insertion : Time (s): cpu = 00:04:17 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:04:17 ; elapsed = 00:04:28 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Renaming Generated Instances : Time (s): cpu = 00:04:17 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:18 ; elapsed = 00:04:28 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:04:18 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:04:18 ; elapsed = 00:04:28 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Renaming Generated Ports : Time (s): cpu = 00:04:18 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:04:18 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Handling Custom Attributes : Time (s): cpu = 00:04:18 ; elapsed = 00:04:30 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:04:18 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Renaming Generated Nets : Time (s): cpu = 00:04:18 ; elapsed = 00:04:30 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -1460,19 +1460,19 @@ Report Cell Usage:
 |29    |IBUF                       |     1|
 +------+---------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:04:18 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 360 ; free virtual = 9462
+Finished Writing Synthesis Report : Time (s): cpu = 00:04:18 ; elapsed = 00:04:30 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 443 ; free virtual = 9447
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 1435 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:04:14 ; elapsed = 00:04:24 . Memory (MB): peak = 6169.387 ; gain = 3724.328 ; free physical = 7825 ; free virtual = 16926
-Synthesis Optimization Complete : Time (s): cpu = 00:04:20 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 7825 ; free virtual = 16926
+Synthesis Optimization Runtime : Time (s): cpu = 00:04:14 ; elapsed = 00:04:29 . Memory (MB): peak = 6169.387 ; gain = 3724.328 ; free physical = 7926 ; free virtual = 16929
+Synthesis Optimization Complete : Time (s): cpu = 00:04:20 ; elapsed = 00:04:35 . Memory (MB): peak = 6169.387 ; gain = 3800.281 ; free physical = 7926 ; free virtual = 16929
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 6169.387 ; gain = 0.000 ; free physical = 7834 ; free virtual = 16935
+Netlist sorting complete. Time (s): cpu = 00:00:00.06 ; elapsed = 00:00:00.06 . Memory (MB): peak = 6169.387 ; gain = 0.000 ; free physical = 7925 ; free virtual = 16929
 INFO: [Netlist 29-17] Analyzing 124 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 INFO: [Opt 31-326] The CLKFBOUT to CLKFBIN net for instance clk_mmcm_inst with COMPENSATION=INTERNAL is optimized away to aid design routability
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 6169.387 ; gain = 0.000 ; free physical = 7833 ; free virtual = 16934
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 6169.387 ; gain = 0.000 ; free physical = 7924 ; free virtual = 16929
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 14 instances were transformed.
   BUFG => BUFGCE: 2 instances
@@ -1481,15 +1481,15 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   RAM256X1D => RAM256X1D (MUXF7(x4), MUXF8(x2), RAMD64E(x8)): 2 instances
   RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 8 instances
 
-Synth Design complete | Checksum: fe405619
+Synth Design complete | Checksum: 8af8a02b
 INFO: [Common 17-83] Releasing license: Synthesis
 254 Infos, 301 Warnings, 42 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:04:25 ; elapsed = 00:04:35 . Memory (MB): peak = 6169.387 ; gain = 4733.387 ; free physical = 7833 ; free virtual = 16934
-INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 12876.130; main = 5265.089; forked = 7753.489
-INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 18314.879; main = 6169.391; forked = 12145.488
+synth_design: Time (s): cpu = 00:04:25 ; elapsed = 00:04:40 . Memory (MB): peak = 6169.387 ; gain = 4733.387 ; free physical = 7924 ; free virtual = 16928
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 12906.136; main = 5290.946; forked = 7763.701
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 18315.309; main = 6169.391; forked = 12145.918
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 6175.723 ; gain = 0.000 ; free physical = 7832 ; free virtual = 16934
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 6175.723 ; gain = 0.000 ; free physical = 7924 ; free virtual = 16929
 INFO: [Common 17-1381] The checkpoint '/home/juanatco/github/Mercury_XU1_PE3_Reference_Design-master/reference_design/ZCU102/verilog-ethernet/example/ZCU102/fpga/fpga/fpga.runs/synth_1/fpga.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file fpga_utilization_synth.rpt -pb fpga_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Tue Feb 18 10:01:40 2025...
+INFO: [Common 17-206] Exiting Vivado at Wed Jul 23 10:17:16 2025...

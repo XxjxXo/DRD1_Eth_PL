@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date             : Tue Feb 18 10:03:19 2025
+| Date             : Wed Jul 23 10:19:02 2025
 | Host             : hyperk1.i3m.upv.es running 64-bit Ubuntu 22.04.4 LTS
 | Command          : report_power -file fpga_power_routed.rpt -pb fpga_power_summary_routed.pb -rpx fpga_power_routed.rpx
 | Design           : fpga
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 3.779        |
+| Total On-Chip Power (W)  | 3.773        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 3.035        |
+| Dynamic (W)              | 3.029        |
 | Device Static (W)        | 0.743        |
 | Effective TJA (C/W)      | 1.4          |
 | Max Ambient (C)          | 94.7         |
@@ -65,11 +65,11 @@ Table of Contents
 | MMCM                     |     0.088 |        0 |       --- |             --- |
 | I/O                      |     0.006 |        1 |       204 |            0.49 |
 | GTH                      |     0.306 |        1 |        16 |            6.25 |
-| PS8                      |     2.458 |        1 |       --- |             --- |
+| PS8                      |     2.452 |        1 |       --- |             --- |
 | Static Power             |     0.743 |          |           |                 |
 |   PS Static              |     0.093 |          |           |                 |
 |   PL Static              |     0.650 |          |           |                 |
-| Total                    |     3.779 |          |           |                 |
+| Total                    |     3.773 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -79,7 +79,7 @@ Table of Contents
 +-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source          | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint          |       0.850 |     0.465 |       0.250 |      0.215 |       NA    | Unspecified | NA         |
+| Vccint          |       0.850 |     0.464 |       0.250 |      0.214 |       NA    | Unspecified | NA         |
 | Vccint_io       |       0.850 |     0.037 |       0.001 |      0.036 |       NA    | Unspecified | NA         |
 | Vccbram         |       0.850 |     0.006 |       0.003 |      0.003 |       NA    | Unspecified | NA         |
 | Vccaux          |       1.800 |     0.241 |       0.049 |      0.192 |       NA    | Unspecified | NA         |
@@ -93,7 +93,7 @@ Table of Contents
 | Vcco10          |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vccadc          |       1.800 |     0.008 |       0.000 |      0.008 |       NA    | Unspecified | NA         |
 | VCC_PSINTFP     |       0.850 |     0.526 |       0.497 |      0.028 |       NA    | Unspecified | NA         |
-| VCC_PSINTLP     |       0.850 |     0.251 |       0.243 |      0.007 |       NA    | Unspecified | NA         |
+| VCC_PSINTLP     |       0.850 |     0.244 |       0.236 |      0.007 |       NA    | Unspecified | NA         |
 | VPS_MGTRAVCC    |       0.850 |     0.139 |       0.138 |      0.001 |       NA    | Unspecified | NA         |
 | VCC_PSINTFP_DDR |       0.850 |     0.877 |       0.873 |      0.005 |       NA    | Unspecified | NA         |
 | VCC_PSPLL       |       1.200 |     0.072 |       0.070 |      0.002 |       NA    | Unspecified | NA         |
@@ -175,7 +175,7 @@ Table of Contents
 +----------------------------------+-----------+
 | Name                             | Power (W) |
 +----------------------------------+-----------+
-| fpga                             |     3.035 |
+| fpga                             |     3.029 |
 |   core_inst                      |     0.157 |
 |     eth_axis_rx_inst             |     0.006 |
 |     eth_axis_tx_inst             |     0.002 |
@@ -188,9 +188,9 @@ Table of Contents
 |       ip_complete_64_inst        |     0.030 |
 |       udp_64_inst                |     0.016 |
 |     udp_payload_fifo             |     0.007 |
-|   nolabel_line108                |     2.458 |
-|     design_1_i                   |     2.458 |
-|       zynq_ultra_ps_e_0          |     2.458 |
+|   nolabel_line108                |     2.452 |
+|     design_1_i                   |     2.452 |
+|       zynq_ultra_ps_e_0          |     2.452 |
 |   sfp_phy_inst                   |     0.326 |
 |     phy1.eth_xcvr_phy_1          |     0.326 |
 |       phy_inst                   |     0.013 |

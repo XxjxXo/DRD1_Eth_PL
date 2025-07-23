@@ -25,7 +25,7 @@
   </ObjectList>
   <ObjectList object_type="hw_device" gui_info="">
     <Object name="xczu9_0" gui_info="">
-      <Properties Property="PROGRAM.HW_BITSTREAM" value="$_project_name_.runs/impl_1/$_project_name_.bit"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value=""/>
       <Properties Property="PROGRAM.HW_CFGMEM_PART" value="jedec4.51-16gb-emmc"/>
       <Properties Property="SLR.COUNT" value="1"/>
     </Object>

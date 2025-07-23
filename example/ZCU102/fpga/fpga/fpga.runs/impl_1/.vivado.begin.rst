@@ -1,25 +1,5 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="835487" HostCore="16" HostMemory="32572008">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="889688" HostCore="16" HostMemory="32572008">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="943003" HostCore="16" HostMemory="32572008">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="1136580" HostCore="16" HostMemory="32572008">
-    </Process>
-</ProcessHandle>
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="1194160" HostCore="16" HostMemory="32572008">
+    <Process Command="vivado" Owner="juanatco" Host="hyperk1.i3m.upv.es" Pid="908179" HostCore="16" HostMemory="32572012">
     </Process>
 </ProcessHandle>
